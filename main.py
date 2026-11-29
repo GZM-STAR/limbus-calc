@@ -35,7 +35,29 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="LimbusCalc", description="边狱巴士拉表工具")
     parser.add_argument("--window", default="app", help="要打开的窗口名（对应 html/<名称>/）")
     parser.add_argument("--debug", action="store_true", help="开启 WebView 调试（F12 打开开发者工具）")
+    parser.add_argument("--export-sheet", metavar="人格ID", default="",
+                        help="不开窗口，直接导出一份拉表 xlsx 后退出（批处理用）")
+    parser.add_argument("--out", default="", help="配合 --export-sheet 指定输出目录")
+    parser.add_argument("--tier", default="4", help="配合 --export-sheet 指定阶段（3 / 4）")
     args = parser.parse_args(argv)
+
+    if args.export_sheet:
+        from limbus_calc.app.api import JsApi
+
+        try:  # 控制台默认 GBK，中文路径打印成乱码就看不见了
+            sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
+        except Exception:  # noqa: BLE001 - 老版本 Python 没有这个接口
+            pass
+        result = JsApi().export_sheet({
+            "identity": args.export_sheet,
+            "tier": args.tier,
+            "out_dir": args.out or "",
+        })
+        if not result.get("ok"):
+            print("导出失败：" + str(result.get("error")))
+            return 1
+        print(result["data"]["file"])
+        return 0
 
     return run(window=args.window, debug=args.debug)
 

@@ -1,0 +1,174 @@
+"""人格「实用价值」画像。
+
+拉表算出来的总伤是「条件全满足 + 拼点全赢」的上限值，实战里打不出来 —— 这个模块
+把上限和现实之间的距离量化，回答三个问题：
+
+1. 这个人的理论上限有多高？（敌方拼点 0 = 我方全胜）
+2. 在真实拼点压力下还剩多少？（拼点 14 / 18 两档）
+3. 剩下的部分是靠什么打出来的？（起爆快 / 慢热 / 吃拼点 / 吃队友铺场）
+
+只做量化，不做主观打分：四项指标各自给百分位，权重放在 `WEIGHTS` 里，谁想改就改。
+"""
+from __future__ import annotations
+
+from typing import Any
+
+from . import battle, effects
+
+# 三个场景：常规、短战（3 回合，看起爆）、压力（敌方拼点 18，看稳不稳）
+SCENARIOS: dict[str, dict[str, int]] = {
+    "normal": {"turns": 6, "clash": 14, "enemy_hp": 2000},
+    "short": {"turns": 3, "clash": 14, "enemy_hp": 900},
+    "stress": {"turns": 6, "clash": 18, "enemy_hp": 2000},
+    "theory": {"turns": 6, "clash": 0, "enemy_hp": 2000},
+}
+
+# 综合分权重：伤害占大头，其余三项是「打折项」
+WEIGHTS: dict[str, float] = {
+    "damage": 0.50,   # 常规场景总伤
+    "reach": 0.20,    # 达成率（现实 / 理论）
+    "burst": 0.15,    # 起爆速度（短战每回合 × 常规）
+    "stability": 0.15,  # 压力场景下的存活能力（1 - 拼点失败率）
+}
+
+FEATURES: tuple[str, ...] = ("damage", "reach", "burst", "stability")
+
+
+def _axis(turns: int) -> list[str]:
+    """标准轴：6/8/10 有现成的，其余按 1-2-1-3 循环补齐。"""
+    if turns in battle.STANDARD_AXES:
+        return list(battle.STANDARD_AXES[turns])
+    pattern = ["1", "2", "1", "3"]
+    return [pattern[i % 4] for i in range(turns)]
+
+
+def _run(identity: dict[str, Any], tier: str, static: float, dynamic: float,
+         cond: bool, spec: dict[str, int]) -> dict[str, Any]:
+    return battle.simulate(
+        identity,
+        _axis(spec["turns"]),
+        tier=tier,
+        static=static,
+        dynamic=dynamic,
+        enemy_clash=spec["clash"],
+        enemy_hp=spec["enemy_hp"],
+        cond=cond,
+    )
+
+
+def condition_load(identity: dict[str, Any], tier: str = "4") -> dict[str, Any]:
+    """条件负载：多少条技能要靠「若…」或按层数加成才吃得满。"""
+    total = gated = 0
+    for skill in identity.get("skills") or []:
+        data = (skill.get("tiers") or {}).get(tier)
+        if not data:
+            continue
+        total += 1
+        cond = effects.parse_effects(data.get("effect") or "")["cond"]
+        if cond["power"] or cond["final_power"] or cond["damage_pct"]:
+            gated += 1
+    return {"gated": gated, "total": total, "ratio": (gated / total) if total else 0.0}
+
+
+def profile(identity: dict[str, Any], tier: str = "4", static: float = 0.15,
+            dynamic: float = 0.0, cond: bool = True) -> dict[str, Any]:
+    """一个人格的四场景画像 + 派生指标。"""
+    theory = _run(identity, tier, static, dynamic, cond, SCENARIOS["theory"])
+    normal = _run(identity, tier, static, dynamic, cond, SCENARIOS["normal"])
+    short = _run(identity, tier, static, dynamic, cond, SCENARIOS["short"])
+    stress = _run(identity, tier, static, dynamic, cond, SCENARIOS["stress"])
+
+    top = theory["total_damage"]
+    real = normal["total_damage"]
+    turns = max(1, stress["turns"])
+    stable = 1.0 - stress["clash_lost"] / turns
+    # 起爆：短战每回合伤害 ÷ 常规每回合伤害，>1 说明前几回合就能打满
+    short_rate = short["total_damage"] / max(1, short["turns"])
+    normal_rate = real / max(1, normal["turns"])
+    burst = (short_rate / normal_rate) if normal_rate else 0.0
+    load = condition_load(identity, tier)
+
+    return {
+        "id": identity.get("id", ""),
+        "name": identity.get("name", ""),
+        "tier": tier,
+        "theory": top,
+        "damage": real,
+        "short": short["total_damage"],
+        "stress": stress["total_damage"],
+        # reach = 压力场景（敌方拼点 18）还能保住理论值的多少
+        "reach": (stress["total_damage"] / top) if top else 0.0,
+        "reach_normal": (real / top) if top else 0.0,
+        "clash_risk": 1.0 - stable,
+        "burst": burst,
+        "stability": stable,
+        "dot_share": normal["dot_share"],
+        "layers_per_turn": normal["layers_per_turn"],
+        "cond_load": load["ratio"],
+        "cond_gated": load["gated"],
+        "cond_total": load["total"],
+        "unclashable": normal["unclashable"],
+        "followups": normal["followups"],
+    }
+
+
+def verdict(item: dict[str, Any], parts: dict[str, float] | None = None) -> dict[str, str]:
+    """给画像配一句人话：理论怪 / 吃拼点 / 要铺场 / 慢热 / 稳吃满。
+
+    `parts` 是四项指标的池内百分位；不给就退回绝对阈值（单张查询时用）。
+    """
+    parts = parts or {
+        "damage": 0.5,
+        "reach": item["reach"],
+        "burst": item["burst"],
+        "stability": item["stability"],
+    }
+    reach, burst, risk = item["reach"], item["burst"], item["clash_risk"]
+    if parts["reach"] >= 0.6 and parts["burst"] >= 0.55:
+        kind, label = "stable", "稳吃满"
+    elif parts["reach"] <= 0.35 and parts["stability"] <= 0.55:
+        kind, label = "fragile", "吃拼点"
+    elif parts["reach"] <= 0.4:
+        kind, label = "setup", "要铺场"
+    elif parts["burst"] <= 0.35:
+        kind, label = "slow", "慢热"
+    else:
+        kind, label = "normal", "常规"
+    notes = []
+    if item["theory"] and item["theory"] - item["stress"] >= 60:
+        notes.append(f"理论上限 {item['theory']}，敌方拼点 18 时只剩 {item['stress']}")
+    if risk >= 0.5:
+        notes.append(f"拼点压力下失败率 {risk * 100:.0f}%")
+    if item["cond_load"] >= 0.9:
+        notes.append("几乎每个技能都要条件加成才吃满")
+    if burst >= 1.05:
+        notes.append("前 3 回合就能打出常规节奏的伤害")
+    if item["followups"]:
+        notes.append(f"被动追击 {item['followups']} 次已计入")
+    return {"kind": kind, "label": label, "note": "；".join(notes) or "指标接近全场中位"}
+
+
+def _percentile(value: float, pool: list[float]) -> float:
+    """比它低的比例（0~1），和 battle._rank 同一口径。"""
+    if not pool:
+        return 0.5
+    lower = sum(1 for v in pool if v < value)
+    return lower / len(pool)
+
+
+def score_rows(rows: list[dict[str, Any]], weights: dict[str, float] | None = None) -> list[dict[str, Any]]:
+    """把一批画像按百分位合成综合分（0~100），返回新列表（不改入参）。"""
+    weights = weights or WEIGHTS
+    total_w = sum(weights.values()) or 1.0
+    pools = {k: [r[k] for r in rows] for k in FEATURES}
+    out = []
+    for row in rows:
+        item = dict(row)
+        parts = {k: _percentile(row[k], pools[k]) for k in FEATURES}
+        item["score"] = round(
+            100.0 * sum(parts[k] * weights[k] for k in FEATURES) / total_w, 1
+        )
+        item["score_parts"] = {k: round(v, 3) for k, v in parts.items()}
+        item["verdict"] = verdict(row, parts)
+        out.append(item)
+    return out

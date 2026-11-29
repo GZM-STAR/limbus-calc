@@ -612,3 +612,20 @@ table.grid td.skill-cell { padding: 10px 12px; border-left: 3px solid transparen
 /* ---------- 定位榜 ---------- */
 .rank-table td { font-size: 12.5px; }
 .rank-table td:nth-child(2) { max-width: 24em; }
+
+/* ---------- 实用价值判定小标签 ---------- */
+.score-chip {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 9px;
+  font-size: 11.5px;
+  line-height: 1.6;
+  white-space: nowrap;
+  border: 1px solid var(--line-2);
+  color: var(--fg-dim);
+}
+.score-chip.stable { color: #6fbf73; border-color: rgba(111, 191, 115, .5); }
+.score-chip.fragile { color: #e0524a; border-color: rgba(224, 82, 74, .5); }
+.score-chip.setup { color: #8f9bd4; border-color: rgba(143, 155, 212, .5); }
+.score-chip.slow { color: #d4a259; border-color: rgba(212, 162, 89, .5); }
+.score-chip.normal { color: var(--fg-dim); }

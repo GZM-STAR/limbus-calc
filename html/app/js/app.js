@@ -503,7 +503,7 @@
       '第 i 枚硬币 = 基础 + i×硬币威力（硬币威力为负时首枚就是威力本身、逐枚递减）；' +
       '拼点取最高那枚（正面技能的最后一枚）；伤害 = 各枚之和 ×（1+静态）×（1+动态），逐枚四舍五入。' +
       '守备技能不计入伤害合计。状态收支只统计五个负面状态，DOT 触发伤害单列在下面的战斗模拟里。'));
-    renderBattle(data.battle);
+    renderBattle(data.battle, data.value);
   }
 
   /* ---------------- 状态体系 ---------------- */
@@ -598,7 +598,7 @@
     return parts.length ? parts.join('，') : '—';
   }
 
-  function renderBattle(b) {
+  function renderBattle(b, v) {
     var card = $('battle-card');
     var bar = $('battle-summary');
     var host = $('battle-body');
@@ -608,7 +608,7 @@
     card.style.display = '';
     bar.className = 'summary';
     bar.innerHTML = '';
-    [
+    var stats = [
       ['6 回合总伤', b.total_damage],
       ['直伤', b.direct_damage],
       ['持续伤害', b.dot_damage + '（' + Math.round((b.dot_share || 0) * 100) + '%）'],
@@ -617,7 +617,12 @@
       ['被动追击', (b.followups || 0) + ' 次'],
       ['峰值层数', b.peak_layers],
       ['拼点失败', (b.clash_lost || 0) + ' 次']
-    ].forEach(function (kv) {
+    ];
+    if (v) {
+      stats.push(['压力达成', Math.round((v.reach || 0) * 100) + '%']);
+      stats.push(['综合分', v.score == null ? '—' : v.score]);
+    }
+    stats.forEach(function (kv) {
       var box = el('div', 'stat');
       box.appendChild(el('span', 'stat-k', kv[0]));
       box.appendChild(el('strong', 'stat-v', String(kv[1])));
@@ -696,12 +701,21 @@
     bar.className = 'summary';
     bar.innerHTML = '';
     var counts = {};
-    rankState.rows.forEach(function (r) { counts[r.role] = (counts[r.role] || 0) + 1; });
+    rankState.rows.forEach(function (r) {
+      counts[r.role] = (counts[r.role] || 0) + 1;
+    });
+    var vcounts = {};
+    rankState.rows.forEach(function (r) {
+      var k = (r.verdict && r.verdict.label) || '—';
+      vcounts[k] = (vcounts[k] || 0) + 1;
+    });
+    var best = rankState.rows[0];
     [
       ['人格数', pack.count],
       ['阶段', pack.tier + ' 阶'],
-      ['输出手', (counts.dps || 0) + ' 张'],
-      ['叠层手', (counts.stacker || 0) + ' 张'],
+      ['综合分最高', best ? best.name + ' ' + best.score : '—'],
+      ['稳吃满', (vcounts['稳吃满'] || 0) + ' 张'],
+      ['吃拼点', (vcounts['吃拼点'] || 0) + ' 张'],
       ['输出 + 叠层', (counts.hybrid || 0) + ' 张']
     ].forEach(function (kv) {
       var box = el('div', 'stat');
@@ -728,8 +742,9 @@
     }
     var table = el('table', 'grid rank-table');
     var thead = el('thead'), trh = el('tr');
-    [['#', 1], ['人格', 0], ['罪人', 0], ['定位', 0], ['总伤', 1], ['直伤', 1],
-     ['持续', 1], ['持续占比', 1], ['挂层/回合', 1], ['峰值层', 1]].forEach(function (c) {
+    [['#', 1], ['人格', 0], ['罪人', 0], ['综合分', 1], ['判定', 0], ['定位', 0],
+     ['现实', 1], ['压力', 1], ['达成率', 1], ['起爆', 1], ['持续', 1],
+     ['挂层/回合', 1]].forEach(function (c) {
       trh.appendChild(el('th', c[1] ? 'num' : null, c[0]));
     });
     thead.appendChild(trh);
@@ -741,15 +756,25 @@
       tr.appendChild(el('td', 'num', i + 1));
       tr.appendChild(el('td', null, r.name));
       tr.appendChild(el('td', null, r.sinner || '—'));
+      tr.appendChild(el('td', 'num strong', r.score == null ? '—' : r.score));
+      var vTd = el('td');
+      if (r.verdict) {
+        var chip = el('span', 'score-chip ' + (r.verdict.kind || 'normal'), r.verdict.label);
+        chip.title = r.verdict.note || '';
+        vTd.appendChild(chip);
+      } else {
+        vTd.textContent = '—';
+      }
+      tr.appendChild(vTd);
       var roleTd = el('td');
       roleTd.appendChild(roleBadge({ kind: r.role, label: r.role_label }));
       tr.appendChild(roleTd);
-      tr.appendChild(el('td', 'num strong', r.damage));
-      tr.appendChild(el('td', 'num', r.direct));
-      tr.appendChild(el('td', 'num', r.dot));
+      tr.appendChild(el('td', 'num', r.damage));
+      tr.appendChild(el('td', 'num', r.stress == null ? '—' : r.stress));
+      tr.appendChild(el('td', 'num', r.reach == null ? '—' : Math.round(r.reach * 100) + '%'));
+      tr.appendChild(el('td', 'num', r.burst == null ? '—' : Number(r.burst).toFixed(2)));
       tr.appendChild(el('td', 'num', Math.round((r.dot_share || 0) * 100) + '%'));
       tr.appendChild(el('td', 'num', r.layers_per_turn));
-      tr.appendChild(el('td', 'num', r.peak_layers));
       tbody.appendChild(tr);
     });
     table.appendChild(tbody);

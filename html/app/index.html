@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>霍恩海姆体检所</title>
-<link rel="stylesheet" href="css/style.css?v=11">
+<link rel="stylesheet" href="css/style.css?v=12">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -25,7 +25,7 @@
     <div class="brand-mark"><img src="img/logo.png" alt="HP"></div>
     <div class="brand-text">
       <strong>霍恩海姆体检所</strong>
-      <span id="brand-version">v0.4.1</span>
+      <span id="brand-version">v0.5.0</span>
     </div>
   </div>
 
@@ -130,7 +130,7 @@
   <section class="view" id="view-rank">
     <header class="view-head">
       <h1>全人格定位榜</h1>
-      <p class="sub">全体人格按 6 回合总伤害排序，同时给出挂层速度、持续伤害占比和「输出手 / 叠层手」判定。</p>
+      <p class="sub">按「理论上限 → 压力下能打出多少 → 起爆速度 → 稳定性」四项合成综合分排序，同时给出挂层速度与「输出手 / 叠层手」判定。</p>
     </header>
 
     <div class="card">
@@ -163,7 +163,7 @@
 
     <div class="card">
       <div class="card-title">榜单
-        <span class="card-note">伤害取 6 回合标准轴；定位按全体分位判定，≥70% 分位才算输出手 / 叠层手</span>
+        <span class="card-note">综合分 = 伤害 50% + 达成率 20% + 起爆 15% + 稳定性 15%；「压力」按敌方拼点 18 跑；定位按全体分位判定，≥70% 分位才算输出手 / 叠层手</span>
       </div>
       <div id="rank-summary" class="summary hidden"></div>
       <div id="rank-area" class="result empty"><span class="hint">点「刷新榜单」出表。</span></div>
@@ -300,6 +300,6 @@
 </main>
 
 <div id="toast" class="toast"></div>
-<script src="js/app.js?v=11"></script>
+<script src="js/app.js?v=12"></script>
 </body>
 </html>

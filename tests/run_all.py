@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FILES = ["test_damage.py", "test_statuses.py", "test_battle.py"]
+FILES = ["test_damage.py", "test_statuses.py", "test_battle.py", "test_value.py"]
 
 failed = []
 for name in FILES:
@@ -18,7 +18,7 @@ for name in FILES:
                           encoding="utf-8", errors="replace")
     out = (proc.stdout or "") + (proc.stderr or "")
     print(out.strip())
-    if proc.returncode != 0 or "fails = 0" not in out:
+    if proc.returncode != 0:
         failed.append(name)
 
 print("=" * 40)

@@ -23,13 +23,13 @@ from typing import Any
 
 import webview
 
-from ..core import battle, formula, passives, rotation, statuses
+from ..core import battle, formula, passives, rotation, statuses, value
 from . import paths
 from .settings import Settings
 
 APP_NAME = "霍恩海姆体检所"
 #: 版本号只在这里改 —— 界面、报告、git tag 都从这读
-APP_VERSION = "0.4.1"
+APP_VERSION = "0.5.0"
 #: 参与计算的同步阶段（1/2 阶按用户口径下线）
 SUPPORTED_TIERS = formula.SUPPORTED_TIERS
 DEFAULT_TIER = formula.DEFAULT_TIER
@@ -229,6 +229,19 @@ class JsApi:
                 battle.metrics(identity, tier=tier, static=static, dynamic=dynamic, cond=cond),
                 _pool(tier, static, dynamic, cond),
             )
+            for prof in _value_pool(tier, static, dynamic, cond):
+                if prof["id"] == identity_id:
+                    report["value"] = {
+                        "theory": prof.get("theory"),
+                        "stress": prof.get("stress"),
+                        "reach": prof.get("reach"),
+                        "burst": prof.get("burst"),
+                        "clash_risk": prof.get("clash_risk"),
+                        "cond_load": prof.get("cond_load"),
+                        "score": prof.get("score"),
+                        "verdict": prof.get("verdict"),
+                    }
+                    break
             report["passives"] = passives.for_identity(
                 identity, passives.load(paths.data_dir()).get("groups") or {}
             )
@@ -266,9 +279,12 @@ class JsApi:
             dynamic = float(payload_.get("dynamic") or 0.0)
             cond = bool(payload_.get("cond", True))
             pool = _pool(tier, static, dynamic, cond)
+            values = {r["id"]: r for r in _value_pool(tier, static, dynamic, cond)}
             rows = []
             for item in pool:
                 identity = _load_identity(str(item["id"]))
+                role = battle.classify(item, pool)
+                prof = values.get(str(item["id"])) or {}
                 rows.append({
                     "id": item["id"],
                     "name": item["name"],
@@ -279,17 +295,57 @@ class JsApi:
                     "dot_share": item["dot_share"],
                     "layers_per_turn": item["layers_per_turn"],
                     "peak_layers": item["peak_layers"],
-                    "role": battle.classify(item, pool)["kind"],
-                    "role_label": battle.classify(item, pool)["label"],
+                    "role": role["kind"],
+                    "role_label": role["label"],
+                    "theory": prof.get("theory"),
+                    "stress": prof.get("stress"),
+                    "reach": prof.get("reach"),
+                    "burst": prof.get("burst"),
+                    "clash_risk": prof.get("clash_risk"),
+                    "cond_load": prof.get("cond_load"),
+                    "score": prof.get("score"),
+                    "verdict": prof.get("verdict"),
                 })
-            rows.sort(key=lambda r: r["damage"], reverse=True)
+            rows.sort(key=lambda r: (r["score"] or 0, r["damage"]), reverse=True)
             return {
                 "tier": tier,
                 "tier_note": formula.TIER_NOTE.get(tier, ""),
                 "count": len(rows),
                 "rows": rows,
                 "rules": statuses.public(),
+                "weights": value.WEIGHTS,
+                "features": list(value.FEATURES),
+                "scenarios": {k: dict(v) for k, v in value.SCENARIOS.items()},
             }
+
+        return self._safe(_do)
+
+    def value_report(self, payload: dict[str, Any] | None = None) -> dict[str, Any]:
+        """单个人格的实用价值画像：理论上限 / 现实 / 压力 / 达成率 / 起爆 / 条件负载。"""
+
+        def _do() -> dict[str, Any]:
+            payload_ = payload or {}
+            identity_id = str(payload_.get("identity") or "")
+            if not identity_id:
+                raise ValueError("没有选择人格")
+            identity = _load_identity(identity_id)
+            tier = _tier_of(payload_.get("tier"))
+            static = float(payload_.get("static") or 0.0)
+            dynamic = float(payload_.get("dynamic") or 0.0)
+            cond = bool(payload_.get("cond", True))
+            prof = value.profile(identity, tier=tier, static=static,
+                                 dynamic=dynamic, cond=cond)
+            for row in _value_pool(tier, static, dynamic, cond):
+                if row["id"] == identity_id:
+                    prof["score"] = row.get("score")
+                    prof["score_parts"] = row.get("score_parts")
+                    prof["verdict"] = row.get("verdict")
+                    break
+            else:
+                prof["verdict"] = value.verdict(prof)
+            prof["weights"] = value.WEIGHTS
+            prof["scenarios"] = {k: dict(v) for k, v in value.SCENARIOS.items()}
+            return prof
 
         return self._safe(_do)
 
@@ -320,8 +376,7 @@ class JsApi:
                 cond=bool(payload_.get("cond", True)),
                 decay=bool(payload_.get("decay", True)),
             )
-            result["role"] = battle.classify(
-                battle.metrics(
+            result["role"] = battle.classify(                battle.metrics(
                     identity,
                     tier=_tier_of(payload_.get("tier")),
                     static=float(payload_.get("static") or 0.0),
@@ -525,6 +580,20 @@ def _pool(tier: str, static: float, dynamic: float, cond: bool) -> list[dict[str
         item["id"] = identity_id
         out.append(item)
     return out
+
+
+@lru_cache(maxsize=8)
+def _value_pool(tier: str, static: float, dynamic: float, cond: bool) -> list[dict[str, Any]]:
+    """全体人格的「实用价值」画像（含综合分）—— 同参数只算一次，188 张约 0.2 s。"""
+    profiled: list[dict[str, Any]] = []
+    for identity in _identity_cache().values():
+        try:
+            profiled.append(
+                value.profile(identity, tier=tier, static=static, dynamic=dynamic, cond=cond)
+            )
+        except Exception:  # noqa: BLE001 - 单张数据有问题不该拖垮整张榜
+            continue
+    return value.score_rows(profiled)
 
 
 def _slim(sim: dict[str, Any]) -> dict[str, Any]:

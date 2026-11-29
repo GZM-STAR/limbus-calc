@@ -161,6 +161,9 @@ body.light {
 }
 
 .card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: .06em;
@@ -647,3 +650,90 @@ table.grid td.skill-cell { padding: 10px 12px; border-left: 3px solid transparen
 .mini-tag.role-clash { color: #8f9bd4; }
 .mini-tag.role-dot { color: #b07fd4; }
 .mini-tag.role-support { color: #59b7c4; }
+
+/* ---------- 0.7.0：折叠 / 体系总览弹层 / 结算流水 ---------- */
+.head-action {
+  position: absolute;
+  top: 26px;
+  right: 28px;
+}
+.view-head { position: relative; }
+
+.fold-btn {
+  margin-left: auto;
+  padding: 2px 10px;
+  font-size: 12px;
+  color: var(--fg-dim);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.fold-btn:hover { color: var(--accent); border-color: var(--accent); }
+.card.folded > *:not(.card-title) { display: none; }
+.card.folded .card-title { margin-bottom: 0; }
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(8, 10, 14, 0.72);
+  padding: 40px 24px;
+}
+.modal[hidden] { display: none; }
+.modal-box {
+  width: 100%;
+  max-width: 1080px;
+  max-height: 82vh;
+  overflow: auto;
+  padding: 20px 22px 16px;
+  background: var(--bg-2, #171a21);
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.modal-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.modal-head strong { font-size: 16px; }
+.modal-head .btn { margin-left: auto; }
+
+.event-stream { display: flex; flex-direction: column; gap: 10px; }
+.ev-turn {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+.ev-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.ev-turn-no {
+  font: 600 12px/1 ui-monospace, monospace;
+  color: var(--accent);
+}
+.ev-turn-name { font-size: 13px; }
+.ev-turn-sum { margin-left: auto; font-size: 12px; color: var(--fg-dim); }
+.ev-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; }
+.ev-item { font-size: 12px; color: var(--fg-dim); }
+.ev-item .ev-tag {
+  display: inline-block;
+  min-width: 46px;
+  margin-right: 6px;
+  font: 600 11px/1.6 ui-monospace, monospace;
+  color: var(--fg-mute);
+}
+.ev-coin .ev-text { color: var(--fg); }
+.ev-status .ev-text { color: #8fbf9f; }
+.ev-followup .ev-text { color: var(--accent); }
+.ev-turn_end .ev-text { color: var(--fg-mute); }
+

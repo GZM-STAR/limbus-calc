@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>霍恩海姆研究所</title>
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -25,7 +25,7 @@
     <div class="brand-mark"><img src="img/logo.png" alt="HP"></div>
     <div class="brand-text">
       <strong>霍恩海姆研究所</strong>
-      <span id="brand-version">v0.6.0</span>
+      <span id="brand-version">v0.7.0</span>
     </div>
   </div>
 
@@ -61,6 +61,7 @@
     <header class="view-head">
       <h1>人格档案</h1>
       <p class="sub">基础资料：技能数值、被动原文、状态收支，外加一页结论（类型与综合分）。</p>
+      <button class="btn ghost head-action" id="btn-status-overview">体系总览</button>
     </header>
 
     <div class="card">
@@ -81,27 +82,10 @@
             <option value="3">3 阶（对照）</option>
           </select>
         </label>
-        <label class="field">
-          <span>静态修正</span>
-          <input type="number" id="in-static" step="0.05" value="0.15" title="抗性 + 暴击 + 攻击等级差，0.15 = +15%">
-        </label>
-        <label class="field">
-          <span>动态修正</span>
-          <input type="number" id="in-dynamic" step="0.05" value="0" title="脆弱/拼点加成等，两者是乘算">
-        </label>
       </div>
       <div class="actions">
         <button class="btn primary" id="btn-calc">载入信息</button>
         <button class="btn" id="btn-reset">重置</button>
-      </div>
-    </div>
-
-    <div class="card" id="status-card">
-      <div class="card-title">状态体系
-        <span class="card-note">七种状态的叠加与损失口径，数据来自灰机 wiki 的 Buff.tabx</span>
-      </div>
-      <div id="status-area" class="status-grid">
-        <span class="hint">载入中…</span>
       </div>
     </div>
 
@@ -130,7 +114,7 @@
   <section class="view" id="view-rank">
     <header class="view-head">
       <h1>结论榜</h1>
-      <p class="sub">按「理论上限 → 压力下能打出多少 → 起爆速度 → 稳定性」四项合成综合分，并给出输出手 / 拼点手 / dot 手 / 辅助 C 的类型判定。</p>
+      <p class="sub">按「理论上限 → 压力下能打出多少 → 启动速度 → 稳定性」四项合成综合分，并给出输出手 / 拼点手 / dot 手 / 辅助 C 的类型判定。</p>
     </header>
 
     <div class="card">
@@ -163,7 +147,7 @@
 
     <div class="card">
       <div class="card-title">榜单
-        <span class="card-note">综合分 = 伤害 50% + 达成率 20% + 起爆 15% + 稳定性 15%；「压力」按敌方拼点 18 跑；类型按池内分位判定：伤害（已扣持续占比）取输出手、拼点上限取拼点手、持续占比取 dot 手，被动给友方加伤害/威力/攻击容量的记辅助 C</span>
+        <span class="card-note">综合分 = 伤害 50% + 达成率 20% + 启动 15% + 稳定性 15%；「压力」按敌方拼点 18 跑；类型按池内分位判定：伤害（已扣持续占比）取输出手、拼点上限取拼点手、持续占比取 dot 手，被动给友方加伤害/威力/攻击容量的记辅助 C</span>
       </div>
       <div id="rank-summary" class="summary hidden"></div>
       <div id="rank-area" class="result empty"><span class="hint">点「刷新榜单」出表。</span></div>
@@ -193,9 +177,6 @@
               <option value="3">3 阶（对照）</option>
             </select>
           </label>
-          <label class="field"><span>静态修正</span>
-            <input type="number" id="lab-static" step="0.05" value="0.15">
-          </label>
         </div>
         <div class="switch-row">
           <label class="chk"><input type="checkbox" id="lab-cond" checked>
@@ -204,6 +185,10 @@
             回合末状态层数 -1</label>
         </div>
         <div id="lab-self" class="lab-self">—</div>
+        <div class="save-row">
+          <button class="btn primary" id="lab-save">保存方案</button>
+          <span class="hint" id="lab-save-hint">存到程序目录 labs\ 下，自动按「人格-回合数」命名，同名覆盖。</span>
+        </div>
       </div>
 
       <div class="card">
@@ -238,19 +223,13 @@
     </div>
 
     <div class="card">
-      <div class="card-title">回合轴 <span class="card-note">点已放的技能可清空</span></div>
+      <div class="card-title">回合轴 <span class="card-note">点已放的技能可清空；每放一张，下面立刻重算</span></div>
       <div id="lab-timeline" class="lab-timeline"></div>
     </div>
 
     <div class="card">
-      <div class="card-title">方案存档 <span class="card-note">人格 + 阶段 + 排轴 + 敌人设置，一起存</span></div>
-      <div class="save-row">
-        <input type="text" id="lab-name" placeholder="方案名，例如：余香-6回合">
-        <button id="lab-save" class="btn primary">保存</button>
-        <select id="lab-load"><option value="">载入已存方案…</option></select>
-        <button id="lab-del" class="btn">删除选中</button>
-      </div>
-      <p class="hint" id="lab-save-hint">存档位置：程序目录 labs\ 下，一份一个 json；同名会覆盖。</p>
+      <div class="card-title">结算流水 <span class="card-note">拼点 → 逐枚硬币 → 状态施加/消耗/引爆 → 命中触发 → 回合末</span></div>
+      <div id="lab-events" class="event-stream"><span class="hint">放一张技能，这里出这一手的完整结算顺序。</span></div>
     </div>
 
     <div class="card">
@@ -299,7 +278,17 @@
 
 </main>
 
+  <div class="modal" id="status-modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong>体系总览</strong>
+        <span class="card-note">七种状态的叠加与损失口径，数据来自灰机 wiki 的 Buff.tabx</span>
+        <button class="btn ghost" id="btn-status-close">关闭</button>
+      </div>
+      <div id="status-modal-body" class="status-grid"><span class="hint">载入中…</span></div>
+    </div>
+  </div>
 <div id="toast" class="toast"></div>
-<script src="js/app.js?v=13"></script>
+<script src="js/app.js?v=14"></script>
 </body>
 </html>

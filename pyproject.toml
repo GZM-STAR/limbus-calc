@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "limbus-calc"
-version = "0.6.0"
+version = "0.7.0"
 description = "《边狱巴士》人格体检所：4 阶硬币伤害、七状态收支、6 回合战斗模拟与输出手/叠层手定位"
 readme = "README.md"
 requires-python = ">=3.10"

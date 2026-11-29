@@ -29,7 +29,11 @@ from .settings import Settings
 
 APP_NAME = "霍恩海姆研究所"
 #: 版本号只在这里改 —— 界面、报告、git tag 都从这读
-APP_VERSION = "0.6.0"
+APP_VERSION = "0.7.0"
+
+#: 修正系数默认值：静态（抗性 + 暴击 + 等级差，按 wiki 常见值取 0.15）、动态（脆弱/拼点加成）
+DEFAULT_STATIC = 0.15
+DEFAULT_DYNAMIC = 0.0
 #: 参与计算的同步阶段（1/2 阶按用户口径下线）
 SUPPORTED_TIERS = formula.SUPPORTED_TIERS
 DEFAULT_TIER = formula.DEFAULT_TIER
@@ -208,8 +212,8 @@ class JsApi:
             identity = _load_identity(identity_id)
 
             tier = _tier_of(payload_.get("tier"))
-            static = float(payload_.get("static") or 0.0)
-            dynamic = float(payload_.get("dynamic") or 0.0)
+            static = float(payload_.get("static") if payload_.get("static") is not None else DEFAULT_STATIC)
+            dynamic = float(payload_.get("dynamic") if payload_.get("dynamic") is not None else DEFAULT_DYNAMIC)
             cond = bool(payload_.get("cond", True))
 
             report = formula.summarize_identity(
@@ -235,7 +239,9 @@ class JsApi:
                         "theory": prof.get("theory"),
                         "stress": prof.get("stress"),
                         "reach": prof.get("reach"),
-                        "burst": prof.get("burst"),
+                        "startup": prof.get("startup"),
+            "startup_turn": prof.get("startup_turn"),
+            "peak_turn_damage": prof.get("peak_turn_damage"),
                         "clash_risk": prof.get("clash_risk"),
                         "cond_load": prof.get("cond_load"),
                         "score": prof.get("score"),
@@ -281,8 +287,8 @@ class JsApi:
         def _do() -> dict[str, Any]:
             payload_ = payload or {}
             tier = _tier_of(payload_.get("tier"))
-            static = float(payload_.get("static") or 0.0)
-            dynamic = float(payload_.get("dynamic") or 0.0)
+            static = float(payload_.get("static") if payload_.get("static") is not None else DEFAULT_STATIC)
+            dynamic = float(payload_.get("dynamic") if payload_.get("dynamic") is not None else DEFAULT_DYNAMIC)
             cond = bool(payload_.get("cond", True))
             pool = _pool(tier, static, dynamic, cond)
             values = {r["id"]: r for r in _value_pool(tier, static, dynamic, cond)}
@@ -306,7 +312,9 @@ class JsApi:
                     "theory": prof.get("theory"),
                     "stress": prof.get("stress"),
                     "reach": prof.get("reach"),
-                    "burst": prof.get("burst"),
+                    "startup": prof.get("startup"),
+            "startup_turn": prof.get("startup_turn"),
+            "peak_turn_damage": prof.get("peak_turn_damage"),
                     "clash_risk": prof.get("clash_risk"),
                     "cond_load": prof.get("cond_load"),
                     "score": prof.get("score"),
@@ -343,8 +351,8 @@ class JsApi:
                 raise ValueError("没有选择人格")
             identity = _load_identity(identity_id)
             tier = _tier_of(payload_.get("tier"))
-            static = float(payload_.get("static") or 0.0)
-            dynamic = float(payload_.get("dynamic") or 0.0)
+            static = float(payload_.get("static") if payload_.get("static") is not None else DEFAULT_STATIC)
+            dynamic = float(payload_.get("dynamic") if payload_.get("dynamic") is not None else DEFAULT_DYNAMIC)
             cond = bool(payload_.get("cond", True))
             prof = value.profile(identity, tier=tier, static=static,
                                  dynamic=dynamic, cond=cond)

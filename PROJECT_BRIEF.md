@@ -276,6 +276,22 @@ dot 手（持续分位与占比取大）/ 辅助 C（被动里给友方加伤害
 - 呼吸法实测：以实玛利し协会南部5科（带呼吸法）4 阶 168 伤、`crit_used 7`、`crit_damage 4`；
   余香 / 李箱LCB / 浮士德Seven 没有呼吸法，数值不变（500 / 135 / 391）。
 
+## 7.10 v0.7.0 启动速度 / 折叠与体系总览 / 回合轴事件流（2026-11-29）
+
+用户第 7 轮 5 条，逐条落点：
+
+| 要求 | 处理 |
+|---|---|
+| 「起爆速度」改名**启动速度**：达到巅峰要多久 | `value.STARTUP_RATIO = 0.7`、`startup_turn_of()`；用常规场景逐回合「直伤+持续」曲线找第一个 ≥ 70% 峰值的回合，`startup = (6-turn)/5`。`burst` 字段整体删除 |
+| 人格档案每栏可收缩；状态体系挪成「体系总览」按钮 | `.card.folded > *:not(.card-title){display:none}` + `bindFolds()` 自动注入「收起/展开」；`#status-card` 从页面删除，改成右上角 `#btn-status-overview` 打开的 `#status-modal` 弹层（ESC / 点遮罩关闭） |
+| 静态修正 / 动态修正有什么用 | 它们是伤害公式两个乘区 `(1+static)`、`(1+dynamic)`：静态=抗性+暴击+等级差汇总，动态=脆弱/拼点加成。对所有人**同比例缩放**，只改绝对值不改排序，做人格比较时是噪声 → 输入框删除，后端常量 `DEFAULT_STATIC = 0.15`、`DEFAULT_DYNAMIC = 0.0` 兜底 |
+| 回合轴要像卡牌游戏一样实时结算，要设计思路 | 新增事件流：`battle.simulate()` 逐条记 `{seq, kind, turn, …}`，`kind ∈ clash/coin/status/ammo/dot/followup/refill/turn_end`；`rotation` 透传，前端 `renderEvents()` 按 `seq` 渲染成「结算流水」。设计文档：`docs/07-回合轴实时预演.md` |
+| 方案存档删掉，简化为一个「保存」按钮 | 删除存档卡与 `lab-name/lab-load/lab-del`、`refreshLabList()`；保存按钮进「我方」卡，自动命名 `人格-回合数`，同名覆盖 |
+
+- 事件流实测（余香 R1）：clash 16 vs 10 胜 → coin1 10 点 12 伤 → 施加 2 层沉沦 → 弹药剩 5 → coin2 16 点 18 伤 → +3 级震颤 → 弹药 4 → 追击 2 枚 30 伤 → 回合末（震颤 0/6、沉沦 4/0）。
+- 踩坑：把 `_end_of_turn(...)` 全局替换成 `end_turn(detail, turn)` 时连函数体自身也被替换 → `RecursionError`；改回函数体内原调用即可。
+- 版本 0.7.0（`pyproject.toml` / `api.APP_VERSION` / `index.html` `v0.7.0` + `?v=14`）；测试 74 条（新增事件流串序 + 启动速度）。
+
 ## 8. 仓库
 
 - GitHub：<https://github.com/GZM-STAR/limbus-calc>（账号 GZM-STAR）

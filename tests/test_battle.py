@@ -234,6 +234,41 @@ def test_breath_consumption_is_bounded():
     assert final >= 0
 
 
+def _yuxiang():
+    import json
+
+    from limbus_calc.app import paths
+
+    path = paths.data_dir() / "identities" / "良秀脑叶公司E.G.O_余香·孤独.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def test_events_in_order():
+    """事件流：seq 递增、第一条是拼点、最后一条是回合末，中间有硬币和状态。"""
+    from limbus_calc.core import rotation
+
+    out = rotation.simulate(_yuxiang(), ["1", "2"], tier="4", static=0.15)
+    events = out["rows"][0]["events"]
+    assert events, "第一回合应该有事件"
+    assert events[0]["kind"] == "clash", events[0]["kind"]
+    assert events[-1]["kind"] == "turn_end", events[-1]["kind"]
+    seqs = [e["seq"] for e in events]
+    assert seqs == sorted(seqs), seqs
+    kinds = [e["kind"] for e in events]
+    assert "coin" in kinds and "status" in kinds, kinds
+    assert "followup" in kinds, kinds
+
+
+def test_events_empty_axis():
+    """空轴：每回合都有 events（空列表），不会崩。"""
+    from limbus_calc.core import rotation
+
+    out = rotation.simulate(_yuxiang(), [], tier="4", static=0.15)
+    assert out["turns"] == 6
+    assert all(isinstance(r["events"], list) for r in out["rows"])
+    assert all(not r["events"] for r in out["rows"])
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

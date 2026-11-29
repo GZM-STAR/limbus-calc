@@ -103,6 +103,7 @@ def simulate(
             "followup_damage": row.get("followup_damage") or 0,
             "followup_name": row.get("followup_name") or "",
             "refill": row.get("refill") or "",
+            "events": list(row.get("events") or []),
         })
 
     filled = sum(1 for r in rows if r["slot"] is not None)

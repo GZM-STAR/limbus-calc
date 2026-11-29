@@ -28,11 +28,11 @@ SCENARIOS: dict[str, dict[str, int]] = {
 WEIGHTS: dict[str, float] = {
     "damage": 0.50,   # 常规场景总伤
     "reach": 0.20,    # 达成率（现实 / 理论）
-    "burst": 0.15,    # 起爆速度（短战每回合 × 常规）
+    "startup": 0.15,  # 启动速度（打到自己巅峰单回合伤害要几回合）
     "stability": 0.15,  # 压力场景下的存活能力（1 - 拼点失败率）
 }
 
-FEATURES: tuple[str, ...] = ("damage", "reach", "burst", "stability")
+FEATURES: tuple[str, ...] = ("damage", "reach", "startup", "stability")
 
 
 def _axis(turns: int) -> list[str]:
@@ -119,6 +119,14 @@ def support_tags(identity: dict[str, Any], groups: dict[str, Any]) -> dict[str, 
     return {"support": bool(hits), "names": hits[:3], "count": len(hits)}
 
 
+STARTUP_RATIO = 0.7
+
+
+def startup_turn_of(item: dict[str, Any]) -> int:
+    """启动回合（第几回合达到巅峰单回合伤害的 70%）。"""
+    return int(item.get("startup_turn") or 99)
+
+
 def condition_load(identity: dict[str, Any], tier: str = "4") -> dict[str, Any]:
     """条件负载：多少条技能要靠「若…」或按层数加成才吃得满。"""
     total = gated = 0
@@ -146,10 +154,18 @@ def profile(identity: dict[str, Any], tier: str = "4", static: float = 0.15,
     real = normal["total_damage"]
     turns = max(1, stress["turns"])
     stable = 1.0 - stress["clash_lost"] / turns
-    # 起爆：短战每回合伤害 ÷ 常规每回合伤害，>1 说明前几回合就能打满
-    short_rate = short["total_damage"] / max(1, short["turns"])
-    normal_rate = real / max(1, normal["turns"])
-    burst = (short_rate / normal_rate) if normal_rate else 0.0
+    # 启动速度：先看本人格每回合伤害曲线，找到「巅峰单回合」，
+    # 再往回数——第几个回合就达到巅峰的 STARTUP_RATIO 倍，就是启动回合。
+    curve = [(r.get("direct") or 0) + (r.get("dot") or 0) for r in normal["rows"]]
+    peak = max(curve) if curve else 0
+    span = max(1, len(curve) - 1)
+    startup_turn = len(curve) or 1
+    for i, value in enumerate(curve, 1):
+        if peak and value >= STARTUP_RATIO * peak:
+            startup_turn = i
+            break
+    # 第 1 回合就巅峰 = 1.0；拖到最后一回合 = 0.0
+    startup = (len(curve) - startup_turn) / span if curve else 0.0
     load = condition_load(identity, tier)
     support = support_tags(identity, groups or {})
 
@@ -165,7 +181,9 @@ def profile(identity: dict[str, Any], tier: str = "4", static: float = 0.15,
         "reach": (stress["total_damage"] / top) if top else 0.0,
         "reach_normal": (real / top) if top else 0.0,
         "clash_risk": 1.0 - stable,
-        "burst": burst,
+        "startup": startup,
+        "startup_turn": startup_turn,
+        "peak_turn_damage": peak,
         "stability": stable,
         "dot_share": normal["dot_share"],
         "layers_per_turn": normal["layers_per_turn"],
@@ -190,17 +208,17 @@ def verdict(item: dict[str, Any], parts: dict[str, float] | None = None) -> dict
     parts = parts or {
         "damage": 0.5,
         "reach": item["reach"],
-        "burst": item["burst"],
+        "startup": item["startup"],
         "stability": item["stability"],
     }
-    reach, burst, risk = item["reach"], item["burst"], item["clash_risk"]
-    if parts["reach"] >= 0.6 and parts["burst"] >= 0.55:
+    reach, startup, risk = item["reach"], item["startup"], item["clash_risk"]
+    if parts["reach"] >= 0.6 and parts["startup"] >= 0.55:
         kind, label = "stable", "稳吃满"
     elif parts["reach"] <= 0.35 and parts["stability"] <= 0.55:
         kind, label = "fragile", "吃拼点"
     elif parts["reach"] <= 0.4:
         kind, label = "setup", "要铺场"
-    elif parts["burst"] <= 0.35:
+    elif parts["startup"] <= 0.35:
         kind, label = "slow", "慢热"
     else:
         kind, label = "normal", "常规"
@@ -211,8 +229,8 @@ def verdict(item: dict[str, Any], parts: dict[str, float] | None = None) -> dict
         notes.append(f"拼点压力下失败率 {risk * 100:.0f}%")
     if item["cond_load"] >= 0.9:
         notes.append("几乎每个技能都要条件加成才吃满")
-    if burst >= 1.05:
-        notes.append("前 3 回合就能打出常规节奏的伤害")
+    if startup_turn_of(item) <= 2:
+        notes.append(f"第 {startup_turn_of(item)} 回合就到自己的巅峰节奏")
     if item["followups"]:
         notes.append(f"被动追击 {item['followups']} 次已计入")
     return {"kind": kind, "label": label, "note": "；".join(notes) or "指标接近全场中位"}

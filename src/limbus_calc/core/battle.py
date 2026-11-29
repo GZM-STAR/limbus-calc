@@ -124,6 +124,29 @@ def simulate(
     breath_used = 0
     breath_extra = 0.0
     crit_credit = 0.0
+    events: list[dict[str, Any]] = []
+    event_seq = [0]
+    current: dict[str, Any] = {"evs": None}
+
+    def ev(kind: str, **kw: Any) -> None:
+        """记一条结算流水。
+
+        界面要靠这个顺序还原「这一手到底发生了什么」：拼点 → 逐枚硬币 →
+        每枚硬币上的状态施加 / 消耗 / 引爆 → 命中触发的持续伤害 → 回合末。
+        所以每一条都带 `seq`（全局流水号）和 `turn`。
+        """
+        event_seq[0] += 1
+        item: dict[str, Any] = {"seq": event_seq[0], "kind": kind}
+        item.update(kw)
+        events.append(item)
+        if current["evs"] is not None:
+            current["evs"].append(item)
+
+    def end_turn(detail: dict[str, Any], turn: int) -> None:
+        """跑完回合末三件事，并落一条 `turn_end` 流水。"""
+        _end_of_turn(enemy, mine, detail, enemy_coins, decay)
+        ev("turn_end", turn=turn, enemy=detail.get("snapshot") or {},
+           dot=detail.get("dot", 0))
 
     def _with_breath(value: int) -> float:
         """呼吸法：每命中一枚硬币消耗 1 层，按「强度×5%」概率暴击（暴击 +20% 伤害）。
@@ -143,6 +166,7 @@ def simulate(
         return value + extra
 
     for turn, slot in enumerate(axis, 1):
+        current["evs"] = []
         skill = _skill_by_slot(identity, slot)
         detail: dict[str, Any] = {
             "turn": turn,
@@ -156,17 +180,18 @@ def simulate(
             "skip": "",
             "status_delta": {},
             "snapshot": {},
+            "events": current["evs"],
         }
         if skill is None:
             detail["skip"] = "空槽未填" if not slot else "该行动槽没有技能"
-            _end_of_turn(enemy, mine, detail, enemy_coins, decay)
+            end_turn(detail, turn)
             rows.append(detail)
             continue
 
         real_tier = pick_tier(skill, tier)
         if real_tier is None:
             detail["skip"] = "wiki 未维护 %s 阶" % tier
-            _end_of_turn(enemy, mine, detail, enemy_coins, decay)
+            end_turn(detail, turn)
             rows.append(detail)
             continue
 
@@ -180,6 +205,8 @@ def simulate(
         detail["unclashable"] = bool(row["unclashable"])
         if row["unclashable"]:
             unclashable_hits += 1
+        ev("clash", turn=turn, slot=slot, name=row["name"], clash=row["clash"],
+           enemy=enemy_clash, win=win, unclashable=bool(row["unclashable"]))
 
         delta: dict[str, int] = {}
         turn_direct = 0
@@ -187,7 +214,7 @@ def simulate(
 
         if not win:
             clash_lost += 1
-            _end_of_turn(enemy, mine, detail, enemy_coins, decay)
+            end_turn(detail, turn)
             direct_total += 0
             dot_total += detail["dot"]
             hp = max(0, hp - detail["dot"])
@@ -207,7 +234,7 @@ def simulate(
             for op in (row.get("extras") or {}).get(0, []):
                 _apply_op(op, enemy, mine, delta)
             detail["status_delta"] = {k: v for k, v in delta.items() if v}
-            _end_of_turn(enemy, mine, detail, enemy_coins, decay)
+            end_turn(detail, turn)
             rows.append(detail)
             continue
 
@@ -220,9 +247,15 @@ def simulate(
             if applied:
                 applied_layers += applied.get("layers", 0)
                 applied_intensity += applied.get("intensity", 0)
+            ev("status", turn=turn, coin=0, phase="使用时", op=op.get("op"),
+               name=op.get("name"), n=op.get("n"), target=op.get("target"))
 
         for idx, value in enumerate(row["coins"], 1):
-            turn_direct += _with_breath(row["damage_per_coin"][idx - 1])
+            raw = row["damage_per_coin"][idx - 1]
+            got = _with_breath(raw)
+            turn_direct += got
+            ev("coin", turn=turn, coin=idx, points=row["coins"][idx - 1],
+               damage=iround(got), crit=iround(got - raw) if got > raw else 0)
             for op in row["effects"].get(idx, []):
                 shift, _ = _burst_of(op, enemy)
                 confusion_shift += shift
@@ -230,13 +263,22 @@ def simulate(
                 if applied:
                     applied_layers += applied.get("layers", 0)
                     applied_intensity += applied.get("intensity", 0)
+                ev("status", turn=turn, coin=idx, phase="命中时", op=op.get("op"),
+                   name=op.get("name"), n=op.get("n"), target=op.get("target"),
+                   burst=bool(shift))
             # 弹药这类自资源：每枚硬币消耗 1 发
             for op in (row.get("extras") or {}).get(idx, []):
                 if op.get("op") == "consume" and ammo_name and op.get("name") == ammo_name:
                     ammo = max(0, ammo - min(int(op.get("n") or 0), ammo))
+                    ev("ammo", turn=turn, coin=idx, name=op.get("name"), left=ammo)
                 elif op.get("op") == "apply":
                     _apply_op(op, enemy, mine, delta)
-            turn_dot += _trigger_on_hit(enemy, detail["dmg_kind"])
+                    ev("status", turn=turn, coin=idx, phase="命中时", op="apply",
+                       name=op.get("name"), n=op.get("n"), target=op.get("target"))
+            hit = _trigger_on_hit(enemy, detail["dmg_kind"])
+            turn_dot += hit
+            if hit:
+                ev("dot", turn=turn, coin=idx, damage=hit)
 
         # —— 追击（被动）：余香·孤独的「砰。砰。」 ——
         if rule and cond and ammo >= 1 and turn not in done_turns:
@@ -263,6 +305,11 @@ def simulate(
                         if op.get("op") == "consume" and op.get("name") == ammo_name:
                             ammo = max(0, ammo - int(op.get("n") or 0))
                     turn_dot += _trigger_on_hit(enemy, detail["dmg_kind"])
+                for i, _v in enumerate(fo_row["coins"], 1):
+                    ev("coin", turn=turn, coin=i, source="追击",
+                       points=fo_row["coins"][i - 1],
+                       damage=iround(fo_row["damage_per_coin"][i - 1]))
+                ev("followup", turn=turn, name=fo_row["name"], damage=fo_row["damage"])
                 followups += 1
                 done_turns.add(turn)
                 detail["followup"] = True
@@ -275,6 +322,7 @@ def simulate(
             refills += 1
             detail["refill"] = rule["refill_name"]
             detail["refill_turn"] = turn
+            ev("refill", turn=turn, name=rule["refill_name"], ammo=ammo)
 
         turn_direct = iround(turn_direct)
         detail["direct"] = turn_direct
@@ -286,7 +334,7 @@ def simulate(
         peak_layers = max(peak_layers, max((enemy[n]["layers"] for n in statuses.DEBUFFS), default=0))
 
         direct_total += turn_direct
-        _end_of_turn(enemy, mine, detail, enemy_coins, decay)
+        end_turn(detail, turn)
         dot_total += detail["dot"]
         damage_now = turn_direct + detail["dot"]
         hp = max(0, hp - damage_now)

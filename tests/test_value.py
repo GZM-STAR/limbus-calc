@@ -55,7 +55,7 @@ def main() -> int:
         "reach",
         "reach_normal",
         "clash_risk",
-        "burst",
+        "startup",
         "stability",
         "dot_share",
         "layers_per_turn",
@@ -69,7 +69,7 @@ def main() -> int:
     check("理论上限最高", prof["theory"] >= prof["damage"] >= 0)
     check("压力伤害不高于理论上限", 0 <= prof["stress"] <= prof["theory"])
     check("达成率落在 [0,1]", 0.0 <= prof["reach"] <= 1.0, str(prof["reach"]))
-    check("起爆口径为正数", prof["burst"] > 0, str(prof["burst"]))
+    check("启动速度落在 [0,1]", 0.0 <= prof["startup"] <= 1.0, str(prof["startup"]))
     check("条件负载在 [0,1]", 0.0 <= prof["cond_load"] <= 1.0, str(prof["cond_load"]))
     check("余香四阶四个技能都带条件", prof["cond_gated"] >= 3, str(prof["cond_gated"]))
     check("追击次数记进画像", prof["followups"] >= 1, str(prof["followups"]))
@@ -83,9 +83,9 @@ def main() -> int:
     check("判定带标签与说明", rows[0]["verdict"]["label"] and rows[0]["verdict"]["note"])
 
     fake_low = dict(prof)
-    fake_low.update({"id": "x-low", "damage": 0, "stress": 0, "burst": 0.1, "cond_load": 1.0})
+    fake_low.update({"id": "x-low", "damage": 0, "stress": 0, "startup": 0.1, "cond_load": 1.0})
     fake_high = dict(prof)
-    fake_high.update({"id": "x-high", "damage": 9999, "stress": 9999, "burst": 2.0, "cond_load": 0.0})
+    fake_high.update({"id": "x-high", "damage": 9999, "stress": 9999, "startup": 1.0, "cond_load": 0.0})
     pair = value.score_rows([fake_low, fake_high])
     check("高分档分数更高", pair[1]["score"] > pair[0]["score"],
           "%s vs %s" % (pair[0]["score"], pair[1]["score"]))

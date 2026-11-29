@@ -531,7 +531,7 @@
   };
 
   function renderStatusRules(pack) {
-    var host = $('status-area');
+    var host = $('status-modal-body');
     if (!host) return;
     host.innerHTML = '';
     if (!pack || !pack.rules || !pack.rules.length) {
@@ -574,7 +574,7 @@
   function loadStatusRules() {
     return call('status_rules').then(function (res) {
       if (!res.ok) {
-        var host = $('status-area');
+        var host = $('status-modal-body');
         if (host) {
           host.innerHTML = '';
           host.appendChild(el('span', 'hint', '状态规则读取失败：' + res.error));
@@ -654,6 +654,7 @@
       ['拼点失败', (b.clash_lost || 0) + ' 次']
     ];
     if (v) {
+      if (v.startup_turn) stats.push(['启动', 'R' + v.startup_turn + '（' + Math.round((v.startup || 0) * 100) + '%）']);
       stats.push(['压力达成', Math.round((v.reach || 0) * 100) + '%']);
       stats.push(['综合分', v.score == null ? '—' : v.score]);
     }
@@ -782,7 +783,7 @@
     var table = el('table', 'grid rank-table');
     var thead = el('thead'), trh = el('tr');
     [['#', 1], ['人格', 0], ['罪人', 0], ['综合分', 1], ['类型', 0], ['判定', 0],
-     ['拼点', 1], ['现实', 1], ['压力', 1], ['达成率', 1], ['起爆', 1], ['持续', 1],
+     ['拼点', 1], ['现实', 1], ['压力', 1], ['达成率', 1], ['启动', 1], ['持续', 1],
      ['挂层/回合', 1]].forEach(function (c) {
       trh.appendChild(el('th', c[1] ? 'num' : null, c[0]));
     });
@@ -813,7 +814,7 @@
       tr.appendChild(el('td', 'num', r.damage));
       tr.appendChild(el('td', 'num', r.stress == null ? '—' : r.stress));
       tr.appendChild(el('td', 'num', r.reach == null ? '—' : Math.round(r.reach * 100) + '%'));
-      tr.appendChild(el('td', 'num', r.burst == null ? '—' : Number(r.burst).toFixed(2)));
+      tr.appendChild(el('td', 'num', r.startup_turn ? ('R' + r.startup_turn) : '—'));
       tr.appendChild(el('td', 'num', Math.round((r.dot_share || 0) * 100) + '%'));
       tr.appendChild(el('td', 'num', r.layers_per_turn));
       tbody.appendChild(tr);
@@ -896,7 +897,7 @@
 
   // 把「拉表」页当前选择带过来
   function syncFromCalc() {
-    var s = $('in-sinner'), i = $('in-identity'), t = $('in-tier'), st = $('in-static');
+    var s = $('in-sinner'), i = $('in-identity'), t = $('in-tier');
     if (s && s.value && labEl('lab-sinner').value !== s.value) {
       labEl('lab-sinner').value = s.value;
       loadLabIdentities(s.value).then(function () {
@@ -907,9 +908,7 @@
       loadLabDetail(i.value);
     }
     if (t) labEl('lab-tier').value = t.value;
-    if (st) labEl('lab-static').value = st.value;
     lab.tier = labEl('lab-tier').value;
-    lab.static = parseFloat(labEl('lab-static').value) || 0;
   }
 
   function loadLabIdentities(sinner, preferId) {
@@ -1064,7 +1063,6 @@
     var payload = {
       identity: lab.identity,
       tier: lab.tier,
-      static: lab.static,
       dynamic: 0,
       sequence: labSequence(lab.turns),
       enemy_clash: lab.enemyClash,
@@ -1159,7 +1157,8 @@
       '口径：拼点 = 最高那枚硬币的点数（正面技能就是最后一枚，负硬币威力技能是首枚）；' +
       '直伤 = 本回合各枚点数之和 × 乘区；持续 = 破裂/沉沦（命中触发）+ 烧伤（回合末）+ 流血（敌方掷币）。' +
       '「无法拼点」的技能直接结算。挂层只算五个负面状态。' +
-      '未建模：追击、反击转强化三、被动条件增伤、技能转化（守备转 3 技能）。'));
+      '未建模：反击转强化三、技能转化（守备转 3 技能）。'));
+    renderEvents(d);
   }
 
   function bindLab() {
@@ -1167,9 +1166,6 @@
     labEl('lab-identity').addEventListener('change', function () { loadLabDetail(this.value); });
     labEl('lab-tier').addEventListener('change', function () {
       lab.tier = this.value; runLab();
-    });
-    labEl('lab-static').addEventListener('change', function () {
-      lab.static = parseFloat(this.value) || 0; runLab();
     });
     labEl('lab-enemy-clash').addEventListener('change', function () {
       lab.enemyClash = parseInt(this.value, 10) || 0; runLab();
@@ -1192,49 +1188,11 @@
       lab.decay = this.checked; runLab();
     });
     labEl('lab-save').addEventListener('click', saveLab);
-    labEl('lab-load').addEventListener('change', function () {
-      if (this.value) loadLab(this.value);
-    });
-    labEl('lab-del').addEventListener('click', function () {
-      var id = labEl('lab-load').value;
-      if (!id) return toast('先在右边选一个要删的方案', 'bad');
-      call('delete_lab', id).then(function (res) {
-        if (!res.ok) return toast('删除失败：' + res.error, 'bad');
-        toast('已删除：' + id);
-        refreshLabList(id);
-      });
-    });
-    refreshLabList();
-  }
-
-  function refreshLabList(keep) {
-    call('list_labs').then(function (res) {
-      if (!res.ok) return;
-      var sel = labEl('lab-load');
-      var cur = keep || sel.value;
-      sel.innerHTML = '';
-      var ph = el('option', null, '载入已存方案…');
-      ph.value = '';
-      sel.appendChild(ph);
-      (res.data || []).forEach(function (it) {
-        var o = el('option', null, it.title + '（' + it.identity_name + ' · ' + it.turns + ' 回合）');
-        o.value = it.id;
-        sel.appendChild(o);
-      });
-      if (cur) sel.value = cur;
-      if (!(res.data || []).length) {
-        labEl('lab-save-hint').textContent = '还没有存过方案。起个名字，点「保存」就会存到 labs\\ 下。';
-      }
-    });
   }
 
   function saveLab() {
     if (!lab.identity) return toast('先选人格再保存', 'bad');
-    var name = (labEl('lab-name').value || '').trim();
-    if (!name) {
-      name = (lab.detail && lab.detail.name ? lab.detail.name : lab.identity) + '-' + lab.turns + '回合';
-      labEl('lab-name').value = name;
-    }
+    var name = ((lab.detail && lab.detail.name) || lab.identity) + '-' + lab.turns + '回合';
     var payload = {
       name: name,
       identity: lab.identity,
@@ -1252,7 +1210,6 @@
       if (!res.ok) return toast('保存失败：' + res.error, 'bad');
       toast('已保存：' + name);
       labEl('lab-save-hint').textContent = '已存到 ' + res.data.file;
-      refreshLabList(res.data.id);
     });
   }
 
@@ -1260,9 +1217,7 @@
     call('load_lab', id).then(function (res) {
       if (!res.ok) return toast('载入失败：' + res.error, 'bad');
       var d = res.data || {};
-      labEl('lab-name').value = d.title || '';
       lab.tier = d.tier || '4';
-      lab.static = typeof d.static === 'number' ? d.static : 0.15;
       lab.cond = d.cond !== false;
       lab.decay = d.decay !== false;
       lab.enemyClash = d.enemy_clash || 10;
@@ -1272,7 +1227,6 @@
       lab.turns = seq.length || 6;
       lab.sequence = seq;
       labEl('lab-tier').value = String(lab.tier);
-      labEl('lab-static').value = String(lab.static);
       labEl('lab-cond').checked = lab.cond;
       labEl('lab-decay').checked = lab.decay;
       labEl('lab-enemy-clash').value = String(lab.enemyClash);
@@ -1301,6 +1255,109 @@
     });
   }
 
+  // ---------------- 结算流水（回合轴实时推演） ----------------
+
+  var EVENT_TAG = {
+    clash: '拼点', coin: '硬币', status: '状态', ammo: '弹药',
+    dot: '持续', followup: '追击', refill: '装填', turn_end: '回合末'
+  };
+
+  function eventText(e) {
+    if (e.kind === 'clash') {
+      return '拼点 ' + (e.clash === null ? '—' : e.clash) + ' vs ' + e.enemy + '：' +
+        (e.unclashable ? '无法拼点，直接结算' : (e.win ? '胜，打满' : '负，本回合空过'));
+    }
+    if (e.kind === 'coin') {
+      return (e.source ? e.source + '·' : '') + '第 ' + e.coin + ' 枚 ' + e.points +
+        ' 点 → ' + e.damage + ' 伤' + (e.crit ? '（暴击 +' + e.crit + '）' : '');
+    }
+    if (e.kind === 'status') {
+      var verb = e.op === 'apply' ? '施加' : (e.op === 'level' ? '增加' : '减少');
+      var who = e.target === 'self' ? '自身' : '敌方';
+      var unit = e.op === 'level' ? ' 级强度 ' : ' 层 ';
+      return (e.coin === 0 ? '使用时：' : '') + who + verb + e.n + unit + e.name +
+        (e.burst ? '｜引爆（层数 -1）' : '');
+    }
+    if (e.kind === 'ammo') return e.name + ' 剩 ' + e.left + ' 发';
+    if (e.kind === 'dot') return '命中触发持续伤害 ' + e.damage;
+    if (e.kind === 'followup') return '被动追击「' + e.name + '」' + e.damage + ' 伤';
+    if (e.kind === 'refill') return '弹药打空 → 「' + e.name + '」装填至 ' + e.ammo;
+    if (e.kind === 'turn_end') {
+      var keys = Object.keys(e.enemy || {});
+      var txt = keys.map(function (k) {
+        return k + ' ' + e.enemy[k].layers + ' 层/' + e.enemy[k].intensity + ' 级';
+      }).join('、');
+      return '回合末' + (e.dot ? '（持续 ' + e.dot + ' 伤）' : '') + '：敌方 ' + (txt || '无状态');
+    }
+    return '';
+  }
+
+  function renderEvents(d) {
+    var host = labEl('lab-events');
+    if (!host) return;
+    host.innerHTML = '';
+    var rows = (d && d.rows) || [];
+    if (!rows.length) {
+      host.appendChild(el('span', 'hint', '空轴。把技能拖进回合槽，这里会逐步列出结算顺序。'));
+      return;
+    }
+    rows.forEach(function (r) {
+      var box = el('div', 'ev-turn');
+      var head = el('div', 'ev-head');
+      head.appendChild(el('span', 'ev-turn-no', 'R' + r.turn));
+      head.appendChild(el('span', 'ev-turn-name', r.name || '（空槽）'));
+      if (r.damage || r.dot) {
+        head.appendChild(el('span', 'ev-turn-sum', '+' + ((r.damage || 0) + (r.dot || 0)) + ' 伤'));
+      }
+      box.appendChild(head);
+      var list = el('ol', 'ev-list');
+      (r.events || []).forEach(function (e) {
+        var li = el('li', 'ev-item ev-' + e.kind);
+        li.appendChild(el('span', 'ev-tag', EVENT_TAG[e.kind] || e.kind));
+        li.appendChild(el('span', 'ev-text', eventText(e)));
+        list.appendChild(li);
+      });
+      if (!(r.events || []).length) {
+        list.appendChild(el('li', 'ev-item', r.note || '—'));
+      }
+      box.appendChild(list);
+      host.appendChild(box);
+    });
+  }
+
+  // ---------------- 折叠 / 体系总览弹层 ----------------
+
+  function bindFolds() {
+    var cards = document.querySelectorAll('#view-calc .card');
+    Array.prototype.forEach.call(cards, function (card) {
+      if (card.querySelector('.fold-btn')) return;
+      var title = card.querySelector('.card-title');
+      if (!title) return;
+      var btn = el('button', 'fold-btn', '收起');
+      btn.type = 'button';
+      btn.addEventListener('click', function () {
+        var folded = card.classList.toggle('folded');
+        btn.textContent = folded ? '展开' : '收起';
+      });
+      title.appendChild(btn);
+    });
+  }
+
+  function bindStatusModal() {
+    var modal = $('status-modal');
+    var open = $('btn-status-overview');
+    var close = $('btn-status-close');
+    if (!modal) return;
+    if (open) open.addEventListener('click', function () { modal.hidden = false; });
+    if (close) close.addEventListener('click', function () { modal.hidden = true; });
+    modal.addEventListener('click', function (ev) {
+      if (ev.target === modal) modal.hidden = true;
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') modal.hidden = true;
+    });
+  }
+
   function bindRankButtons() {
     var btn = $('btn-rank');
     if (btn) btn.addEventListener('click', loadRank);
@@ -1326,8 +1383,6 @@
       var payload = {
         identity: identity,
         tier: $('in-tier').value,
-        static: Number($('in-static').value || 0),
-        dynamic: Number($('in-dynamic').value || 0),
         cond: true
       };
 
@@ -1349,8 +1404,6 @@
 
     $('btn-reset').addEventListener('click', function () {
       $('in-tier').value = '4';
-      $('in-static').value = '0.15';
-      $('in-dynamic').value = '0';
       var host = $('result-area');
       host.className = 'result empty';
       host.innerHTML = '';
@@ -1390,6 +1443,8 @@
 
     loadSettings();
     loadStatusRules();
+    bindFolds();
+    bindStatusModal();
     loadSinners();
   }
 

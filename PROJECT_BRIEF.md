@@ -24,7 +24,7 @@
 - [x] 架构骨架 + 桌面壳 pywebview 6.2.1 + WebView2；exe 与 `_internal/` 同级，双击可启动
 - [x] 界面上线：侧栏 + 四个页面；设置页由 JSON schema 生成
 - [x] 前后端桥全通（app_info / settings / identities / calc / simulate / status_rules / rank / labs / open_*）
-- [x] 更名 **霍恩海姆体检所** + 自绘 logo（`assets/icon.ico`）+ 桌面快捷方式
+- [x] 更名 **霍恩海姆研究所** + 自绘 logo（`assets/icon.ico`）+ 桌面快捷方式
 - [x] 数据来源：`tools/fetch_wiki.py` 抓灰机 wiki → **12 罪人 / 188 个人格**
 - [x] 公式内核 `core/formula.py` + 与用户实测对拍（余香 1 技 10/16 → 拼点 16、伤害 26）
 - [x] 负硬币威力支持（狐雨 −2、准执柄者 −12，已用 gacha-data 交叉验证不是抓错）
@@ -70,7 +70,7 @@
 ## 3. 文件结构与命名
 
 ```
-霍恩海姆体检所.exe     成品入口（双击即开，与 _internal/ 同级）
+霍恩海姆研究所.exe     成品入口（双击即开，与 _internal/ 同级）
 _internal/            打包运行时（PyInstaller onedir，不能挪走）
 assets/               logo 源稿 + icon.ico
 main.py               入口（--window=xxx 选窗口，--debug 开 F12）
@@ -139,7 +139,7 @@ build/LimbusCalc.spec PyInstaller 配置
 - 单测：`.venv\Scripts\python.exe tests\run_all.py`（venv 里没装 pytest）
 - 界面自检：`.venv\Scripts\python.exe tools\ui_check.py --shot`（出图到 `docs/img/`，`--clean` 清生成物）
 - 打包：`.venv\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build\tmp build\LimbusCalc.spec`
-- 出成品：把 `dist\霍恩海姆体检所\*` 全部覆盖到项目根，再删 `dist`、`build\tmp`
+- 出成品：把 `dist\霍恩海姆研究所\*` 全部覆盖到项目根，再删 `dist`、`build\tmp`
 - 改界面不重打包：项目根的 `html/` 就是运行时目录（exe 同级优先），改完重启程序即可
 
 ## 5.5 已验算的数字（改口径前先看这里）
@@ -153,9 +153,11 @@ build/LimbusCalc.spec PyInstaller 配置
 | 狐雨 4 阶 | 硬币 6/4/2、10/7/4/1、18/11/4、10/5（负硬币递减）；6 回合 91 |
 | 准执柄者 S3 4 阶 | 硬币 **30 / 18 / 6**（硬币威力 −12） |
 | 李箱LCB 4 阶 伤转 | 13 / 23 / 35 → **120** |
-| 全人格榜前三 | 余香·孤独 **500**、李箱蜘蛛巢食指父辈 416、鸿璐鸿园的君主 413 |
-| 定位分布（188 张） | 输出手 21 / 叠层手 21 / 输出+叠层 35 / 平稳 111 |
-| 单测 | `test_damage` 11 + `test_statuses` 11 + `test_battle` 13 = **35 条全过** |
+| 呼吸法验证 | 以实玛利し协会南部5科 4 阶总伤 **168**、`crit_used 7`、`crit_damage 4`（强度 8 → 40% 暴击率） |
+| 全人格榜（按综合分）前三 | 鸿璐S公司推奴人 93.7（431）、鸿璐鸿园的君主 91.1（438）、奥提斯LCA瓦吉特先锋三队队长 84.7 |
+| 余香在榜上的位置 | 综合分 83.1（现实 500 / 压力 266 / 达成 53% / 拼点上限 23） |
+| 类型分布（188 张） | 输出手 74 / 拼点手 80 / dot 手 3 / 辅助C 31；标签叠加 83 / 76 / 3 / 73 |
+| 单测 | `test_damage` 11 + `test_statuses` 11 + `test_battle` 13 + `test_value` 32 = **67 条全过** |
 
 ## 6. 代码风格
 
@@ -244,14 +246,35 @@ build/LimbusCalc.spec PyInstaller 配置
 | 起爆速度 | 短战（3 回合 / HP900 / 拼点 14）每回合 ÷ 常规每回合 | 15% |
 | 稳定性 | 常规 6 回合逐回合伤害均衡度 | 15% |
 
-- 代码：src\limbus_calc\core\value.py（SCENARIOS / WEIGHTS / FEATURES / profile() / erdict() / score_rows()）
-- 接口：JsApi.value_report({identity,...})；
-ank_identities() 排序改为综合分并附 	heory/stress/reach/burst/score/verdict；calc() 附带 alue
-- 界面：定位榜列改为「综合分 / 判定 / 现实 / 压力 / 达成率 / 起爆 / 持续 / 挂层」，判定用彩色小标签；calc 摘要多「压力达成 / 综合分」
-- 文档：docs\06-实用价值模型.md
+- 代码：`src/limbus_calc/core/value.py`（SCENARIOS / WEIGHTS / FEATURES / profile() / verdict() / score_rows()）
+- 接口：`JsApi.value_report({identity,...})`；`rank_identities()` 排序改为综合分并附 theory/stress/reach/burst/score/verdict；`calc()` 附带 value
+- 界面：榜单列改为「综合分 / 判定 / 现实 / 压力 / 达成率 / 起爆 / 持续 / 挂层」，判定用彩色小标签；calc 摘要多「压力达成 / 综合分」
+- 文档：`docs/06-实用价值模型.md`
 - 判定标签：稳吃满 / 吃拼点 / 要铺场 / 慢热 / 常规 —— 由四项百分位组合得出，note 里写清「差多少、失败率、条件负载」
 
 **已知局限（写清楚比藏起来强）**：敌方只有拼点值 / 血量 / 硬币数三个参数；没算队友增益（共鸣/支援型被低估）；条件一律按满足算（条件负载只提示不扣分）；短战只取 3 回合一个点；多动连锁只到每回合 1 次追击。
+
+## 7.9 v0.6.0 呼吸法暴击 / 四类结论 / 更名研究所（2026-11-29）
+
+用户提了 5 条，逐条落点：
+
+| 要求 | 处理 |
+|---|---|
+| 队友增益不算，但**呼吸法必须算** | `battle._with_breath()`：每枚硬币命中前按 `min(1, 强度×5%)` 的概率折算 `伤害×0.2` 的期望增伤，消耗 1 层；层数耗尽即止。输出里多 `crit_used` / `crit_damage` |
+| 敌方抗性 / 混乱条暂不考虑 | 仍然只有拼点值 / 血量 / 硬币数。`docs/06` 局限一节写明 |
+| 问「短战只取 3 回合一个点」 | 就是只量了一个长度：3 回合 / HP 900。起爆 = 短战每回合 ÷ 常规每回合。想扩展成 1/2/3 三个点，改 `value.SCENARIOS` 即可 |
+| 追击一回合一次就够 | 规则表 `FOLLOWUP[..]["per_turn"] = 1`，已经是一回合一次，不改 |
+| 体检所 → **霍恩海姆研究所**，导航按数据模型重做 | `APP_NAME`、`LimbusCalc.spec`、`<title>`、README、brief 全改；导航顺序变为 人格档案 → 实战演练 → 结论榜 → 设置 → 关于 |
+
+**四类结论**（`value.classify_types`）：输出手（伤害分位，已扣持续占比）/ 拼点手（`clash_ceiling` 分位）/
+dot 手（持续分位与占比取大）/ 辅助 C（被动里给友方加伤害·威力·攻击容量·暴击，命中即 0.80）。
+主类型只从伤害向三维里取最高，只有最高分位 < 0.45 且命中辅助时，主类型才落到「辅助C」。
+
+- 辅助判定实现：按「罪人|代号」取被动组，把 desc / desc2 / condition / trigger 按句切开，
+  同句里同时出现「友方·队友·我方·全体·其他罪人」+「伤害·威力·攻击容量·暴击」+「提升·增加·提高·额外·+」才算，
+  避免「使自身获得」这种自 buff 被误判。命中 73/188 张。
+- 呼吸法实测：以实玛利し协会南部5科（带呼吸法）4 阶 168 伤、`crit_used 7`、`crit_damage 4`；
+  余香 / 李箱LCB / 浮士德Seven 没有呼吸法，数值不变（500 / 135 / 391）。
 
 ## 8. 仓库
 

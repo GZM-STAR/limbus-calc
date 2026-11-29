@@ -27,9 +27,9 @@ from ..core import battle, formula, passives, rotation, statuses, value
 from . import paths
 from .settings import Settings
 
-APP_NAME = "霍恩海姆体检所"
+APP_NAME = "霍恩海姆研究所"
 #: 版本号只在这里改 —— 界面、报告、git tag 都从这读
-APP_VERSION = "0.5.0"
+APP_VERSION = "0.6.0"
 #: 参与计算的同步阶段（1/2 阶按用户口径下线）
 SUPPORTED_TIERS = formula.SUPPORTED_TIERS
 DEFAULT_TIER = formula.DEFAULT_TIER
@@ -240,6 +240,12 @@ class JsApi:
                         "cond_load": prof.get("cond_load"),
                         "score": prof.get("score"),
                         "verdict": prof.get("verdict"),
+                        "type": prof.get("type"),
+                        "type_note": prof.get("type_note"),
+                        "tags": prof.get("tags") or [],
+                        "clash": prof.get("clash"),
+                        "support": prof.get("support"),
+                        "support_names": prof.get("support_names") or [],
                     }
                     break
             report["passives"] = passives.for_identity(
@@ -305,6 +311,13 @@ class JsApi:
                     "cond_load": prof.get("cond_load"),
                     "score": prof.get("score"),
                     "verdict": prof.get("verdict"),
+                    "type": prof.get("type"),
+                    "type_note": prof.get("type_note"),
+                    "tags": prof.get("tags") or [],
+                    "clash": prof.get("clash"),
+                    "support": prof.get("support"),
+                    "support_names": prof.get("support_names") or [],
+                    "crit_used": prof.get("crit_used"),
                 })
             rows.sort(key=lambda r: (r["score"] or 0, r["damage"]), reverse=True)
             return {
@@ -584,16 +597,18 @@ def _pool(tier: str, static: float, dynamic: float, cond: bool) -> list[dict[str
 
 @lru_cache(maxsize=8)
 def _value_pool(tier: str, static: float, dynamic: float, cond: bool) -> list[dict[str, Any]]:
-    """全体人格的「实用价值」画像（含综合分）—— 同参数只算一次，188 张约 0.2 s。"""
+    """全体人格的「实用价值」画像（含综合分与四类判定）—— 同参数只算一次。"""
+    groups = passives.load(paths.data_dir()).get("groups") or {}
     profiled: list[dict[str, Any]] = []
     for identity in _identity_cache().values():
         try:
             profiled.append(
-                value.profile(identity, tier=tier, static=static, dynamic=dynamic, cond=cond)
+                value.profile(identity, tier=tier, static=static, dynamic=dynamic,
+                              cond=cond, groups=groups)
             )
         except Exception:  # noqa: BLE001 - 单张数据有问题不该拖垮整张榜
             continue
-    return value.score_rows(profiled)
+    return value.classify_types(value.score_rows(profiled))
 
 
 def _slim(sim: dict[str, Any]) -> dict[str, Any]:
@@ -602,7 +617,8 @@ def _slim(sim: dict[str, Any]) -> dict[str, Any]:
         "tier", "axis", "turns", "direct_damage", "dot_damage", "total_damage",
         "dot_share", "avg_per_turn", "hp_left", "kill_turn", "clash_lost",
         "unclashable", "applied_layers", "applied_intensity", "layers_per_turn",
-        "peak_layers", "confusion_shift", "crit_chance", "enemy_final", "self_final",
+        "peak_layers", "confusion_shift", "crit_chance", "crit_used", "crit_damage",
+        "enemy_final", "self_final",
         "followups", "refills", "ammo_left", "followup_note",
     )
     out = {k: sim.get(k) for k in keep}
@@ -622,6 +638,7 @@ def _slim(sim: dict[str, Any]) -> dict[str, Any]:
             "followup_damage": r.get("followup_damage") or 0,
             "followup_name": r.get("followup_name") or "",
             "refill": r.get("refill") or "",
+            "crit_extra": r.get("crit_extra") or 0,
         }
         for r in sim.get("rows") or []
     ]

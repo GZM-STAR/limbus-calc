@@ -424,7 +424,16 @@
       bar.appendChild(box);
     });
 
-    if (data.role) {
+    if (data.value && data.value.type) {
+      var typeBox = el('div', 'stat');
+      typeBox.appendChild(el('span', 'stat-k', '类型'));
+      typeBox.appendChild(typeBadge(data.value));
+      bar.appendChild(typeBox);
+      var tagBox = el('div', 'stat');
+      tagBox.appendChild(el('span', 'stat-k', '标签'));
+      tagBox.appendChild(tagList(data.value.tags));
+      bar.appendChild(tagBox);
+    } else if (data.role) {
       var roleBox = el('div', 'stat');
       roleBox.appendChild(el('span', 'stat-k', '定位'));
       roleBox.appendChild(roleBadge(data.role));
@@ -578,6 +587,13 @@
 
   /* ---------------- 六回合战斗模拟 ---------------- */
 
+  var TYPE_CLASS = {
+    '输出手': 'role-dps',
+    '拼点手': 'role-clash',
+    'dot手': 'role-dot',
+    '辅助C': 'role-support'
+  };
+
   function roleBadge(role) {
     var span = el('span', 'role-badge role-' + ((role && role.kind) || 'steady'),
       (role && role.label) || '—');
@@ -585,6 +601,25 @@
       span.title = role.reasons.join('；');
     }
     return span;
+  }
+
+  function typeBadge(v) {
+    if (!v || !v.type) return el('span', 'hint', '—');
+    var span = el('span', 'role-badge ' + (TYPE_CLASS[v.type] || 'role-steady'), v.type);
+    var note = v.type_note || '';
+    if (v.support_names && v.support_names.length) {
+      note += '（被动：' + v.support_names.join('、') + '）';
+    }
+    if (note) span.title = note;
+    return span;
+  }
+
+  function tagList(tags) {
+    var box = el('span', 'tag-list');
+    (tags || []).forEach(function (t) {
+      box.appendChild(el('span', 'mini-tag ' + (TYPE_CLASS[t] || ''), t));
+    });
+    return box;
   }
 
   function deltaText(delta) {
@@ -705,18 +740,22 @@
       counts[r.role] = (counts[r.role] || 0) + 1;
     });
     var vcounts = {};
+    var tcounts = {};
     rankState.rows.forEach(function (r) {
       var k = (r.verdict && r.verdict.label) || '—';
       vcounts[k] = (vcounts[k] || 0) + 1;
+      if (r.type) tcounts[r.type] = (tcounts[r.type] || 0) + 1;
     });
     var best = rankState.rows[0];
     [
       ['人格数', pack.count],
       ['阶段', pack.tier + ' 阶'],
       ['综合分最高', best ? best.name + ' ' + best.score : '—'],
-      ['稳吃满', (vcounts['稳吃满'] || 0) + ' 张'],
-      ['吃拼点', (vcounts['吃拼点'] || 0) + ' 张'],
-      ['输出 + 叠层', (counts.hybrid || 0) + ' 张']
+      ['输出手', (tcounts['输出手'] || 0) + ' 张'],
+      ['拼点手', (tcounts['拼点手'] || 0) + ' 张'],
+      ['dot 手', (tcounts['dot手'] || 0) + ' 张'],
+      ['辅助 C', (tcounts['辅助C'] || 0) + ' 张'],
+      ['稳吃满', (vcounts['稳吃满'] || 0) + ' 张']
     ].forEach(function (kv) {
       var box = el('div', 'stat');
       box.appendChild(el('span', 'stat-k', kv[0]));
@@ -742,8 +781,8 @@
     }
     var table = el('table', 'grid rank-table');
     var thead = el('thead'), trh = el('tr');
-    [['#', 1], ['人格', 0], ['罪人', 0], ['综合分', 1], ['判定', 0], ['定位', 0],
-     ['现实', 1], ['压力', 1], ['达成率', 1], ['起爆', 1], ['持续', 1],
+    [['#', 1], ['人格', 0], ['罪人', 0], ['综合分', 1], ['类型', 0], ['判定', 0],
+     ['拼点', 1], ['现实', 1], ['压力', 1], ['达成率', 1], ['起爆', 1], ['持续', 1],
      ['挂层/回合', 1]].forEach(function (c) {
       trh.appendChild(el('th', c[1] ? 'num' : null, c[0]));
     });
@@ -766,9 +805,11 @@
         vTd.textContent = '—';
       }
       tr.appendChild(vTd);
-      var roleTd = el('td');
-      roleTd.appendChild(roleBadge({ kind: r.role, label: r.role_label }));
-      tr.appendChild(roleTd);
+      var typeTd = el('td');
+      typeTd.appendChild(typeBadge(r));
+      typeTd.appendChild(tagList((r.tags || []).filter(function (t) { return t !== r.type; })));
+      tr.appendChild(typeTd);
+      tr.appendChild(el('td', 'num', r.clash == null ? '—' : r.clash));
       tr.appendChild(el('td', 'num', r.damage));
       tr.appendChild(el('td', 'num', r.stress == null ? '—' : r.stress));
       tr.appendChild(el('td', 'num', r.reach == null ? '—' : Math.round(r.reach * 100) + '%'));

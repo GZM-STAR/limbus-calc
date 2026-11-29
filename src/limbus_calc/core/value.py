@@ -11,9 +11,10 @@
 """
 from __future__ import annotations
 
+import re
 from typing import Any
 
-from . import battle, effects
+from . import battle, formula, effects
 
 # 三个场景：常规、短战（3 回合，看起爆）、压力（敌方拼点 18，看稳不稳）
 SCENARIOS: dict[str, dict[str, int]] = {
@@ -56,6 +57,68 @@ def _run(identity: dict[str, Any], tier: str, static: float, dynamic: float,
     )
 
 
+#: 给「队友」上东西的措辞
+SUPPORT_WORDS = ("友方", "队友", "我方", "全体", "其他罪人")
+#: 只认增伤类收益（回复/护盾/理智/资源不算「辅助 C」）
+SUPPORT_GAINS = ("伤害", "威力", "攻击容量", "暴击")
+#: 收益必须落在同一句里，且带数值或增量措辞
+SUPPORT_VERBS = ("提升", "增加", "提高", "额外", "+")
+SENTENCE_SPLIT = re.compile(r"[。；;\n]")
+TYPES = ("输出手", "拼点手", "dot手", "辅助C")
+TYPE_NOTE = {
+    "输出手": "直伤高、总伤靠前，站桩就能打出伤害",
+    "拼点手": "拼点上限高，靠抢拼点压制对手、给队伍开门",
+    "dot手": "伤害主要来自状态持续伤害（破裂/沉沦/烧伤/流血）",
+    "辅助C": "被动能给体系队友上增伤/增益，自带团队价值",
+}
+
+
+def clash_ceiling(identity: dict[str, Any], tier: str = "4") -> int:
+    """拼点上限：四阶所有技能里最高的那枚硬币点数。"""
+    best = 0
+    for skill in identity.get("skills") or []:
+        data = (skill.get("tiers") or {}).get(tier)
+        if not data:
+            continue
+        values = formula.coin_values(skill, tier)
+        if values:
+            best = max(best, max(values))
+    return best
+
+
+def support_tags(identity: dict[str, Any], groups: dict[str, Any]) -> dict[str, Any]:
+    """辅助 C 判定：被动里有没有**给队友增伤**。
+
+    被动表的键是「罪人|人格代号」（代号是短名，比如「余香」），按罪人 + 代号前缀匹配；
+    再把描述切成句子，同一句里同时出现「友方/队友/全体…」「伤害/威力/攻击容量/暴击」
+    与增量措辞（提升/增加/额外/±N）才算。回复、护盾、理智、资源流转不算增伤。
+    """
+    name = str(identity.get("name") or "")
+    sinner = str(identity.get("sinner") or "")
+    picked: list[dict[str, Any]] = []
+    for key, items in (groups or {}).items():
+        head, _, code = key.partition("|")
+        if head != sinner or not code or code not in name:
+            continue
+        if picked and len(code) < picked[0].get("_len", 0):
+            continue
+        picked = [{**it, "_len": len(code)} for it in (items or [])]
+    hits: list[str] = []
+    for item in picked:
+        text = " ".join(str(item.get(k) or "") for k in ("desc", "desc2", "condition", "trigger"))
+        for sentence in SENTENCE_SPLIT.split(text):
+            if not any(w in sentence for w in SUPPORT_WORDS):
+                continue
+            if not any(w in sentence for w in SUPPORT_GAINS):
+                continue
+            if not (any(w in sentence for w in SUPPORT_VERBS) or re.search(r"[+＋]\s*\d", sentence)
+                    or re.search(r"\d+\s*%", sentence)):
+                continue
+            hits.append(str(item.get("name") or ""))
+            break
+    return {"support": bool(hits), "names": hits[:3], "count": len(hits)}
+
+
 def condition_load(identity: dict[str, Any], tier: str = "4") -> dict[str, Any]:
     """条件负载：多少条技能要靠「若…」或按层数加成才吃得满。"""
     total = gated = 0
@@ -71,7 +134,8 @@ def condition_load(identity: dict[str, Any], tier: str = "4") -> dict[str, Any]:
 
 
 def profile(identity: dict[str, Any], tier: str = "4", static: float = 0.15,
-            dynamic: float = 0.0, cond: bool = True) -> dict[str, Any]:
+            dynamic: float = 0.0, cond: bool = True,
+            groups: dict[str, Any] | None = None) -> dict[str, Any]:
     """一个人格的四场景画像 + 派生指标。"""
     theory = _run(identity, tier, static, dynamic, cond, SCENARIOS["theory"])
     normal = _run(identity, tier, static, dynamic, cond, SCENARIOS["normal"])
@@ -87,6 +151,7 @@ def profile(identity: dict[str, Any], tier: str = "4", static: float = 0.15,
     normal_rate = real / max(1, normal["turns"])
     burst = (short_rate / normal_rate) if normal_rate else 0.0
     load = condition_load(identity, tier)
+    support = support_tags(identity, groups or {})
 
     return {
         "id": identity.get("id", ""),
@@ -109,6 +174,11 @@ def profile(identity: dict[str, Any], tier: str = "4", static: float = 0.15,
         "cond_total": load["total"],
         "unclashable": normal["unclashable"],
         "followups": normal["followups"],
+        "clash": clash_ceiling(identity, tier),
+        "crit_used": normal.get("crit_used") or 0,
+        "crit_damage": normal.get("crit_damage") or 0,
+        "support": support["support"],
+        "support_names": support["names"],
     }
 
 
@@ -170,5 +240,43 @@ def score_rows(rows: list[dict[str, Any]], weights: dict[str, float] | None = No
         )
         item["score_parts"] = {k: round(v, 3) for k, v in parts.items()}
         item["verdict"] = verdict(row, parts)
+        out.append(item)
+    return out
+
+def classify_types(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """四类判定：输出手 / 拼点手 / dot 手 / 辅助 C。
+
+    每类先算池内百分位：
+      输出手 = 现实总伤分位（持续占比过高时打折）
+      拼点手 = 拼点上限分位
+      dot 手 = 持续伤害分位与持续占比取大
+      辅助 C = 被动里给队友增伤（命中即 0.80，够进标签）
+    主类型取最高分，并列按 TYPES 顺序；≥0.70 的一并进 tags。
+    """
+    if not rows:
+        return []
+    damage_pool = [r.get("damage") or 0 for r in rows]
+    clash_pool = [r.get("clash") or 0 for r in rows]
+    dot_pool = [r.get("dot") or 0 for r in rows]
+    out = []
+    for row in rows:
+        item = dict(row)
+        dot_share = float(row.get("dot_share") or 0.0)
+        scores = {
+            "输出手": _percentile(row.get("damage") or 0, damage_pool) * (1.0 - min(dot_share, 0.6)),
+            "拼点手": _percentile(row.get("clash") or 0, clash_pool),
+            "dot手": max(_percentile(row.get("dot") or 0, dot_pool), dot_share),
+            "辅助C": 0.80 if row.get("support") else 0.0,
+        }
+        tags = [t for t in TYPES if scores[t] >= 0.70]
+        # 主类型只看伤害向三维；辅助 C 是附加价值，只有伤害与拼点都平庸时才当主类型
+        main = max(("输出手", "拼点手", "dot手"), key=lambda t: (scores[t], -TYPES.index(t)))
+        if scores["辅助C"] and scores[main] < 0.45:
+            item["type"] = "辅助C"
+        else:
+            item["type"] = main if scores[main] > 0 else "输出手"
+        item["type_note"] = TYPE_NOTE[item["type"]]
+        item["type_scores"] = {k: round(v, 3) for k, v in scores.items()}
+        item["tags"] = tags or [item["type"]]
         out.append(item)
     return out

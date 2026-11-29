@@ -204,6 +204,35 @@ def test_final_power_on_last_coin():
     assert formula.coin_values(skill, "4", None, True, {"芬芳": 100}) == [25]  # 上限 +6
 
 
+# ---------------------------------------------------------------- 呼吸法暴击
+
+BREATH = ("{{硬币|1}}使自身获得 6 层 {{状态2|呼吸法}}\n"
+          "{{硬币|2}}使自身获得 4 级 {{状态2|呼吸法}}强度")
+
+
+def test_breath_adds_expected_damage():
+    """呼吸法层数 > 0 时，伤害应比同一套技能不带呼吸法更高。"""
+    plain = battle.simulate(make_identity(PLAIN), ["1", "1", "1"], tier="4")
+    breath = battle.simulate(make_identity(BREATH), ["1", "1", "1"], tier="4")
+    assert breath["crit_used"] > 0 or breath["crit_damage"] > 0, breath
+    assert breath["total_damage"] >= plain["total_damage"], (breath, plain)
+
+
+def test_breath_without_layers_is_zero():
+    """没有呼吸法的技能，crit 记账必须是 0，不能凭空加伤。"""
+    out = battle.simulate(make_identity(PLAIN), ["1", "1"], tier="4")
+    assert out["crit_used"] == 0, out
+    assert out["crit_damage"] == 0, out
+
+
+def test_breath_consumption_is_bounded():
+    """消耗层数不能超过本场累计施加的层数（每用一次 S1 加 6 层）。"""
+    out = battle.simulate(make_identity(BREATH), ["1"] * 6, tier="4")
+    granted = 6 * sum(1 for r in out["rows"] if r.get("win"))
+    final = out["self_final"].get("呼吸法", {}).get("layers", 0)
+    assert out["crit_used"] <= granted, (out["crit_used"], granted)
+    assert final >= 0
+
 
 if __name__ == "__main__":
     fails = 0

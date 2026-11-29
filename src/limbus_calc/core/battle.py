@@ -22,7 +22,7 @@ from __future__ import annotations
 
 from typing import Any, Iterable
 
-from . import effects, statuses
+from . import damage, effects, statuses
 from .formula import DEFAULT_TIER, coin_values, iround, pick_tier, skill_row
 
 #: 6 回合默认行动槽（1-2-1-3-2-1）；8/10 回合版本见 STANDARD_AXES
@@ -48,6 +48,7 @@ FOLLOWUP: dict[str, dict[str, Any]] = {
 }
 
 #: 触发型状态：命中时消耗一层层数、按强度掉血
+BREATH = "呼吸法"
 ON_HIT_TRIGGER = ("破裂", "沉沦")
 #: 回合末触发
 ON_TURN_END_TRIGGER = ("烧伤",)
@@ -120,6 +121,26 @@ def simulate(
     peak_layers = 0
     confusion_shift = 0
     crit_chance = 0.0
+    breath_used = 0
+    breath_extra = 0.0
+    crit_credit = 0.0
+
+    def _with_breath(value: int) -> float:
+        """呼吸法：每命中一枚硬币消耗 1 层，按「强度×5%」概率暴击（暴击 +20% 伤害）。
+
+        期望口径：不掷骰，直接把「概率 × 暴击增伤」加进这一枚的伤害。
+        呼吸法层数就是这个技能能吃几次暴击，所以层数用完就恢复原值。
+        """
+        nonlocal breath_used, breath_extra
+        breath = mine[BREATH]
+        if breath["layers"] < 1 or breath["intensity"] <= 0:
+            return float(value)
+        chance = min(1.0, breath["intensity"] * 0.05)
+        breath["layers"] -= 1
+        breath_used += 1
+        extra = value * chance * damage.crit_bonus()
+        breath_extra += extra
+        return value + extra
 
     for turn, slot in enumerate(axis, 1):
         skill = _skill_by_slot(identity, slot)
@@ -201,7 +222,7 @@ def simulate(
                 applied_intensity += applied.get("intensity", 0)
 
         for idx, value in enumerate(row["coins"], 1):
-            turn_direct += row["damage_per_coin"][idx - 1]
+            turn_direct += _with_breath(row["damage_per_coin"][idx - 1])
             for op in row["effects"].get(idx, []):
                 shift, _ = _burst_of(op, enemy)
                 confusion_shift += shift
@@ -224,7 +245,8 @@ def simulate(
             if fo_skill and fo_tier:
                 fo_row = skill_row(fo_skill, fo_tier, static, dynamic,
                                   identity.get("name"), cond, layers_now())
-                turn_direct += fo_row["damage"]
+                for i, _v in enumerate(fo_row["coins"], 1):
+                    turn_direct += _with_breath(fo_row["damage_per_coin"][i - 1])
                 for op in fo_row["effects"].get(0, []):
                     shift, _ = _burst_of(op, enemy)
                     confusion_shift += shift
@@ -254,8 +276,11 @@ def simulate(
             detail["refill"] = rule["refill_name"]
             detail["refill_turn"] = turn
 
+        turn_direct = iround(turn_direct)
         detail["direct"] = turn_direct
         detail["dot"] = turn_dot
+        detail["crit_extra"] = iround(breath_extra - crit_credit) if breath_extra else 0
+        crit_credit = breath_extra
         detail["status_delta"] = {k: v for k, v in delta.items() if v}
 
         peak_layers = max(peak_layers, max((enemy[n]["layers"] for n in statuses.DEBUFFS), default=0))
@@ -296,6 +321,8 @@ def simulate(
         "peak_layers": peak_layers,
         "confusion_shift": confusion_shift,
         "crit_chance": round(crit_chance, 3),
+        "crit_used": breath_used,
+        "crit_damage": iround(breath_extra),
         "enemy_final": {k: dict(v) for k, v in enemy.items() if v["layers"] or v["intensity"]},
         "self_final": {k: dict(v) for k, v in mine.items() if v["layers"] or v["intensity"]},
         "followups": followups,

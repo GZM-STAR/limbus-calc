@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>霍恩海姆体检所</title>
-<link rel="stylesheet" href="css/style.css?v=12">
+<title>霍恩海姆研究所</title>
+<link rel="stylesheet" href="css/style.css?v=13">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -24,20 +24,20 @@
   <div class="brand">
     <div class="brand-mark"><img src="img/logo.png" alt="HP"></div>
     <div class="brand-text">
-      <strong>霍恩海姆体检所</strong>
-      <span id="brand-version">v0.5.0</span>
+      <strong>霍恩海姆研究所</strong>
+      <span id="brand-version">v0.6.0</span>
     </div>
   </div>
 
   <nav class="nav">
     <button class="nav-item active" data-view="calc">
-      <span class="nav-icon">▤</span>人格体检信息
-    </button>
-    <button class="nav-item" data-view="rank">
-      <span class="nav-icon">▲</span>全人格定位榜
+      <span class="nav-icon">▤</span>人格档案
     </button>
     <button class="nav-item" data-view="lab">
       <span class="nav-icon">⇄</span>实战演练
+    </button>
+    <button class="nav-item" data-view="rank">
+      <span class="nav-icon">▲</span>结论榜
     </button>
     <button class="nav-item" data-view="settings">
       <span class="nav-icon">⚙</span>设置
@@ -59,8 +59,8 @@
   <!-- 拉表 -->
   <section class="view active" id="view-calc">
     <header class="view-head">
-      <h1>人格体检信息</h1>
-      <p class="sub">选一个人格，看它的技能数值、被动效果和状态收支。</p>
+      <h1>人格档案</h1>
+      <p class="sub">基础资料：技能数值、被动原文、状态收支，外加一页结论（类型与综合分）。</p>
     </header>
 
     <div class="card">
@@ -129,8 +129,8 @@
   <!-- 榜单 -->
   <section class="view" id="view-rank">
     <header class="view-head">
-      <h1>全人格定位榜</h1>
-      <p class="sub">按「理论上限 → 压力下能打出多少 → 起爆速度 → 稳定性」四项合成综合分排序，同时给出挂层速度与「输出手 / 叠层手」判定。</p>
+      <h1>结论榜</h1>
+      <p class="sub">按「理论上限 → 压力下能打出多少 → 起爆速度 → 稳定性」四项合成综合分，并给出输出手 / 拼点手 / dot 手 / 辅助 C 的类型判定。</p>
     </header>
 
     <div class="card">
@@ -163,7 +163,7 @@
 
     <div class="card">
       <div class="card-title">榜单
-        <span class="card-note">综合分 = 伤害 50% + 达成率 20% + 起爆 15% + 稳定性 15%；「压力」按敌方拼点 18 跑；定位按全体分位判定，≥70% 分位才算输出手 / 叠层手</span>
+        <span class="card-note">综合分 = 伤害 50% + 达成率 20% + 起爆 15% + 稳定性 15%；「压力」按敌方拼点 18 跑；类型按池内分位判定：伤害（已扣持续占比）取输出手、拼点上限取拼点手、持续占比取 dot 手，被动给友方加伤害/威力/攻击容量的记辅助 C</span>
       </div>
       <div id="rank-summary" class="summary hidden"></div>
       <div id="rank-area" class="result empty"><span class="hint">点「刷新榜单」出表。</span></div>
@@ -300,6 +300,6 @@
 </main>
 
 <div id="toast" class="toast"></div>
-<script src="js/app.js?v=12"></script>
+<script src="js/app.js?v=13"></script>
 </body>
 </html>

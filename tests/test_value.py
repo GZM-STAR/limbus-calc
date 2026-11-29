@@ -99,6 +99,63 @@ def main() -> int:
     print("全部通过")
     return 0
 
+def test_clash_ceiling_reads_best_tier():
+    """拼点上限 = 四阶所有技能里最高的那枚硬币点数。"""
+    from limbus_calc.core import formula
+
+    identity = {
+        "id": "CLASH", "name": "拼点人格", "sinner": "测试",
+        "source": "", "fetched_at": "",
+        "skills": [
+            {"slot": 1, "name": "a", "type": "斩击", "sin": "怠惰",
+             "attack_weight": 1, "coin_count": 2, "clash_mod": 0,
+             "tiers": {"4": {"power": 8, "coin_power": 4, "effect": "", "statuses": []}}},
+            {"slot": 3, "name": "b", "type": "斩击", "sin": "怠惰",
+             "attack_weight": 1, "coin_count": 3, "clash_mod": 0,
+             "tiers": {"4": {"power": 12, "coin_power": 6, "effect": "", "statuses": []}}},
+        ],
+    }
+    assert value.clash_ceiling(identity) == max(formula.coin_values(identity["skills"][0], "4") +
+                                               formula.coin_values(identity["skills"][1], "4"))
+    assert value.clash_ceiling({"skills": []}) == 0
+
+
+def test_support_tags_needs_friendly_wording():
+    """「使自身获得」不算辅助；「使友方…伤害提升」才算。"""
+    groups = {"测试|辅助": [
+        {"name": "自我强化", "desc": "使自身造成的伤害+20%", "desc2": "", "condition": ""},
+    ], "测试|真辅助": [
+        {"name": "同舟共济", "desc": "使友方单位造成的伤害提升10%", "desc2": "", "condition": ""},
+    ]}
+    self_only = {"id": "x", "name": "测试自我", "sinner": "测试", "skills": []}
+    real = {"id": "y", "name": "测试真辅助", "sinner": "测试", "skills": []}
+    assert value.support_tags(self_only, groups)["support"] is False
+    tag = value.support_tags(real, groups)
+    assert tag["support"] is True, tag
+    assert "同舟共济" in tag["names"]
+
+
+def test_classify_types_labels():
+    """四类标签只用固定词表，且标签可叠加。"""
+    rows = [
+        {"id": "1", "name": "高伤", "damage": 500, "dot": 20, "dot_share": 0.1,
+         "clash": 20, "support": False, "layers_per_turn": 5, "peak_layers": 10},
+        {"id": "2", "name": "中伤", "damage": 200, "dot": 10, "dot_share": 0.05,
+         "clash": 16, "support": False, "layers_per_turn": 3, "peak_layers": 6},
+        {"id": "3", "name": "低伤", "damage": 100, "dot": 5, "dot_share": 0.05,
+         "clash": 12, "support": True, "layers_per_turn": 1, "peak_layers": 2},
+        {"id": "4", "name": "垫底", "damage": 50, "dot": 0, "dot_share": 0.0,
+         "clash": 10, "support": False, "layers_per_turn": 0, "peak_layers": 0},
+    ]
+    out = value.classify_types(rows)
+    for row in out:
+        assert row["type"] in value.TYPES, row
+        assert isinstance(row["tags"], list)
+        assert all(t in value.TYPES for t in row["tags"]), row["tags"]
+    top = out[0]
+    assert "输出手" in top["tags"], top
+    assert top["type"] == "输出手", top
+
 
 if __name__ == "__main__":
     sys.exit(main())

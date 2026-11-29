@@ -65,7 +65,7 @@ exe = EXE(
     a.scripts,
     [],
     exclude_binaries=True,
-    name="霍恩海姆体检所",
+    name="霍恩海姆研究所",
     icon=str(ROOT / "assets" / "icon.ico"),
     debug=False,
     bootloader_ignore_signals=False,
@@ -86,5 +86,5 @@ coll = COLLECT(
     strip=False,
     upx=False,
     upx_exclude=[],
-    name="霍恩海姆体检所",
+    name="霍恩海姆研究所",
 )

@@ -614,6 +614,7 @@
       ['持续伤害', b.dot_damage + '（' + Math.round((b.dot_share || 0) * 100) + '%）'],
       ['回合均伤', b.avg_per_turn],
       ['挂层速度', (b.layers_per_turn || 0) + ' 层/回合'],
+      ['被动追击', (b.followups || 0) + ' 次'],
       ['峰值层数', b.peak_layers],
       ['拼点失败', (b.clash_lost || 0) + ' 次']
     ].forEach(function (kv) {
@@ -640,7 +641,10 @@
       tr.appendChild(el('td', 'num', 'R' + r.turn));
       tr.appendChild(el('td', null, r.name || '—'));
       tr.appendChild(el('td', 'num', r.clash === null ? '—' : r.clash));
-      tr.appendChild(el('td', null, r.skip ? r.skip : (r.win ? '拼点胜' : '拼点负')));
+      var res = r.skip ? r.skip : (r.win ? '拼点胜' : '拼点负');
+      if (r.followup) res += '｜追击 ' + (r.followup_damage || 0);
+      if (r.refill) res += '｜装填';
+      tr.appendChild(el('td', null, res));
       tr.appendChild(el('td', 'num strong', r.direct || 0));
       tr.appendChild(el('td', 'num', r.dot || 0));
       tr.appendChild(el('td', null, deltaText(r.delta)));
@@ -652,7 +656,10 @@
 
     var foot = el('p', 'hint',
       '判定：直伤 + 破裂/沉沦（命中触发）+ 烧伤（回合末）+ 流血（敌方掷币）= 持续伤害。' +
-      '挂层速度按五个负面状态的总层数 / 回合数算。不信「技能转化」（守备转 3 技能之类）当前不建模。');
+      '挂层速度按五个负面状态的总层数 / 回合数算。' +
+      '被动追击按人格规则表算（余香·孤独：弹药≥1 时每回合 1 次「砰。砰。」单方面攻击，' +
+      '弹药打空后「无尽的故事」+ 装填只记账、 wiki 没有该技能数值所以不计伤害）。' +
+      '「技能转化」（守备转 3 技能之类）当前不建模。');
     host.appendChild(foot);
 
     var finalRow = el('div', 'final-line');

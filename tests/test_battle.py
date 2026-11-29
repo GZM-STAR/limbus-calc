@@ -125,6 +125,85 @@ def test_rotation_legacy_tier_and_fields():
     assert out["rows"][1]["note"] == "空槽未填"
     assert "coins" in out["rows"][0] and "sin" in out["rows"][0]
 
+# ---------------------------------------------------------------- 被动追击
+
+FOLLOWUP_ID = "良秀脑叶公司E.G.O_余香·孤独"
+AMMO_TEXT = (
+    "{{硬币|1}}消耗 1 发 {{BuffPro|BulletGodok}}}\n"
+    "{{硬币|2}}消耗 1 发 {{BuffPro|BulletGodok}}"
+)
+
+
+def make_followup_identity() -> dict:
+    """只保留 S1（耗弹药）+ S2（不耗），用来验证追击与装填记账。"""
+    ident = make_identity(AMMO_TEXT)
+    ident["id"] = FOLLOWUP_ID
+    ident["skills"].append({
+        "slot": 2,
+        "name": "试二",
+        "type": "突刺",
+        "sin": "嫉妒",
+        "attack_weight": 1,
+        "coin_count": 2,
+        "clash_mod": 0,
+        "tiers": {"4": {"power": 8, "coin_power": 0, "effect": PLAIN, "statuses": []}},
+    })
+    return ident
+
+
+def test_followup_needs_cond():
+    ident = make_followup_identity()
+    seq = ["1", "1", "1", "1", "1", "1"]
+    on = battle.simulate(ident, seq, tier="4", cond=True)
+    off = battle.simulate(ident, seq, tier="4", cond=False)
+    assert on["followups"] >= 1, on["followups"]
+    assert off["followups"] == 0
+    assert on["total_damage"] > off["total_damage"]
+
+
+def test_ammo_refills():
+    ident = make_followup_identity()
+    out = battle.simulate(ident, ["1", "1", "1", "1", "1", "1"], tier="4")
+    assert out["refills"] >= 1, out
+    assert 0 <= out["ammo_left"] <= 6
+    assert any(r.get("refill") for r in out["rows"])
+
+
+# ---------------------------------------------------------------- 条件加伤
+
+def test_dmg_pct_per_layer():
+    skill = {
+        "slot": 1, "name": "加伤", "type": "突刺", "sin": "嫉妒",
+        "attack_weight": 1, "coin_count": 1, "clash_mod": 0,
+        "tiers": {"4": {
+            "power": 10, "coin_power": 0, "statuses": [],
+            "effect": "{{硬币|1}}目标的{{状态2|芬芳|4=特殊}}层数每有1层，"
+                      "使本技能造成的伤害+1%",
+        }},
+    }
+    pct = formula.pct_multiplier(skill, "4", {"芬芳": 20})
+    assert pct["percent"] == 20, pct
+    assert abs(pct["factor"] - 1.2) < 1e-9
+    # 没层数就一分不加，绝不凭空编
+    assert formula.pct_multiplier(skill, "4", None)["percent"] == 0
+    row = formula.skill_row(skill, "4", 0.0, 0.0, None, True, {"芬芳": 20})
+    assert row["damage"] == 12, row["damage"]
+
+
+def test_final_power_on_last_coin():
+    skill = {
+        "slot": 5, "name": "终局", "type": "突刺", "sin": "忧郁",
+        "attack_weight": 1, "coin_count": 1, "clash_mod": 0,
+        "tiers": {"4": {
+            "power": 19, "coin_power": 0, "statuses": [],
+            "effect": "全体目标芬芳层数之和每5层，最终威力+1(最多+6)",
+        }},
+    }
+    assert formula.coin_values(skill, "4", None, True, None) == [19]
+    assert formula.coin_values(skill, "4", None, True, {"芬芳": 10}) == [21]
+    assert formula.coin_values(skill, "4", None, True, {"芬芳": 100}) == [25]  # 上限 +6
+
+
 
 if __name__ == "__main__":
     fails = 0

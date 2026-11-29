@@ -123,6 +123,7 @@ def coin_values(
     tier: str,
     identity_name: str | None = None,
     cond: bool = True,
+    layers: dict[str, int] | None = None,
 ) -> list[int]:
     """展开每枚硬币的点数。
 
@@ -132,6 +133,7 @@ def coin_values(
     * **负硬币威力**：首枚就是威力本身，之后每枚递减 |硬币威力|。
       例：辛克莱准执柄者 3 技能 威力 30 / 硬币威力 -12 → 30、18、6
       （gacha-data 与灰机 wiki 的「Power 30 · 3× -12」一致）。
+    * 「最终威力 +N」只抬最后一枚（拼点值）。
     """
     count = coin_count(skill, identity_name)
     if count <= 0:
@@ -140,8 +142,74 @@ def coin_values(
     cp = parts["raw"] + (parts["bonus"] if cond else 0)
     base = base_point(skill, tier)
     if cp >= 0:
-        return [base + (i + 1) * cp for i in range(count)]
-    return [base + i * cp for i in range(count)]
+        values = [base + (i + 1) * cp for i in range(count)]
+    else:
+        values = [base + i * cp for i in range(count)]
+    final = final_power_bonus(skill, tier, layers, cond)
+    if final:
+        values[-1] += final
+    return values
+
+
+def pct_multiplier(
+    skill: dict[str, Any],
+    tier: str,
+    layers: dict[str, int] | None = None,
+    cond: bool = True,
+) -> dict[str, Any]:
+    """技能自带的「造成的伤害 +N%」加伤。
+
+    两种写法：
+    * 固定加伤 —— 「攻击容量高于目标数时，每高 1 点伤害 +30%」→ 直接取 30%
+    * 按层数 —— 「目标的芬芳层数每有 1 层，本技能造成伤害 +1%」→ 30 层就是 +30%
+      层数从战斗模拟传进来（`layers`），没有就按 0 层算，绝不凭空编数字。
+    """
+    data = (skill.get("tiers") or {}).get(tier) or {}
+    eff = parse_effects(data.get("effect"))
+    counted = layers or {}
+    total = 0
+    parts: list[dict[str, Any]] = []
+    for item in eff["cond"].get("damage_pct") or []:
+        of = item.get("per_layer_of")
+        if of:
+            base = int(counted.get(of) or 0)
+            got = item["pct"] * base
+            parts.append({"pct": item["pct"], "of": of, "layers": base, "got": got,
+                          "text": item["text"]})
+        else:
+            got = item["pct"] if cond else 0
+            parts.append({"pct": item["pct"], "of": None, "layers": 0, "got": got,
+                          "text": item["text"]})
+        total += got
+    return {"percent": total, "factor": 1.0 + total / 100.0, "parts": parts}
+
+
+def final_power_bonus(
+    skill: dict[str, Any],
+    tier: str,
+    layers: dict[str, int] | None = None,
+    cond: bool = True,
+) -> int:
+    """「最终威力 +N」——只加在最后一枚硬币上。
+
+    余香·孤独 S5 是「全体目标芬芳层数之和每 5 层，最终威力 +1（最多 +6）」，
+    所以按 5 层一档算；其他技能是按条件直接 +N。
+    """
+    if not cond:
+        return 0
+    data = (skill.get("tiers") or {}).get(tier) or {}
+    eff = parse_effects(data.get("effect"))
+    item = eff["cond"].get("final_power")
+    if not item:
+        return 0
+    bonus = int(item["bonus"])
+    cap = item.get("cap")
+    if "每" in (item.get("text") or "") and "芬芳" in (item.get("text") or ""):
+        per = int(layers.get("芬芳") or 0) if layers else 0
+        bonus = bonus * (per // 5)
+    if cap is not None:
+        bonus = min(bonus, int(cap))
+    return bonus
 
 
 def status_bundle(skill: dict[str, Any], tier: str) -> dict[str, Any]:
@@ -251,11 +319,13 @@ def skill_row(
     dynamic: float = 0.0,
     identity_name: str | None = None,
     cond: bool = True,
+    layers: dict[str, int] | None = None,
 ) -> dict[str, Any]:
     """单个技能的一行结果（伤害取整数）。"""
     data = (skill.get("tiers") or {}).get(tier) or {}
-    values = coin_values(skill, tier, identity_name, cond)
-    mult = (1.0 + static) * (1.0 + dynamic)
+    values = coin_values(skill, tier, identity_name, cond, layers)
+    pct = pct_multiplier(skill, tier, layers, cond)
+    mult = (1.0 + static) * (1.0 + dynamic) * pct["factor"]
     per_coin = [iround(max(1, v) * mult) for v in values]
     eff = parse_effects(data.get("effect"))
     parts = coin_power_parts(skill, tier)
@@ -272,6 +342,9 @@ def skill_row(
         "coin_power_eff": parts["raw"] + (parts["bonus"] if cond else 0),
         "cond_bonus": parts["bonus"] if cond else 0,
         "cond_text": parts["text"],
+        "final_power": final_power_bonus(skill, tier, layers, cond),
+        "dmg_pct": pct["percent"],
+        "dmg_pct_parts": pct["parts"],
         "base": base_point(skill, tier),
         "coins": values,
         "clash": max(values) if values else None,
@@ -283,6 +356,7 @@ def skill_row(
         "flow": layer_flow(skill, tier),
         "statuses": status_bundle(skill, tier),
         "effects": eff["coins"],
+        "extras": eff["extras"],
         "cond_notes": eff["cond"],
         "effect_notes": eff["notes"],
         "unclashable": eff["unclashable"],

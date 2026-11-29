@@ -29,7 +29,7 @@ from .settings import Settings
 
 APP_NAME = "霍恩海姆体检所"
 #: 版本号只在这里改 —— 界面、报告、git tag 都从这读
-APP_VERSION = "0.4.0"
+APP_VERSION = "0.4.1"
 #: 参与计算的同步阶段（1/2 阶按用户口径下线）
 SUPPORTED_TIERS = formula.SUPPORTED_TIERS
 DEFAULT_TIER = formula.DEFAULT_TIER
@@ -534,6 +534,7 @@ def _slim(sim: dict[str, Any]) -> dict[str, Any]:
         "dot_share", "avg_per_turn", "hp_left", "kill_turn", "clash_lost",
         "unclashable", "applied_layers", "applied_intensity", "layers_per_turn",
         "peak_layers", "confusion_shift", "crit_chance", "enemy_final", "self_final",
+        "followups", "refills", "ammo_left", "followup_note",
     )
     out = {k: sim.get(k) for k in keep}
     out["rows"] = [
@@ -548,6 +549,10 @@ def _slim(sim: dict[str, Any]) -> dict[str, Any]:
             "delta": r.get("status_delta") or {},
             "snapshot": r.get("snapshot") or {},
             "skip": r.get("skip") or "",
+            "followup": bool(r.get("followup")),
+            "followup_damage": r.get("followup_damage") or 0,
+            "followup_name": r.get("followup_name") or "",
+            "refill": r.get("refill") or "",
         }
         for r in sim.get("rows") or []
     ]

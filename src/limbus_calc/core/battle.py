@@ -22,7 +22,7 @@ from __future__ import annotations
 
 from typing import Any, Iterable
 
-from . import statuses
+from . import effects, statuses
 from .formula import DEFAULT_TIER, coin_values, iround, pick_tier, skill_row
 
 #: 6 回合默认行动槽（1-2-1-3-2-1）；8/10 回合版本见 STANDARD_AXES
@@ -30,6 +30,21 @@ STANDARD_AXES: dict[int, list[str]] = {
     6: ["1", "2", "1", "3", "2", "1"],
     8: ["1", "2", "1", "3", "1", "2", "1", "3"],
     10: ["1", "2", "1", "3", "1", "2", "1", "3", "2", "1"],
+}
+
+#: 追击 / 装填规则（按人格 id）。被动不是通用公式，只能一条条写死：
+#: 余香·孤独「未曾满足的空虚」——关卡开始 6 发弹药-孤独；
+#: 弹药 >= 1 且敌方理智 < -40 或陷入混乱时，用 S1「砰。砰。」单方面追击（每回合 1 次）；
+#: 自身攻击结束时弹药 = 0，则用「无尽的故事」攻击并重新装填（wiki 无该技能数值，只记账）。
+FOLLOWUP: dict[str, dict[str, Any]] = {
+    "良秀脑叶公司E.G.O_余香·孤独": {
+        "ammo": "弹药-孤独",
+        "start": 6,
+        "slot": "1",
+        "per_turn": 1,
+        "refill_name": "无尽的故事",
+        "note": "敌方理智<-40 或混乱时追击 S1；弹药耗尽后改用「无尽的故事」并装填",
+    },
 }
 
 #: 触发型状态：命中时消耗一层层数、按强度掉血
@@ -78,6 +93,21 @@ def simulate(
     enemy = {name: _blank() for name in statuses.DEBUFFS}
     mine = {name: _blank() for name in statuses.SELF_BUFFS}
 
+    rule = FOLLOWUP.get(str(identity.get("id") or ""))
+    ammo_name = str(rule["ammo"]) if rule else ""
+    ammo = int(rule["start"]) if rule else 0
+    followups = 0
+    refills = 0
+    done_turns: set[int] = set()
+
+    def layers_now() -> dict[str, int]:
+        """当前层数（敌方 + 自身），给「每层 +N%」这类条件加伤用。"""
+        out = {name: v["layers"] for name, v in enemy.items() if v["layers"]}
+        for name, v in mine.items():
+            if v["layers"]:
+                out[name] = out.get(name, 0) + v["layers"]
+        return out
+
     rows: list[dict[str, Any]] = []
     direct_total = 0
     dot_total = 0
@@ -119,7 +149,7 @@ def simulate(
             rows.append(detail)
             continue
 
-        row = skill_row(skill, real_tier, static, dynamic, identity.get("name"), cond)
+        row = skill_row(skill, real_tier, static, dynamic, identity.get("name"), cond, layers_now())
         detail["name"] = row["name"]
         detail["coins"] = row["coins"]
         detail["sin"] = row["sin"]
@@ -140,17 +170,22 @@ def simulate(
             direct_total += 0
             dot_total += detail["dot"]
             hp = max(0, hp - detail["dot"])
-            peak_layers = max(peak_layers, max((v["layers"] for v in enemy.values()), default=0))
+            peak_layers = max(peak_layers, max((enemy[n]["layers"] for n in statuses.DEBUFFS), default=0))
             rows.append(detail)
             if hp <= 0 and kill_turn is None:
                 kill_turn = turn
                 break
             continue
 
-        # —— 守备回合：不攻击、不挂状态，只走回合末 ——
+        # —— 守备回合：不攻击，但「回合结束时」的自身资源照常结算 ——
         if row.get("is_guard"):
             detail["win"] = None
             detail["note"] = "守备"
+            for op in row["effects"].get(0, []):
+                _apply_op(op, enemy, mine, delta)
+            for op in (row.get("extras") or {}).get(0, []):
+                _apply_op(op, enemy, mine, delta)
+            detail["status_delta"] = {k: v for k, v in delta.items() if v}
             _end_of_turn(enemy, mine, detail, enemy_coins, decay)
             rows.append(detail)
             continue
@@ -166,7 +201,7 @@ def simulate(
                 applied_intensity += applied.get("intensity", 0)
 
         for idx, value in enumerate(row["coins"], 1):
-            turn_direct += iround(max(1, value) * mult)
+            turn_direct += row["damage_per_coin"][idx - 1]
             for op in row["effects"].get(idx, []):
                 shift, _ = _burst_of(op, enemy)
                 confusion_shift += shift
@@ -174,13 +209,56 @@ def simulate(
                 if applied:
                     applied_layers += applied.get("layers", 0)
                     applied_intensity += applied.get("intensity", 0)
+            # 弹药这类自资源：每枚硬币消耗 1 发
+            for op in (row.get("extras") or {}).get(idx, []):
+                if op.get("op") == "consume" and ammo_name and op.get("name") == ammo_name:
+                    ammo = max(0, ammo - min(int(op.get("n") or 0), ammo))
+                elif op.get("op") == "apply":
+                    _apply_op(op, enemy, mine, delta)
             turn_dot += _trigger_on_hit(enemy, detail["dmg_kind"])
+
+        # —— 追击（被动）：余香·孤独的「砰。砰。」 ——
+        if rule and cond and ammo >= 1 and turn not in done_turns:
+            fo_skill = _skill_by_slot(identity, rule["slot"])
+            fo_tier = pick_tier(fo_skill, tier) if fo_skill else None
+            if fo_skill and fo_tier:
+                fo_row = skill_row(fo_skill, fo_tier, static, dynamic,
+                                  identity.get("name"), cond, layers_now())
+                turn_direct += fo_row["damage"]
+                for op in fo_row["effects"].get(0, []):
+                    shift, _ = _burst_of(op, enemy)
+                    confusion_shift += shift
+                    _apply_op(op, enemy, mine, delta)
+                for i, _v in enumerate(fo_row["coins"], 1):
+                    for op in fo_row["effects"].get(i, []):
+                        shift, _ = _burst_of(op, enemy)
+                        confusion_shift += shift
+                        applied = _apply_op(op, enemy, mine, delta)
+                        if applied:
+                            applied_layers += applied.get("layers", 0)
+                            applied_intensity += applied.get("intensity", 0)
+                    for op in (fo_row.get("extras") or {}).get(i, []):
+                        if op.get("op") == "consume" and op.get("name") == ammo_name:
+                            ammo = max(0, ammo - int(op.get("n") or 0))
+                    turn_dot += _trigger_on_hit(enemy, detail["dmg_kind"])
+                followups += 1
+                done_turns.add(turn)
+                detail["followup"] = True
+                detail["followup_name"] = fo_row["name"]
+                detail["followup_damage"] = fo_row["damage"]
+
+        # 弹药打空 → 被动用「无尽的故事」再打一次并装填（wiki 没有该技能数值，只记账）
+        if rule and cond and ammo <= 0:
+            ammo = int(rule["start"])
+            refills += 1
+            detail["refill"] = rule["refill_name"]
+            detail["refill_turn"] = turn
 
         detail["direct"] = turn_direct
         detail["dot"] = turn_dot
         detail["status_delta"] = {k: v for k, v in delta.items() if v}
 
-        peak_layers = max(peak_layers, max((v["layers"] for v in enemy.values()), default=0))
+        peak_layers = max(peak_layers, max((enemy[n]["layers"] for n in statuses.DEBUFFS), default=0))
 
         direct_total += turn_direct
         _end_of_turn(enemy, mine, detail, enemy_coins, decay)
@@ -220,6 +298,10 @@ def simulate(
         "crit_chance": round(crit_chance, 3),
         "enemy_final": {k: dict(v) for k, v in enemy.items() if v["layers"] or v["intensity"]},
         "self_final": {k: dict(v) for k, v in mine.items() if v["layers"] or v["intensity"]},
+        "followups": followups,
+        "refills": refills,
+        "ammo_left": ammo,
+        "followup_note": (rule or {}).get("note", ""),
         "rows": rows,
     }
 
@@ -263,7 +345,7 @@ def _apply_op(
     mine: dict[str, dict[str, int]],
     delta: dict[str, int],
 ) -> dict[str, int] | None:
-    name = statuses.canonical(op.get("name"))
+    name = effects.label(op.get("name"))
     if not name:
         return None
     kind = op.get("op")
@@ -274,19 +356,22 @@ def _apply_op(
     if name not in target:
         target[name] = _blank()
     slot = target[name]
+    # 七状态以外（芬芳 / 余香 / 花瓣 / 弹药）只记账，不计进「挂层速度」——
+    # 那是七状态的指标，资源混进去会把叠层手判歪。
+    counted = bool(statuses.canonical(name))
     if kind == "apply":
         slot["layers"] = min(MAX_LAYERS, slot["layers"] + n)
         delta[name] = delta.get(name, 0) + n
-        return {"layers": n, "intensity": 0}
+        return {"layers": n if counted else 0, "intensity": 0, "extra": not counted}
     if kind == "level":
         slot["intensity"] = min(MAX_LAYERS, slot["intensity"] + n)
         delta[name + "强度"] = delta.get(name + "强度", 0) + n
-        return {"layers": 0, "intensity": n}
+        return {"layers": 0, "intensity": n if counted else 0, "extra": not counted}
     got = min(slot["layers"], n)
     slot["layers"] -= got
     if got:
         delta[name] = delta.get(name, 0) - got
-    return {"layers": -got, "intensity": 0}
+    return {"layers": -got if counted else 0, "intensity": 0, "extra": not counted}
 
 
 def _trigger_on_hit(enemy: dict[str, dict[str, int]], kinds: dict[str, int]) -> int:

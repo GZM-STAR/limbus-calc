@@ -51,6 +51,31 @@ NAME_MAP = {
 #: 引爆类效果（不是状态本身，是一次结算）
 BURSTS = frozenset({"震颤引爆", "震颤爆发", "VibrationExplosion"})
 
+#: 七状态之外、但会影响伤害或需要记账的名字。
+#: 这些不进「状态收支」（那是七状态的表），但要能被伤害公式和战斗模拟认出来：
+#:   芬芳  —— 余香·孤独的「目标层数每有 1 层，本技能伤害 +1%」
+#:   余香  —— 余香·孤独自身资源（守备每回合 +10）
+#:   花瓣  —— 被动「不凋花」攒的层数
+#:   弹药-孤独 —— S1/S2 每枚硬币消耗 1 发，打空触发追击
+EXTRA_NAMES = frozenset({
+    "芬芳", "余香", "花瓣", "弹药-孤独",
+    "脆弱", "强化", "护盾", "麻痹", "迅捷", "中毒",
+})
+
+
+def label(name: str) -> str | None:
+    """认名字：七状态走 canonical，其余走 EXTRA_NAMES，都不认就 None。"""
+    key = canonical(name)
+    if key:
+        return key
+    text = str(name or "").strip()
+    if text in EXTRA_NAMES:
+        return text
+    for extra in EXTRA_NAMES:
+        if extra and extra in text:
+            return extra
+    return None
+
 _TOKEN = re.compile(r"\{\{(BuffPro|状态2)\|([^{}]*)\}\}")
 _COIN_MARK = re.compile(r"\{\{硬币\|(\d+)\}\}")
 _COLOR = re.compile(r"\{\{颜色\|([^{}]*)\}\}")
@@ -135,9 +160,11 @@ def parse_effects(text: str | None) -> dict[str, Any]:
     notes: 没能结构化、但需要让人看见的整行原文
     """
     coins: dict[int, list[dict[str, Any]]] = {}
+    extras: dict[int, list[dict[str, Any]]] = {}
     cond: dict[str, Any] = {"power": None, "final_power": None, "damage_pct": []}
     notes: list[str] = []
     seen: set = set()
+    seen_extra: set = set()
     unclashable = False
 
     cur = 0
@@ -177,7 +204,7 @@ def parse_effects(text: str | None) -> dict[str, Any]:
             per = _PER_LAYER.search(plain)
             cond["damage_pct"].append({
                 "pct": int(_DMG_PCT.search(plain).group(1)),
-                "per_layer_of": canonical(per.group(1)) if per else None,
+                "per_layer_of": label(per.group(1)) if per else None,
                 "text": plain,
             })
             continue
@@ -193,56 +220,37 @@ def parse_effects(text: str | None) -> dict[str, Any]:
                 hit = True
                 break
 
+        def emit(op: str, name: str, n: int) -> bool:
+            """七状态进 coins，其余（芬芳/余香/花瓣/弹药）进 extras。"""
+            key = label(name)
+            if not key:
+                return False
+            if canonical(key):
+                _add(bucket, seen, op, key, n, target, cur, plain)
+            else:
+                _add(extras.setdefault(cur, []), seen_extra, op, key, n, target, cur, plain)
+            return True
+
         for num, name in _APPLY.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "apply", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("apply", name, int(num)) or hit
         for num, name in _LEVEL.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "level", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("level", name, int(num)) or hit
         for num, name in _LEVEL2.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "level", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("level", name, int(num)) or hit
         for num, name in _REDUCE.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "reduce", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("reduce", name, int(num)) or hit
         for name, num in _REDUCE2.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "reduce", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("reduce", name, int(num)) or hit
         for num, name in _CONSUME.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "consume", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("consume", name, int(num)) or hit
         for name, num in _APPLY_R.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "apply", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("apply", name, int(num)) or hit
         for name, num in _LEVEL_R.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "level", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("level", name, int(num)) or hit
         for name, num in _REDUCE_R.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "reduce", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("reduce", name, int(num)) or hit
         for name, num in _CONSUME_R.findall(plain):
-            key = canonical(name)
-            if key:
-                _add(bucket, seen, "consume", key, int(num), target, cur, plain)
-                hit = True
+            hit = emit("consume", name, int(num)) or hit
         for name, sin in _CONVERT.findall(plain):
             key = canonical(name)
             if key:
@@ -254,7 +262,13 @@ def parse_effects(text: str | None) -> dict[str, Any]:
             continue
         notes.append(plain)
 
-    return {"coins": coins, "cond": cond, "notes": notes, "unclashable": unclashable}
+    return {
+        "coins": coins,
+        "extras": extras,
+        "cond": cond,
+        "notes": notes,
+        "unclashable": unclashable,
+    }
 
 
 def coin_ops(parsed: dict[str, Any], coin: int) -> list[dict[str, Any]]:
@@ -266,4 +280,15 @@ def all_ops(parsed: dict[str, Any]) -> list[dict[str, Any]]:
     out: list[dict[str, Any]] = []
     for coin in sorted((parsed.get("coins") or {})):
         out.extend(parsed["coins"][coin])
+    return out
+
+
+def extra_ops(parsed: dict[str, Any], coin: int | None = None) -> list[dict[str, Any]]:
+    """七状态之外的记账项（芬芳 / 余香 / 花瓣 / 弹药-孤独）。coin=None 取全部。"""
+    extras = parsed.get("extras") or {}
+    if coin is not None:
+        return list(extras.get(int(coin)) or [])
+    out: list[dict[str, Any]] = []
+    for key in sorted(extras):
+        out.extend(extras[key])
     return out

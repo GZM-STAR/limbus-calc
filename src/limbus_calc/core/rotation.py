@@ -99,6 +99,10 @@ def simulate(
             "unclashable": bool(row.get("unclashable")),
             "status": fmt_status(row.get("snapshot") or {}),
             "delta": row.get("status_delta") or {},
+            "followup": bool(row.get("followup")),
+            "followup_damage": row.get("followup_damage") or 0,
+            "followup_name": row.get("followup_name") or "",
+            "refill": row.get("refill") or "",
         })
 
     filled = sum(1 for r in rows if r["slot"] is not None)
@@ -126,6 +130,10 @@ def simulate(
         "peak_layers": sim["peak_layers"],
         "confusion_shift": sim["confusion_shift"],
         "crit_chance": sim["crit_chance"],
+        "followups": sim.get("followups", 0),
+        "refills": sim.get("refills", 0),
+        "ammo_left": sim.get("ammo_left", 0),
+        "followup_note": sim.get("followup_note", ""),
         "status_final": fmt_status(sim["enemy_final"]),
         "self_final": fmt_status(sim["self_final"]),
         "enemy_final": sim["enemy_final"],

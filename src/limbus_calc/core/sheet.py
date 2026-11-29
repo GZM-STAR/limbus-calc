@@ -65,6 +65,11 @@ def _skill_block(ws, top: int, slot: str, row: dict[str, Any], bonus: float,
     base = power + coin_power
     name = row.get("name") or ""
 
+    # 真实硬币点数：wiki 的条件加成会让后面的硬币多 1~2 点，只有等差时才能套模板公式
+    real = [int(c) for c in coins] or [base]
+    step = real[1] - real[0] if len(real) > 1 else coin_power
+    uniform = all(real[i + 1] - real[i] == step for i in range(len(real) - 1))
+
     # 第一行：标题 + 表头
     _put(ws, top, 1, f"{slot}技能 {name}", bold=True, fill=TITLE_FILL, align="left")
     for idx, head in enumerate(("硬币数量", "硬币数值", "基础点数", "点数总和"), start=2):
@@ -73,10 +78,13 @@ def _skill_block(ws, top: int, slot: str, row: dict[str, Any], bonus: float,
     # 第二行：数值
     tally_row = top + 1
     _put(ws, tally_row, 2, count)
-    _put(ws, tally_row, 3, coin_power)
-    _put(ws, tally_row, 4, base)
-    sum_cell = f"B{tally_row}*D{tally_row}+C{tally_row}*B{tally_row}*(B{tally_row}-1)/2"
-    _put(ws, tally_row, 5, f"={sum_cell}", fmt=NUM, bold=True)
+    _put(ws, tally_row, 3, step)
+    _put(ws, tally_row, 4, real[0])
+    if uniform:
+        sum_cell = f"B{tally_row}*D{tally_row}+C{tally_row}*B{tally_row}*(B{tally_row}-1)/2"
+        _put(ws, tally_row, 5, f"={sum_cell}", fmt=NUM, bold=True)
+    else:
+        _put(ws, tally_row, 5, sum(real), fmt=NUM, bold=True)
 
     # 第三行：增伤
     bonus_row = top + 2
@@ -106,12 +114,15 @@ def _skill_block(ws, top: int, slot: str, row: dict[str, Any], bonus: float,
     add_val = add_row + 1
     _put(ws, add_val, 1, "", bold=True)
     for i in range(MAX_COINS):
-        coin_pts = f"($D${tally_row}+{i}*$C${tally_row})"
         col = get_column_letter(2 + i)
-        if i < count:
-            _put(ws, add_val, 2 + i, f"={coin_pts}*{col}${bonus_row}", fmt=NUM)
-        else:
+        if i >= count:
             _put(ws, add_val, 2 + i, 0, fmt=NUM)
+            continue
+        if uniform:
+            coin_pts = f"($D${tally_row}+{i}*$C${tally_row})"
+        else:
+            coin_pts = str(real[i])
+        _put(ws, add_val, 2 + i, f"={coin_pts}*{col}${bonus_row}", fmt=NUM)
 
     # 总伤害（数值与标签同一行，和社区模板一致）
     total_row = add_val + 2
@@ -187,6 +198,7 @@ def build(identity: dict[str, Any], tier: str = "4", bonus: float = 0.35,
         "基础点数 = 技能威力 + 硬币威力（正硬币首枚最大；负硬币威力时首枚就是威力本身）。",
         "第一乘区 = 攻击等级 / (|攻击等级| + 25)，与项目里的等级差增伤同一公式。",
         "总伤害 = 点数总和 × (1 + 增伤) × (1 + 第一乘区)，改黄底单元格即重算。",
+        "硬币点数不是等差的技能（带条件加成的），点数总和直接写实际点数和，改数值需手动同步。",
         "状态收支、被动原文见「明细」页；游戏内抗性/暴击等仍按项目默认口径。",
     ]
     for idx, line in enumerate(notes, start=1):

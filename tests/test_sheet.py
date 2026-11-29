@@ -39,10 +39,10 @@ def test_layout_matches_template() -> None:
         ws = wb.worksheets[0]
         assert ws["A1"].value == "角色名"
         assert ws["B1"].value == "浮士德黎明事务所收尾人"
-        # 第一块：1技能 黎明闪光（2 币 / 硬币威力 4 / 首枚 7）
+        # 第一块：1技能 黎明闪光（2 币 / 真实硬币点数 7、12 → 步长 5 / 首枚 7）
         assert str(ws["A4"].value).startswith("1技能"), ws["A4"].value
         assert ws["B5"].value == 2
-        assert ws["C5"].value == 4
+        assert ws["C5"].value == 5
         assert ws["D5"].value == 7
         # 点数总和与总伤害必须是公式
         assert str(ws["E5"].value).startswith("="), ws["E5"].value
@@ -69,9 +69,9 @@ def test_formula_math_matches_manual() -> None:
         assert total_points == sum(coins), (slot, total_points, coins)
         total = total_points * (1 + bonus) * (1 + 0)
         assert total > 0, slot
-    # 3 个 1 技能 + 2 个 2 技能 + 1 个 3 技能
-    expect = 3 * 18 * 1.35 + 2 * 26 * 1.35 + 1 * 39 * 1.35
-    assert abs(expect - 195.75) < 1e-6, expect
+    # 3 个 1 技能 + 2 个 2 技能 + 1 个 3 技能（按真实硬币点数：19 / 27 / 51）
+    expect = 3 * 19 * 1.35 + 2 * 27 * 1.35 + 1 * 51 * 1.35
+    assert abs(expect - 218.7) < 1e-6, expect
 
 
 def test_detail_sheet_present() -> None:

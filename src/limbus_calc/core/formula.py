@@ -22,9 +22,10 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
-from . import statuses
+from . import effects, statuses
 from .effects import all_ops, parse_effects
 
 #: 参与计算的同步阶段：4 阶为主，3 阶对照。1 / 2 阶不算。
@@ -192,13 +193,17 @@ def final_power_bonus(
 ) -> int:
     """「最终威力 +N」——只加在最后一枚硬币上。
 
-    余香·孤独 S5 是「全体目标芬芳层数之和每 5 层，最终威力 +1（最多 +6）」，
-    所以按 5 层一档算；其他技能是按条件直接 +N。
+    三种写法：
+    * 直接 +N（条件满足时）
+    * 余香·孤独 S5「全体目标芬芳层数之和每 5 层，最终威力 +1（最多 +6）」
+    * 黎明浮士德「目标的烧伤强度与震颤强度之和每有 4 级，最终威力 +1（最多 +3）」
+      —— 这里的「层」其实是对手身上那两个状态的**强度合计**，由 `layers` 传进来。
     """
     if not cond:
         return 0
     data = (skill.get("tiers") or {}).get(tier) or {}
-    eff = parse_effects(data.get("effect"))
+    text = data.get("effect") or ""
+    eff = parse_effects(text)
     item = eff["cond"].get("final_power")
     if not item:
         return 0
@@ -207,9 +212,41 @@ def final_power_bonus(
     if "每" in (item.get("text") or "") and "芬芳" in (item.get("text") or ""):
         per = int(layers.get("芬芳") or 0) if layers else 0
         bonus = bonus * (per // 5)
+    elif "强度之和每有" in (item.get("text") or ""):
+        shown = item.get("text") or ""
+        summed = _intensity_sum(shown, layers)
+        per = _per_level(shown)
+        if per:
+            bonus = int(item["bonus"]) * (summed // per)
     if cap is not None:
         bonus = min(bonus, int(cap))
     return bonus
+
+
+_STATUS_ALT = "|".join(statuses.ORDER)
+_INTENSITY_SUM = re.compile(
+    r"(" + _STATUS_ALT + r")强度与(" + _STATUS_ALT + r")强度之和每有\s*(\d+)\s*级"
+)
+_PER_LEVEL = re.compile(r"之和每有\s*(\d+)\s*级")
+
+
+def _per_level(text: str) -> int:
+    hit = _PER_LEVEL.search(text)
+    return int(hit.group(1)) if hit else 0
+
+
+def _intensity_sum(text: str, layers: dict[str, int] | None) -> int:
+    """把「A 强度与 B 强度之和」里的两个状态名翻成层数表里的强度，加起来。"""
+
+    hit = _INTENSITY_SUM.search(text)
+    if not hit:
+        return 0
+    counted = layers or {}
+    total = 0
+    for raw in (hit.group(1), hit.group(2)):
+        name = effects.label(raw.strip()) or raw.strip()
+        total += int(counted.get(f"{name}强度") or counted.get(name) or 0)
+    return total
 
 
 def status_bundle(skill: dict[str, Any], tier: str) -> dict[str, Any]:

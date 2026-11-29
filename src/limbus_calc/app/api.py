@@ -1,4 +1,4 @@
-"""暴露给前端的 API（pywebview 的 js_api 桥）。
+﻿"""暴露给前端的 API（pywebview 的 js_api 桥）。
 
 JS 侧调用方式：`await window.pywebview.api.方法名(参数)`。
 **约束**：参数与返回值必须 JSON 可序列化 —— 传 Path / datetime / set 会直接报错，
@@ -29,7 +29,7 @@ from .settings import Settings
 
 APP_NAME = "霍恩海姆研究所"
 #: 版本号只在这里改 —— 界面、报告、git tag 都从这读
-APP_VERSION = "0.8.0"
+APP_VERSION = "0.8.1"
 
 #: 修正系数默认值：静态（抗性 + 暴击 + 等级差，按 wiki 常见值取 0.15）、动态（脆弱/拼点加成）
 DEFAULT_STATIC = 0.15
@@ -513,6 +513,11 @@ class JsApi:
                 identity, out_dir, tier=tier, bonus=bonus,
                 attack_level=attack_level, cond=cond,
                 static=DEFAULT_STATIC, dynamic=DEFAULT_DYNAMIC,
+                burn_intensity=int(payload_.get("burn_intensity") if payload_.get("burn_intensity") is not None else 15),
+                tremor_intensity=int(payload_.get("tremor_intensity") or 0),
+                burn_layers=int(payload_.get("burn_layers") if payload_.get("burn_layers") is not None else 3),
+                chase=int(payload_.get("chase") if payload_.get("chase") is not None else 3),
+                reflip=int(payload_.get("reflip") or 0),
             )
             return {"file": str(file), "dir": str(file.parent), "name": identity["name"]}
 

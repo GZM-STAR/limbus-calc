@@ -55,18 +55,17 @@ def _put(ws, row: int, col: int, value: Any, *, bold: bool = False,
 
 
 def _skill_block(ws, top: int, slot: str, row: dict[str, Any], bonus: float,
-                 attack_level: float) -> dict[str, int]:
+                 attack_level: float, final_bonus: int = 0) -> dict[str, int]:
     """写一个技能的 8 行区块，返回关键单元格行号。"""
 
     coins = list(row.get("coins") or [])[:MAX_COINS]
     count = max(1, len(coins))
     power = int(row.get("power") or 0)
     coin_power = int(row.get("coin_power") or 0)
-    base = power + coin_power
     name = row.get("name") or ""
 
     # 真实硬币点数：wiki 的条件加成会让后面的硬币多 1~2 点，只有等差时才能套模板公式
-    real = [int(c) for c in coins] or [base]
+    real = [int(c) + final_bonus for c in coins] or [power + coin_power + final_bonus]
     step = real[1] - real[0] if len(real) > 1 else coin_power
     uniform = all(real[i + 1] - real[i] == step for i in range(len(real) - 1))
 
@@ -152,8 +151,15 @@ def _style_sheet(ws, last_row: int) -> None:
 
 def build(identity: dict[str, Any], tier: str = "4", bonus: float = 0.35,
           attack_level: float = 0.0, cond: bool = True,
-          static: float = 0.0, dynamic: float = 0.0) -> Workbook:
-    """按截图模板生成一份拉表工作簿。"""
+          static: float = 0.0, dynamic: float = 0.0,
+          burn_intensity: int = 0, tremor_intensity: int = 0,
+          burn_layers: int = 3, chase: int = 0, reflip: int = 0) -> Workbook:
+    """按截图模板生成一份拉表工作簿。
+
+    `burn_intensity` / `tremor_intensity` 是对手身上的烧伤、震颤**强度**，
+    用来吃「强度之和每有 N 级，最终威力 +M」这类条件加成；
+    `chase` 是 6 回合里能打出的追击次数，`reflip` 是每技能的重投次数。
+    """
 
     name = str(identity.get("name") or "人格")
     wb = Workbook()
@@ -169,17 +175,37 @@ def build(identity: dict[str, Any], tier: str = "4", bonus: float = 0.35,
     _put(ws, 2, 2, str(identity.get("sinner") or ""), align="left")
     ws.merge_cells("B2:C2")
     _put(ws, 2, 4, "增伤口径", bold=True, fill=HEAD_FILL)
-    _put(ws, 2, 5, "每枚硬币增伤可改；改黄底即重算", align="left", size=9, wrap=True)
+    _put(ws, 2, 5, "黄底都能改；改完 Excel 自动重算", align="left", size=9, wrap=True)
+
+    # 对手/循环假设：驱动「最终威力 +N」与 6 回合循环
+    _put(ws, 3, 1, "对手烧伤强度", bold=True, fill=HEAD_FILL, size=9)
+    _put(ws, 3, 2, burn_intensity, fill=BONUS_FILL)
+    _put(ws, 3, 3, "对手震颤强度", bold=True, fill=HEAD_FILL, size=9)
+    _put(ws, 3, 4, tremor_intensity, fill=BONUS_FILL)
+    _put(ws, 3, 5, "烧伤层数（回合末）", bold=True, fill=HEAD_FILL, size=9)
+    _put(ws, 3, 6, burn_layers, fill=BONUS_FILL)
+    _put(ws, 4, 1, "追击次数（6 回合）", bold=True, fill=HEAD_FILL, size=9)
+    _put(ws, 4, 2, chase, fill=BONUS_FILL)
+    _put(ws, 4, 3, "重投次数（每技能）", bold=True, fill=HEAD_FILL, size=9)
+    _put(ws, 4, 4, reflip, fill=BONUS_FILL)
+    _put(ws, 4, 5, "增伤", bold=True, fill=HEAD_FILL, size=9)
+    _put(ws, 4, 6, bonus, fmt=PCT, fill=BONUS_FILL)
 
     rows = formula.summarize_identity(
         identity, tier=tier, static=static, dynamic=dynamic, cond=cond
     )["rows"]
 
-    cursor = 4
+    layers = {"烧伤强度": burn_intensity, "震颤强度": tremor_intensity}
+    finals: dict[str, int] = {}
+    for sk in identity.get("skills") or []:
+        finals[str(sk.get("slot"))] = formula.final_power_bonus(sk, tier, layers, cond)
+
+    cursor = 6
     totals: dict[str, int] = {}
     for row in rows:
         slot = str(row["slot"])
-        info = _skill_block(ws, cursor, slot, row, bonus, attack_level)
+        info = _skill_block(ws, cursor, slot, row, bonus, attack_level,
+                            finals.get(slot, 0))
         totals[slot] = info["total_val"]
         cursor = info["total_val"] + 2
 
@@ -187,18 +213,52 @@ def build(identity: dict[str, Any], tier: str = "4", bonus: float = 0.35,
     combo = {"1": 3, "2": 2, "3": 1}
     parts = [f"{combo[s]}*E{totals[s]}" for s in ("1", "2", "3") if s in totals]
     label = "+".join(f"{combo[s]} 个 {s} 技能" for s in ("1", "2", "3") if s in totals)
-    _put(ws, cursor, 1, "最终伤害合计", bold=True, fill=SUM_FILL)
+    _put(ws, cursor, 1, "模板口径合计", bold=True, fill=SUM_FILL)
     _put(ws, cursor, 2, label, align="left")
     if parts:
         _put(ws, cursor, 5, "=" + "+".join(parts), fmt=NUM, bold=True, fill=SUM_FILL)
+    template_row = cursor
+
+    # ---- 6 回合循环（含追击 / 烧伤 / 重投），对齐实战测评的口径 ----
+    cursor += 2
+    _put(ws, cursor, 1, "6 回合循环", bold=True, fill=TITLE_FILL, align="left")
+    for idx, head in enumerate(("回合", "技能", "本回合伤害", "累计"), start=2):
+        _put(ws, cursor, idx, head, bold=True, fill=HEAD_FILL)
+    head_row = cursor
+    axis = ["1", "2", "3", "1", "2", "3"]
+    chase_cell = "$B$4"
+    reflip_cell = "$D$4"
+    burn_cell = "$B$3"
+    layers_cell = "$F$3"
+    first_loop = head_row + 1
+    for i, slot in enumerate(axis, start=1):
+        r = first_loop + i - 1
+        _put(ws, r, 1, i, bold=True, fill=HEAD_FILL)
+        _put(ws, r, 2, int(slot), fill=BONUS_FILL)
+        if slot in totals:
+            dmg = f"E{totals[slot]}*(1+{reflip_cell})"
+            dmg += f"+IF({i}<={chase_cell},E{totals['1']},0)"
+            dmg += f"+{burn_cell}*{layers_cell}"
+            _put(ws, r, 3, "=" + dmg, fmt=NUM, bold=True)
+        else:
+            _put(ws, r, 3, 0, fmt=NUM)
+        _put(ws, r, 4, f"=SUM($C${first_loop}:C{r})", fmt=NUM)
+    last_loop = first_loop + len(axis) - 1
+
+    cursor = last_loop + 2
+    _put(ws, cursor, 1, "循环总伤", bold=True, fill=SUM_FILL)
+    _put(ws, cursor, 2, "6 回合 · 含追击/烧伤/重投", align="left", size=9)
+    _put(ws, cursor, 5, f"=D{last_loop}", fmt=NUM, bold=True, fill=SUM_FILL)
 
     cursor += 2
     _put(ws, cursor, 1, "说明", bold=True, fill=HEAD_FILL)
     notes = [
-        "基础点数 = 技能威力 + 硬币威力（正硬币首枚最大；负硬币威力时首枚就是威力本身）。",
+        "基础点数 = 技能威力 + 硬币威力 + 最终威力加成（正硬币首枚最大；负硬币威力时首枚就是威力本身）。",
         "第一乘区 = 攻击等级 / (|攻击等级| + 25)，与项目里的等级差增伤同一公式。",
         "总伤害 = 点数总和 × (1 + 增伤) × (1 + 第一乘区)，改黄底单元格即重算。",
-        "硬币点数不是等差的技能（带条件加成的），点数总和直接写实际点数和，改数值需手动同步。",
+        "最终威力加成来自「对手烧伤/震颤强度之和每有 N 级」，改第 3 行强度即变。",
+        "循环第 3 列 = 该技能总伤害 ×(1+重投) + 追击 + 烧伤回合末伤害；追击按 1 技能计。",
+        "技能转化（迸射→迸射-正午、烙印→正午的解体）没自动替换，需要时把技能格改成对应行。",
         "状态收支、被动原文见「明细」页；游戏内抗性/暴击等仍按项目默认口径。",
     ]
     for idx, line in enumerate(notes, start=1):
@@ -244,7 +304,9 @@ def _detail_sheet(wb: Workbook, identity: dict[str, Any], tier: str,
 
 def export(identity: dict[str, Any], out_dir: Path, tier: str = "4",
            bonus: float = 0.35, attack_level: float = 0.0, cond: bool = True,
-           static: float = 0.0, dynamic: float = 0.0) -> Path:
+           static: float = 0.0, dynamic: float = 0.0,
+           burn_intensity: int = 0, tremor_intensity: int = 0,
+           burn_layers: int = 3, chase: int = 0, reflip: int = 0) -> Path:
     """生成并保存 `<人格名>-拉表.xlsx`，返回文件路径。"""
 
     safe = str(identity.get("name") or "人格")
@@ -253,5 +315,7 @@ def export(identity: dict[str, Any], out_dir: Path, tier: str = "4",
     path = Path(out_dir) / f"{safe}-拉表.xlsx"
     path.parent.mkdir(parents=True, exist_ok=True)
     build(identity, tier=tier, bonus=bonus, attack_level=attack_level,
-          cond=cond, static=static, dynamic=dynamic).save(path)
+          cond=cond, static=static, dynamic=dynamic,
+          burn_intensity=burn_intensity, tremor_intensity=tremor_intensity,
+          burn_layers=burn_layers, chase=chase, reflip=reflip).save(path)
     return path

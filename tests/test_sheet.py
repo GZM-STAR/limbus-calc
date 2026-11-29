@@ -39,17 +39,17 @@ def test_layout_matches_template() -> None:
         ws = wb.worksheets[0]
         assert ws["A1"].value == "角色名"
         assert ws["B1"].value == "浮士德黎明事务所收尾人"
-        # 第一块：1技能 黎明闪光（2 币 / 真实硬币点数 7、12 → 步长 5 / 首枚 7）
-        assert str(ws["A4"].value).startswith("1技能"), ws["A4"].value
-        assert ws["B5"].value == 2
-        assert ws["C5"].value == 5
-        assert ws["D5"].value == 7
+        # 第一块：1技能 黎明闪光（2 币 / 真实硬币点数 7、11 → 步长 4 / 首枚 7），从第 6 行开始
+        assert str(ws["A6"].value).startswith("1技能"), ws["A6"].value
+        assert ws["B7"].value == 2
+        assert ws["C7"].value == 4
+        assert ws["D7"].value == 7
         # 点数总和与总伤害必须是公式
-        assert str(ws["E5"].value).startswith("="), ws["E5"].value
-        assert str(ws["E15"].value).startswith("="), ws["E15"].value
+        assert str(ws["E7"].value).startswith("="), ws["E7"].value
+        assert str(ws["E17"].value).startswith("="), ws["E17"].value
         # 增伤默认 35%，只铺满真实硬币数
-        assert abs(ws["B7"].value - 0.35) < 1e-9
-        assert ws["D7"].value == 0
+        assert abs(ws["B9"].value - 0.35) < 1e-9
+        assert ws["D9"].value == 0
 
 
 def test_formula_math_matches_manual() -> None:
@@ -72,6 +72,22 @@ def test_formula_math_matches_manual() -> None:
     # 3 个 1 技能 + 2 个 2 技能 + 1 个 3 技能（按真实硬币点数：19 / 27 / 51）
     expect = 3 * 19 * 1.35 + 2 * 27 * 1.35 + 1 * 51 * 1.35
     assert abs(expect - 218.7) < 1e-6, expect
+
+
+def test_final_power_from_enemy_stacks() -> None:
+    """对手烧伤/震颤强度之和每 4 级 → 最终威力 +1（最多 +3），会抬基础点数。"""
+
+    indent = load_identity("浮士德黎明事务所收尾人")
+    zero = sheet.build(indent, tier="4", burn_intensity=0)
+    strong = sheet.build(indent, tier="4", burn_intensity=24)
+    # 第 6 行是 1 技能块，B7 硬币数量 / D7 基础点数
+    assert zero.worksheets[0]["D7"].value == 7
+    assert strong.worksheets[0]["D7"].value == 10  # 7 + 3（封顶）
+
+    # 循环块存在且总伤 > 模板口径合计（含追击与烧伤）
+    ws = strong.worksheets[0]
+    labels = [ws.cell(row=r, column=1).value for r in range(1, ws.max_row + 1)]
+    assert "6 回合循环" in labels and "循环总伤" in labels
 
 
 def test_detail_sheet_present() -> None:

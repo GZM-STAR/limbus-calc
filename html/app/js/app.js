@@ -1201,7 +1201,10 @@
       tier: lab.tier,
       cond: lab.cond !== false,
       bonus: 0.35,
-      attack_level: 0
+      attack_level: 0,
+      burn_intensity: 15,
+      burn_layers: 3,
+      chase: 3
     }).then(function (d) {
       if (btn) { btn.disabled = false; btn.textContent = '导入人格能力表'; }
       if (!d || !d.ok) return toast((d && d.error) || '导出失败', 'bad');

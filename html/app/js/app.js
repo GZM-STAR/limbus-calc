@@ -1188,6 +1188,28 @@
       lab.decay = this.checked; runLab();
     });
     labEl('lab-save').addEventListener('click', saveLab);
+    labEl('btn-sheet').addEventListener('click', exportSheet);
+  }
+
+  /* 一键导出一份「拉表」Excel：硬币数量/硬币数值/基础点数/点数总和 → 增伤 → 第一乘区 → 总伤害 */
+  function exportSheet() {
+    if (!lab.identity) return toast('先选人格再导表', 'bad');
+    var btn = labEl('btn-sheet');
+    if (btn) { btn.disabled = true; btn.textContent = '导表中…'; }
+    call('export_sheet', {
+      identity: lab.identity,
+      tier: lab.tier,
+      cond: lab.cond !== false,
+      bonus: 0.35,
+      attack_level: 0
+    }).then(function (d) {
+      if (btn) { btn.disabled = false; btn.textContent = '导入人格能力表'; }
+      if (!d || !d.ok) return toast((d && d.error) || '导出失败', 'bad');
+      toast('已导出：' + d.data.file, 'good');
+      var hint = $('lab-save-hint');
+      if (hint) hint.textContent = '拉表已存到 ' + d.data.dir + '\\' + (d.data.name || '') + '-拉表.xlsx';
+      call('open_folder', 'output');
+    });
   }
 
   function saveLab() {

@@ -23,13 +23,13 @@ from typing import Any
 
 import webview
 
-from ..core import battle, formula, passives, rotation, statuses, value
+from ..core import battle, formula, passives, rotation, sheet, statuses, value
 from . import paths
 from .settings import Settings
 
 APP_NAME = "霍恩海姆研究所"
 #: 版本号只在这里改 —— 界面、报告、git tag 都从这读
-APP_VERSION = "0.7.0"
+APP_VERSION = "0.8.0"
 
 #: 修正系数默认值：静态（抗性 + 暴击 + 等级差，按 wiki 常见值取 0.15）、动态（脆弱/拼点加成）
 DEFAULT_STATIC = 0.15
@@ -493,6 +493,28 @@ class JsApi:
             if file.is_file():
                 file.unlink()
             return {"removed": not file.is_file()}
+
+        return self._safe(_do)
+
+    # ---------- 拉表导出 ----------
+
+    def export_sheet(self, payload: dict[str, Any] | None = None) -> dict[str, Any]:
+        """把一个人格导成「拉表」Excel（硬币增伤模板），返回文件路径。"""
+
+        def _do() -> dict[str, Any]:
+            payload_ = payload or {}
+            identity = _load_identity(str(payload_.get("identity") or ""))
+            tier = _tier_of(payload_.get("tier"))
+            out_dir = Path(str(payload_.get("out_dir") or paths.writable_dir("output")))
+            bonus = float(payload_.get("bonus") if payload_.get("bonus") is not None else 0.35)
+            attack_level = float(payload_.get("attack_level") or 0.0)
+            cond = bool(payload_.get("cond", True))
+            file = sheet.export(
+                identity, out_dir, tier=tier, bonus=bonus,
+                attack_level=attack_level, cond=cond,
+                static=DEFAULT_STATIC, dynamic=DEFAULT_DYNAMIC,
+            )
+            return {"file": str(file), "dir": str(file.parent), "name": identity["name"]}
 
         return self._safe(_do)
 

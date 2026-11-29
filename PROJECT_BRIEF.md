@@ -292,6 +292,22 @@ dot 手（持续分位与占比取大）/ 辅助 C（被动里给友方加伤害
 - 踩坑：把 `_end_of_turn(...)` 全局替换成 `end_turn(detail, turn)` 时连函数体自身也被替换 → `RecursionError`；改回函数体内原调用即可。
 - 版本 0.7.0（`pyproject.toml` / `api.APP_VERSION` / `index.html` `v0.7.0` + `?v=14`）；测试 74 条（新增事件流串序 + 启动速度）。
 
+## 7.11 v0.8.0 拉表导出（Excel）（2026-11-29）
+
+用户第 8 轮：要一个「一键导出 Excel」的按钮，格式照社区硬币增伤模板来算，按钮叫「导入人格能力表」、放实战演练页，文件命名 `人格名称-拉表`。
+
+- 新增 `src/limbus_calc/core/sheet.py`：`build()` 生成工作簿、`export()` 落盘 `<人格名>-拉表.xlsx`。
+  - 每技能 8 行块：`N技能` 头（硬币数量/硬币数值/基础点数/点数总和）→ `增伤`（第 1…5 硬币，黄底可改）→ `第一乘区`（攻击等级 / 第一乘区合计 / 其他乘区增伤）→ `合计`（每枚增加伤害）→ `总伤害`；
+  - **公式全部写成 Excel 公式**：点数总和 `=B5*D5+C5*B5*(B5-1)/2`、第一乘区 `=B10/(ABS(B10)+25)`、合计 `=($D$5+i*$C$5)*B$7`、总伤害 `=E5*(1+B7)*(1+C10)`；
+  - 底部「最终伤害合计」默认 `3 个 1 技能 + 2 个 2 技能 + 1 个 3 技能`，改数字就换轴；
+  - 第二个工作表「明细」：槽位/技能/类型/罪孽/硬币/拼点/点数总和/伤害/状态收支/特殊效果。
+- `src/limbus_calc/app/api.py`：新增 `export_sheet(payload)`（identity / tier / out_dir / bonus=0.35 / attack_level=0 / cond），默认落 `paths.writable_dir("output")`。
+- 前端：实战演练「我方」卡 `#btn-sheet`「导入人格能力表」，点击后 `call('export_sheet')` → toast 路径 + 自动 `open_folder('output')`；按钮期间禁用防连点。
+- 验证：`浮士德黎明事务所收尾人` 4 阶 → 1技能 24.30 / 2技能 35.10 / 3技能 52.65 / 4技能 29.70 / 5技能 52.65，最终 195.75；用 Excel COM 打开重算核对一致（与社区模板 29 点 × 1.35 × 1.074 = 42.05 的算法同构）。
+- 依赖：`openpyxl>=3.1` 进 `[project] dependencies`（venv 里装了 3.1.5）。
+- 文档：新增 `docs/08-拉表导出.md`（用法、表结构、公式口径、验证例子、与其它口径的关系）。
+- 版本 0.8.0（`pyproject.toml` / `api.APP_VERSION` / `index.html` `v0.8.0` + `?v=15`）；测试 78 条（新增 `tests/test_sheet.py` 4 条：文件名、模板结构、公式数学习、明细页）。
+
 ## 8. 仓库
 
 - GitHub：<https://github.com/GZM-STAR/limbus-calc>（账号 GZM-STAR）

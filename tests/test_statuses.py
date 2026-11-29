@@ -106,3 +106,4 @@ if __name__ == "__main__":
                 print("FAIL " + name + ": " + repr(e))
     print("---")
     print("fails =", fails)
+    sys.exit(1 if fails else 0)

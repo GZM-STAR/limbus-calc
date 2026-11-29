@@ -266,7 +266,10 @@ def test_events_empty_axis():
     out = rotation.simulate(_yuxiang(), [], tier="4", static=0.15)
     assert out["turns"] == 6
     assert all(isinstance(r["events"], list) for r in out["rows"])
-    assert all(not r["events"] for r in out["rows"])
+    # 空槽不打伤害，但回合末结算仍然记一条 turn_end
+    for row in out["rows"]:
+        kinds = [e["kind"] for e in row["events"]]
+        assert kinds == ["turn_end"], kinds
 
 
 if __name__ == "__main__":
@@ -281,3 +284,4 @@ if __name__ == "__main__":
                 print("FAIL " + name + ": " + repr(e))
     print("---")
     print("fails =", fails)
+    sys.exit(1 if fails else 0)

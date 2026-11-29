@@ -1,0 +1,250 @@
+{
+  "id": "以实玛利定事务所代表",
+  "name": "以实玛利定事务所代表",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9%E5%AE%9A%E4%BA%8B%E5%8A%A1%E6%89%80%E4%BB%A3%E8%A1%A8",
+  "fetched_at": "2026-11-28 16:04:30",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "鹤斩",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若同一行动槽的另一个技能与本技能不同，则{{BuffPro|Discard}}前者\n{{颜色|使用时}}目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{颜色|正面命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}\n{{颜色|正面命中时}}对目标施加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "芒流",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若同一行动槽的另一个技能与本技能不同，则{{BuffPro|Discard}}前者\n{{颜色|使用时}}目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|正面命中时}}使目标增加1级{{状态2|沉沦|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度\n{{颜色|正面命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使自身恢复5点理智值",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "樱闪",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "自身每带有1级{{BuffPro|HanafudaCombo}}强度，使本技能造成的伤害+5%\n{{颜色|使用时}}若同一行动槽的另一个技能与本技能不同，则{{BuffPro|Discard}}前者\n{{颜色|使用时}}若目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}对目标施加2层{{状态2|沉沦|4=负面}}\n{{颜色|正面命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{状态2|震颤|4=负面}}强度\n{{颜色|命中时}}使目标增加3级{{状态2|沉沦|4=负面}}强度\n{{颜色|正面命中时}}对目标施加1层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "自身每带有1级{{BuffPro|HanafudaCombo}}强度，使本技能造成的伤害+10%\n{{颜色|使用时}}若同一行动槽的另一个技能与本技能不同，则{{BuffPro|Discard}}前者\n{{颜色|使用时}}目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+3)\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}对目标施加2层{{状态2|沉沦|4=负面}}\n{{颜色|正面命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{状态2|震颤|4=负面}}强度\n{{颜色|命中时}}使目标增加3级{{状态2|沉沦|4=负面}}强度\n{{颜色|正面命中时}}对目标施加1层{{状态2|震颤|4=负面}}\n{{硬币|3}}若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+48%\n{{颜色|命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "花札洗切",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|战斗开始}}{{BuffPro|Discard}}自身所有行动槽中级别最低的2个技能(每回合最多1次)\n{{颜色|战斗开始}}若本技能装备于自身最左侧的行动槽，则下回合根据自身拥有的基础攻击技能使自身的组札转化为随机一种对应的组札(每回合最多1次，不包含与自身组札相同的组札)\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|战斗开始}}{{BuffPro|Discard}}自身所有行动槽中级别最低的2个技能(每回合最多1次)\n{{颜色|战斗开始}}若本技能装备于自身最左侧的行动槽，则下回合根据自身拥有的基础攻击技能使自身的组札转化为随机一种对应的组札(每回合最多1次，不包含与自身组札相同的组札)\n{{颜色|战斗开始}}以50%的概率使自身增加1级{{BuffPro|HanafudaCombo}}强度(每回合最多1次)\n{{颜色|使用时}}自身每带有2级{{BuffPro|HanafudaCombo}}强度，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "光斩",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|无法拼点}}\n本技能不会触发守备技能，且不会因外部效果而重复使用\n{{颜色|使用时}}若自身的{{BuffPro|HanafudaCombo}}强度低于3级，则取消本技能，并在下回合使自身获得2层{{BuffPro|Enhancement}}\n{{颜色|使用时}}若自身的{{BuffPro|HanafudaCombo}}强度不低于3级，则根据其强度触发以下效果：\n- 每1级，使本技能造成的伤害+10%\n- 不低于4级，使本技能的基础威力+1\n- 5级，最后一枚重复使用的硬币命中时，使目标{{BuffPro|VibrationExplosion}}2次，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|技能结束时}}解除自身所有{{BuffPro|HanafudaCombo}}\n{{颜色|技能结束时}}下回合根据自身拥有的基础攻击技能，使自身的组札转化为随机一种对应的组札(每回合最多1次)\n{{颜色|技能结束时}}根据本技能未使用的硬币数，下回合使自身增加相应的{{BuffPro|HanafudaCombo}}强度\n{{硬币|1}}重复使用本硬币(自身的{{BuffPro|HanafudaCombo}}强度-1)次(最多4次)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Vibration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Sinking}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{颜色|无法拼点}}\n本技能不会触发守备技能，且不会因外部效果而重复使用\n{{颜色|使用时}}若自身的{{BuffPro|HanafudaCombo}}强度低于3级，则取消本技能，并在下回合使自身获得2层{{BuffPro|Enhancement}}\n{{颜色|使用时}}若自身的{{BuffPro|HanafudaCombo}}强度不低于3级，则根据其强度触发以下效果：\n- 每1级，使本技能造成的伤害+10%\n- 不低于4级，使本技能的基础威力+1\n- 5级，最后一枚重复使用的硬币命中时，使目标{{BuffPro|VibrationExplosion}}2次，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|技能结束时}}解除自身所有{{BuffPro|HanafudaCombo}}\n{{颜色|技能结束时}}下回合根据自身拥有的基础攻击技能，使自身的组札转化为随机一种对应的组札(每回合最多1次)\n{{颜色|技能结束时}}根据本技能未使用的硬币数，下回合使自身增加相应的{{BuffPro|HanafudaCombo}}强度\n{{硬币|1}}重复使用本硬币(自身的{{BuffPro|HanafudaCombo}}强度-1)次(最多4次)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Vibration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Sinking}}\n{{颜色|正面命中时}}对目标施加1层{{BuffPro|DefenseDown}}",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

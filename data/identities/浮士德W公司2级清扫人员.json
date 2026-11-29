@@ -1,0 +1,182 @@
+{
+  "id": "浮士德W公司2级清扫人员",
+  "name": "浮士德W公司2级清扫人员",
+  "sinner": "浮士德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%B5%AE%E5%A3%AB%E5%BE%B7W%E5%85%AC%E5%8F%B82%E7%BA%A7%E6%B8%85%E6%89%AB%E4%BA%BA%E5%91%98",
+  "fetched_at": "2026-11-28 16:02:53",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "能源循环",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 8,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "跃迁",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{硬币|2}}{{颜色|命中时}}消耗3层{{状态2|充能}}并在下回合对目标施加4层{{状态2|束缚|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 4,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得3层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}消耗3层{{状态2|充能}}并在下回合对目标施加4层{{状态2|束缚|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 4,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "过度充能",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{硬币|3}}{{颜色|命中时}}消耗5层{{状态2|充能}}并在下回合对目标施加2层{{状态2|虚弱|4=负面}}与3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "虚弱",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 3,
+          "effect": "若自身的{{状态2|充能}}层数不低于5层，则使本[[技能与拼点#技能|{{罪孽颜色|疯狂|技能}}]]的[[技能与拼点#技能|{{罪孽颜色|疯狂|拼点威力}}]]+2\n{{硬币|3}}{{颜色|命中时}}消耗5层{{状态2|充能}}并在下回合对目标施加2层{{状态2|虚弱|4=负面}}与3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "虚弱",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 2,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 2,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

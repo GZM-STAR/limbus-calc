@@ -1,0 +1,167 @@
+{
+  "id": "罗佳Zwei协会南部5科",
+  "name": "罗佳Zwei协会南部5科",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3Zwei%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A85%E7%A7%91",
+  "fetched_at": "2026-11-28 16:04:42",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "牵制",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+2\n{{颜色|拼点失败}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "专注防御",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的护盾不低于15点，则使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的护盾不低于15点，则使自身获得2层{{状态2|呼吸法}}\n{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4\n{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "镇压威胁对象",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}若自身的护盾不低于15点，则使本技能的硬币威力+1\n{{硬币|3}}{{颜色|暴击命中时}}下回合对目标施加1层{{状态2|易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "易损",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}若自身的护盾不低于15点，则使本技能的硬币威力+2\n{{硬币|3}}{{颜色|暴击命中时}}下回合对目标施加1层{{状态2|易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "易损",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 15,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+5",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

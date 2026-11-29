@@ -1,0 +1,177 @@
+{
+  "id": "堂吉诃德W公司3级清扫人员",
+  "name": "堂吉诃德W公司3级清扫人员",
+  "sinner": "堂吉诃德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A0%82%E5%90%89%E8%AF%83%E5%BE%B7W%E5%85%AC%E5%8F%B83%E7%BA%A7%E6%B8%85%E6%89%AB%E4%BA%BA%E5%91%98",
+  "fetched_at": "2026-11-28 16:03:11",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "撕裂",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{颜色|正面命中时}}使自身获得2层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|充能}}不低于5层，则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{颜色|正面命中时}}使自身获得4层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "跃迁",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使自身获得4层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}使自身获得4层{{状态2|充能}}\n{{硬币|3}}{{颜色|正面命中时}}对目标施加2层{{状态2|易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "易损",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "若自身的{{状态2|充能}}不低于7层，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使自身获得4层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}使自身获得4层{{状态2|充能}}\n{{硬币|3}}{{颜色|正面命中时}}对目标施加2层{{状态2|易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "易损",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "空间撕裂",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 5,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 1,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}消耗10层{{状态2|充能}}并使本技能的硬币威力+4\n若{{状态2|充能}}层数不足10层时，则改为使自身失去20%[[体力]]\n{{硬币|5}}{{颜色|正面命中时}}使目标增加5级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 10,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        },
+        "4": {
+          "power": 1,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}消耗10层{{状态2|充能}}并使本技能的硬币威力+4\n若{{状态2|充能}}层数不足10层时，则改为使自身失去20%[[体力]]\n{{硬币|5}}{{颜色|正面命中时}}使目标增加5级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 10,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

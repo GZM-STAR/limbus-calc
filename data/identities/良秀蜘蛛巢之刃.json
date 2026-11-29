@@ -1,0 +1,124 @@
+{
+  "id": "良秀蜘蛛巢之刃",
+  "name": "良秀蜘蛛巢之刃",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80%E8%9C%98%E8%9B%9B%E5%B7%A2%E4%B9%8B%E5%88%83",
+  "fetched_at": "2026-11-28 16:03:35",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "三连",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}使自身增加1级{{BuffPro|Breath}}强度\n{{颜色|暴击命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|暴击命中时}}对目标施加1层{{BuffPro|Combustion}}\n{{硬币|3}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|命中时}}对目标施加2层{{BuffPro|PhantomIncisionID}}\n{{颜色|命中时}}对目标施加层数相当于自身{{BuffPro|SojiRyoshuEchoPast}}层数的{{BuffPro|PhantomIncisionID}}(最多4层)\n{{颜色|暴击命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|暴击命中时}}对目标造成本硬币最终伤害量(自身的{{BuffPro|SojiRyoshuEchoPast}}层数×2)%的斩击伤害",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "三连-残",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|暴击命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|暴击命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|暴击命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|暴击命中时}}对目标造成本硬币最终伤害量(自身的{{BuffPro|SojiRyoshuEchoPast}}层数×3)%的斩击伤害",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "空间斩",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 10,
+          "effect": "{{颜色|使用时}}自身每带有4级{{BuffPro|Breath}}强度，使本技能的最终威力+1(最多+5)\n{{颜色|使用时}}自身每带有1层{{BuffPro|SojiRyoshuEchoPast}}，使本技能造成的伤害+5%\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{颜色|使用时}}自身每带有2层{{BuffPro|SojiRyoshuEchoPast}}，使本技能的攻击容量+1(最多+2)\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+15%(若是集中遭遇战，则改为以部位判定)\n{{颜色|攻击后}}随机对本技能命中的目标施加共计(自身的{{BuffPro|SojiRyoshuEchoPast}}层数+10)层{{BuffPro|PhantomIncisionID}}\n{{硬币|1}}使本硬币暴击时造成的伤害+30%\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Combustion}}，并使其{{BuffPro|Combustion}}层数减少1层\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Laceration}}，并使其{{BuffPro|Laceration}}层数减少1层\n{{颜色|暴击命中时}}对目标造成本硬币最终伤害量(自身的{{BuffPro|SojiRyoshuEchoPast}}层数×3)%的斩击伤害\n\n<span style=\"color:#815530\"><i><b>“剑道吗？确实，这样一直愚钝地走下去的话，斩开空间还是能够做到的吧。 啊，当然只是像热浪一样短暂地斩开、造成波动便结束了。稍过一段时间就会恢复原状。”</b></i></span>",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 12,
+          "effect": "{{颜色|使用时}}自身每带有4级{{BuffPro|Breath}}强度，使本技能的最终威力+1(最多+5)\n{{颜色|使用时}}主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的基础威力+1(最多+5)\n{{颜色|使用时}}自身每带有1层{{BuffPro|SojiRyoshuEchoPast}}，使本技能造成的伤害+5%\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{颜色|使用时}}自身每带有2层{{BuffPro|SojiRyoshuEchoPast}}，使本技能的攻击容量+1(最多+2)\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|攻击后}}随机对本技能命中的目标施加共计(自身的{{BuffPro|SojiRyoshuEchoPast}}层数+10)层{{BuffPro|PhantomIncisionID}}\n{{硬币|1}}使本硬币暴击时造成的伤害+50%\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Combustion}}，并使其{{BuffPro|Combustion}}层数减少1层\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Laceration}}，并使其{{BuffPro|Laceration}}层数减少1层\n{{颜色|暴击命中时}}对目标造成本硬币最终伤害量(自身的{{BuffPro|SojiRyoshuEchoPast}}层数×4)%的斩击伤害\n\n<span style=\"color:#815530\"><i><b>“剑道吗？确实，这样一直愚钝地走下去的话，斩开空间还是能够做到的吧。 啊，当然只是像热浪一样短暂地斩开、造成波动便结束了。稍过一段时间就会恢复原状。”</b></i></span>",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "残像步",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}指定场上属于蜘蛛巢的友方单位中最后编入的1名友方人格\n- 若自身的{{BuffPro|SojiRyoshuEntangle}}层数不低于1层，则额外指定1名友方人格\n- 本回合目标装备的所有技能结束时，目标陷入混乱时，或目标没有将使用的技能时，使用“天杀”对其进行单方面攻击(每个人格最多1次)\n- 最后指定蜘蛛巢 小指 子辈 辛克莱\n{{颜色|战斗开始}}使自身获得3层{{BuffPro|Breath}}(每回合最多1次)\n\n<span style=\"color:#815530\"><i><b>“那只是我的残像罢了。”</b></i></span>",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}指定场上属于蜘蛛巢的友方单位中最后编入的1名友方人格\n- 若自身的{{BuffPro|SojiRyoshuEntangle}}层数不低于1层，则额外指定1名友方人格\n- 本回合目标装备的所有技能结束时，目标陷入混乱时，或目标没有将使用的技能时，使用“天杀”对其进行单方面攻击(每个人格最多1次)\n- 最后指定蜘蛛巢 小指 子辈 辛克莱\n{{颜色|战斗开始}}使自身获得3层{{BuffPro|Breath}}(每回合最多1次)\n{{颜色|闪避成功时}}使自身增加1级{{BuffPro|Breath}}强度(每回合最多3次)\n\n<span style=\"color:#815530\"><i><b>“那只是我的残像罢了。”</b></i></span>",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "空间斩-残",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": 3,
+      "coin_count": 2,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 16,
+          "coin_power": 1,
+          "effect": "{{颜色|使用时}}自身每带有1层{{BuffPro|SojiRyoshuEntangle}}，使本技能的基础威力-1并在第2枚硬币使用前额外使用第1枚硬币\n{{颜色|使用时}}自身每带有1层{{BuffPro|SojiRyoshuEchoPast}}，使本技能最后一枚硬币的硬币威力+1\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+50%(若是集中遭遇战，则改为以部位判定)\n{{颜色|攻击后}}使自身的{{BuffPro|SojiRyoshuEchoPast}}的最小与最大值+1，并重置自身的{{BuffPro|SojiRyoshuEchoPast}}层数为最小值(每场战斗最多增加2次)\n{{颜色|攻击后}}消耗50层{{BuffPro|PhantomIncisionTotalID}}\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{BuffPro|Breath}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}使本硬币暴击时造成的伤害+30%\n{{颜色|命中时}}消耗目标所有{{BuffPro|PhantomIncisionID}}并对其造成本硬币最终伤害量(消耗的{{BuffPro|PhantomIncisionID}}层数/10)%的斩击伤害\n{{颜色|暴击命中时}}对目标造成本硬币最终伤害量(自身的{{BuffPro|SojiRyoshuEchoPast}}层数×4)%的斩击伤害\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Combustion}}，并使其{{BuffPro|Combustion}}层数减少1层\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Laceration}}，并使其{{BuffPro|Laceration}}层数减少1层\n\n<span style=\"color:#815530\"><i><b>“前所未见的空间斩。以新的形态切裂空间的斩击。”\n“能够斩开空间之后，继续修炼刀法的话，就能够创出独有的方式来斩开空间，你听过这种说法吗？当自己的独特风格开始融入斩击的轨迹之中时，既能够更持久地维持斩开的空间，也能如同刹那般瞬间将其斩开。”\n“斩开空间的方式，对用刀者而言是一种骄傲。他们会因这种方式而产生争吵。呼呼。让我想起了和其他大师为艺术而争辩的时候呢。”</b></i></span>",
+          "statuses": []
+        },
+        "4": {
+          "power": 16,
+          "coin_power": 1,
+          "effect": "{{颜色|使用时}}自身每带有1层{{BuffPro|SojiRyoshuEntangle}}，使本技能的基础威力-1并在第2枚硬币使用前额外使用第1枚硬币\n{{颜色|使用时}}自身每带有1层{{BuffPro|SojiRyoshuEchoPast}}，使本技能最后一枚硬币的硬币威力+1\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+50%(若是集中遭遇战，则改为以部位判定)\n{{颜色|攻击后}}使自身的{{BuffPro|SojiRyoshuEchoPast}}的最小与最大值+1，并重置自身的{{BuffPro|SojiRyoshuEchoPast}}层数为最小值(每场战斗最多增加2次)\n{{颜色|攻击后}}消耗50层{{BuffPro|PhantomIncisionTotalID}}\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{BuffPro|Breath}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}使本硬币暴击时造成的伤害+30%\n{{颜色|命中时}}消耗目标所有{{BuffPro|PhantomIncisionID}}并对其造成本硬币最终伤害量(消耗的{{BuffPro|PhantomIncisionID}}层数/10)%的斩击伤害\n{{颜色|暴击命中时}}对目标造成本硬币最终伤害量(自身的{{BuffPro|SojiRyoshuEchoPast}}层数×4)%的斩击伤害\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Combustion}}，并使其{{BuffPro|Combustion}}层数减少1层\n{{颜色|暴击命中时}}触发目标的{{BuffPro|Laceration}}，并使其{{BuffPro|Laceration}}层数减少1层\n\n<span style=\"color:#815530\"><i><b>“前所未见的空间斩。以新的形态切裂空间的斩击。”\n“能够斩开空间之后，继续修炼刀法的话，就能够创出独有的方式来斩开空间，你听过这种说法吗？当自己的独特风格开始融入斩击的轨迹之中时，既能够更持久地维持斩开的空间，也能如同刹那般瞬间将其斩开。”\n“斩开空间的方式，对用刀者而言是一种骄傲。他们会因这种方式而产生争吵。呼呼。让我想起了和其他大师为艺术而争辩的时候呢。”</b></i></span>",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

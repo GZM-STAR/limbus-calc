@@ -1,0 +1,194 @@
+{
+  "id": "辛克莱剑契组杀手",
+  "name": "辛克莱剑契组杀手",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1%E5%89%91%E5%A5%91%E7%BB%84%E6%9D%80%E6%89%8B",
+  "fetched_at": "2026-11-28 16:04:59",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "斩穿",
+      "type": "突刺",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 1,
+          "effect": "{{硬币|2}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "若自身的{{状态2|呼吸法}}层数不低于3层，则使本技能的硬币威力+1\n{{硬币|2}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "连斩",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 1,
+          "effect": "{{颜色|拼点失败}}下回合开始时，使自身获得2层{{状态2|强壮}}\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|3}}{{颜色|命中时}}使自身增加1级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点失败}}下回合开始时，使自身获得2层{{状态2|强壮}}\n{{颜色|拼点胜利}}本技能暴击时不消耗{{状态2|呼吸法}}层数\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|3}}{{颜色|命中时}}使自身增加1级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "骨断",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 14,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加5层{{状态2|麻痹|4=负面}}\n{{颜色|命中时}}使目标增加3级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 18,
+          "effect": "若自身的{{状态2|呼吸法}}层数不低于10层，则使本技能暴击时造成的伤害+150%\n{{硬币|1}}{{颜色|命中时}}对目标施加5层{{状态2|麻痹|4=负面}}\n{{颜色|命中时}}使目标增加3级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击-初生",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 9,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}下回合使自身获得1层{{状态2|伤害强化}}",
+          "statuses": [
+            {
+              "name": "伤害强化",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 9,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}下回合使自身获得1层{{状态2|伤害强化}}\n{{颜色|使用时}}使自身获得3层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "伤害强化",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

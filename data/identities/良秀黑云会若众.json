@@ -1,0 +1,177 @@
+{
+  "id": "良秀黑云会若众",
+  "name": "良秀黑云会若众",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80%E9%BB%91%E4%BA%91%E4%BC%9A%E8%8B%A5%E4%BC%97",
+  "fetched_at": "2026-11-28 16:03:37",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "发劲",
+      "type": "突刺",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若目标的{{状态2|流血|4=负面}}层数不低于2层，则使本技能造成的伤害+20%\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "善后",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|正面命中时}}对目标施加2层{{状态2|伤害弱化|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "伤害弱化",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "若目标的{{状态2|流血|4=负面}}层数不低于5层，则使本技能造成的伤害+20%\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加3层{{状态2|流血|4=负面}}\n{{颜色|正面命中时}}对目标施加2层{{状态2|伤害弱化|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "伤害弱化",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "乱云",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加3层{{状态2|流血|4=负面}}\n{{颜色|命中时}}对目标施加5层{{状态2|攻击等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "攻击等级降低",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 4,
+          "effect": "若目标的{{状态2|流血|4=负面}}层数不低于9层，则使本技能造成的伤害+40%\n{{硬币|1}}{{颜色|正面命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加3层{{状态2|流血|4=负面}}\n{{颜色|命中时}}对目标施加5层{{状态2|攻击等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "攻击等级降低",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 6,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

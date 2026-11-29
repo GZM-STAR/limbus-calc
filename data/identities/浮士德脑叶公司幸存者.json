@@ -1,0 +1,167 @@
+{
+  "id": "浮士德脑叶公司幸存者",
+  "name": "浮士德脑叶公司幸存者",
+  "sinner": "浮士德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%B5%AE%E5%A3%AB%E5%BE%B7%E8%84%91%E5%8F%B6%E5%85%AC%E5%8F%B8%E5%B9%B8%E5%AD%98%E8%80%85",
+  "fetched_at": "2026-11-28 16:03:02",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "单击",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 8,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "深度撕裂",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}下回合使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|3}}{{颜色|命中时}}下回合使自身获得4层{{状态2|迅捷}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}下回合使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|3}}{{颜色|命中时}}下回合使自身获得4层{{状态2|迅捷}}\n{{颜色|命中时}}下回合使自身增加1级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "伺机而动",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 8,
+          "effect": "若自身在上回合未受到伤害，则使本[[技能与拼点#技能|{{罪孽颜色|疯狂|技能}}]]的[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币威力}}]]+3\n{{硬币|2}}{{颜色|正面命中时}}使目标增加5级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 8,
+          "effect": "若自身在上回合未受到伤害，则使本[[技能与拼点#技能|{{罪孽颜色|疯狂|技能}}]]的[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币威力}}]]+3\n{{硬币|2}}{{颜色|正面命中时}}使目标增加5级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

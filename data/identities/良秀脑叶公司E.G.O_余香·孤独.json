@@ -1,0 +1,124 @@
+{
+  "id": "良秀脑叶公司E.G.O_余香·孤独",
+  "name": "良秀脑叶公司E.G.O::余香·孤独",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80%E8%84%91%E5%8F%B6%E5%85%AC%E5%8F%B8E.G.O%3A%3A%E4%BD%99%E9%A6%99%C2%B7%E5%AD%A4%E7%8B%AC",
+  "fetched_at": "2026-11-28 16:03:33",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "砰。砰。",
+      "type": "突刺",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}消耗1发{{BuffPro|BulletGodok}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Sinking}}\n{{硬币|2}}消耗1发{{BuffPro|BulletGodok}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "自空虚中绽放的芬芳",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}目标的{{BuffPro|AlriuneEGOThey}}层数每有1层，使本技能造成的伤害+1%\n{{硬币|1}}消耗1发{{BuffPro|BulletGodok}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Sinking}}\n{{硬币|2}}{{颜色|命中时}}对目标施加3层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|3}}{{颜色|命中时}}对目标施加3层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "盛放",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Sinking}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}使目标增加4级{{BuffPro|Sinking}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Vibration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}目标的{{BuffPro|AlriuneEGOThey}}层数每有1层，使本技能造成的伤害+1%\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Sinking}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}使目标增加4级{{BuffPro|Sinking}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}对目标造成相当于其{{BuffPro|Sinking}}强度的忧郁伤害",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "艺·观·时",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|回合结束时}}使自身获得10层{{BuffPro|AlriuneEGOWe}}(每回合最多1次)\n{{颜色|回合结束时}}下回合对自身施加2层{{BuffPro|Vulnerable}}并使自身获得2层{{BuffPro|Enhancement}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|回合结束时}}使自身获得10层{{BuffPro|AlriuneEGOWe}}(每回合最多1次)\n{{颜色|回合结束时}}下回合对自身施加2层{{BuffPro|Vulnerable}}并使自身获得2层{{BuffPro|Enhancement}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "恍惚的终局",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": 3,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 12,
+          "coin_power": 7,
+          "effect": "{{颜色|无法拼点}}\n本技能不会因外部效果重复使用\n本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}全体目标的{{BuffPro|AlriuneEGOThey}}层数之和每有5层，使本技能的最终威力+1(最多+6)\n{{颜色|攻击后}}解除自身的{{BuffPro|AlriuneEGOWe}}\n{{硬币|1}}{{颜色|命中时}}对目标施加5层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}对目标造成相当于其{{BuffPro|Sinking}}强度的忧郁伤害",
+          "statuses": []
+        },
+        "4": {
+          "power": 12,
+          "coin_power": 7,
+          "effect": "{{颜色|无法拼点}}\n本技能不会因外部效果重复使用\n本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}全体目标的{{BuffPro|AlriuneEGOThey}}层数之和每有5层，使本技能的最终威力+1(最多+6)\n{{颜色|攻击后}}解除自身的{{BuffPro|AlriuneEGOWe}}\n{{硬币|1}}{{颜色|命中时}}对目标施加5层{{BuffPro|AlriuneEGOThey}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}对目标造成相当于其{{BuffPro|Sinking}}强度的忧郁伤害",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

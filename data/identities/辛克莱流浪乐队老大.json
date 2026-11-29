@@ -1,0 +1,171 @@
+{
+  "id": "辛克莱流浪乐队老大",
+  "name": "辛克莱流浪乐队老大",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1%E6%B5%81%E6%B5%AA%E4%B9%90%E9%98%9F%E8%80%81%E5%A4%A7",
+  "fetched_at": "2026-11-28 16:05:02",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "舞动",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使目标增加4级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若目标的{{状态2|沉沦|4=负面}}强度不低于4级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加4级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "激情之舞",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 1,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{颜色|正面命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|正面命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 1,
+          "effect": "若目标的{{状态2|沉沦|4=负面}}强度不低于6级，则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}对目标施加1层{{状态2|沉沦|4=负面}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "皮纳塔派对",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 11,
+          "effect": "若目标的[[理智值]]不高于0点，则根据其[[理智值]]按比例增加自身的暴击率\n{{硬币|1}}{{颜色|正面命中时}}使自身的[[体力|混乱阈值]]后移本硬币造成伤害的50%",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 11,
+          "effect": "若目标的[[理智值]]不高于0点，则根据其[[理智值]]按比例增加自身的暴击率<ref>每1理智提供0.022暴击率，0理智时不提供暴击率</ref>\n若自身的{{状态2|呼吸法}}层数不低于5层，则使暴击伤害+30%\n{{硬币|1}}{{颜色|命中时}}使自身的[[体力|混乱阈值]]后移本硬币造成伤害的50%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 10,
+          "effect": "{{颜色|闪避成功时}}使自身获得1层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "默尔索R公司第四集团军犀牛队",
+  "name": "默尔索R公司第四集团军犀牛队",
+  "sinner": "默尔索",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%BB%98%E5%B0%94%E7%B4%A2R%E5%85%AC%E5%8F%B8%E7%AC%AC%E5%9B%9B%E9%9B%86%E5%9B%A2%E5%86%9B%E7%8A%80%E7%89%9B%E9%98%9F",
+  "fetched_at": "2026-11-28 16:03:43",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "蛮力冲撞",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|充能}}层数不低于10层，则使本技能的最终威力+1\n若自身的速度值不低于7，则使本技能造成的伤害+25%\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|充能}}层数不低于10层，则使本技能的最终威力+2\n若自身的速度值不低于7，则使本技能造成的伤害+25%\n{{颜色|使用时}}使自身获得2层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "破坏",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "若自身的速度值不低于7，则使本技能施加的{{状态2|流血|4=负面}}层数+1\n{{硬币|1}}{{颜色|命中时}}使自身获得4层{{状态2|充能}}\n{{硬币|2}}{{颜色|正面命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{硬币|3}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "若自身的速度值不低于7，则使本技能施加的{{状态2|流血|4=负面}}层数+1\n{{颜色|使用时}}使自身获得4层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得4层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{硬币|3}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "犀角突击",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}自身的{{状态2|充能}}层数不低于10，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗3层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗3层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}自身的{{状态2|充能}}层数不低于10，则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗3层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}\n{{颜色|命中时}}消耗3层{{状态2|充能}}并对目标施加1层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "生物电感应",
+      "type": "守备",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 12,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}若自身带有护盾时受到攻击，则使自身获得1层{{状态2|充能}}（最多获得10层）",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 15,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}若自身带有护盾时受到攻击，则使自身获得2层{{状态2|充能}}（最多获得10层）",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

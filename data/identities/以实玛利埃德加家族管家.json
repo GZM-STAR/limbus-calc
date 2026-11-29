@@ -1,0 +1,257 @@
+{
+  "id": "以实玛利埃德加家族管家",
+  "name": "以实玛利埃德加家族管家",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9%E5%9F%83%E5%BE%B7%E5%8A%A0%E5%AE%B6%E6%97%8F%E7%AE%A1%E5%AE%B6",
+  "fetched_at": "2026-11-28 16:04:29",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "扫开",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "若自身的[[速度值]]高于目标，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|暴击命中时}}下回合使自身获得1层{{状态2|迅捷}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "整理整顿",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{颜色|拼点胜利}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|1}}{{颜色|命中时}}下回合使自身获得1层{{状态2|迅捷}}\n{{颜色|命中时}}对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加4级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "若自身的[[速度值]]高于目标，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{颜色|拼点胜利}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|1}}{{颜色|命中时}}下回合使自身获得1层{{状态2|迅捷}}\n{{颜色|暴击命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}\n{{颜色|命中时}}对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加4级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "躯体束缚法",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}使自身增加6级{{状态2|呼吸法}}强度\n{{硬币|1}}{{颜色|命中时}}使目标获得3层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}\n{{颜色|命中时}}下回合对目标施加1层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "斩击易损",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 6
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "若自身的[[速度值]]高于目标，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身增加6级{{状态2|呼吸法}}强度\n{{硬币|1}}{{颜色|命中时}}使目标获得3层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}下回合对目标施加2层{{状态2|束缚|4=负面}}\n{{颜色|命中时}}下回合对目标施加1层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "斩击易损",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 6
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "{{颜色|闪避成功时}}恢复5点[[理智值]](每回合限定1次)",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

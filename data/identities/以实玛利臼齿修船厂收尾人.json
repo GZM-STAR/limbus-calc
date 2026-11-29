@@ -1,0 +1,264 @@
+{
+  "id": "以实玛利臼齿修船厂收尾人",
+  "name": "以实玛利臼齿修船厂收尾人",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9%E8%87%BC%E9%BD%BF%E4%BF%AE%E8%88%B9%E5%8E%82%E6%94%B6%E5%B0%BE%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:04:34",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "粉碎准备",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}对自身施加3层{{状态2|震颤|4=负面}}\n{{硬币|1}}{{颜色|命中时}}对自身施加3层{{状态2|震颤|4=负面}}\n{{硬币|2}}{{颜色|正面命中时}}对目标施加2层{{状态2|沉沦|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}对自身施加3层{{状态2|震颤|4=负面}}\n{{硬币|1}}{{颜色|命中时}}对自身施加3层{{状态2|震颤|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{状态2|沉沦|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "爆裂打击",
+      "type": "突刺",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "若自身的{{状态2|震颤|4=负面}}层数不低于5层，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}对自身施加2层{{状态2|震颤|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加6级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}下回合对目标施加3层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 6
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "若自身的{{状态2|震颤|4=负面}}层数不低于5层，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}对自身施加2层{{状态2|震颤|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加6级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}下回合对目标施加4层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "激进判断",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 5,
+          "effect": "若自身的{{状态2|震颤|4=负面}}层数不低于5层，则使本技能的硬币威力+1\n若目标的{{状态2|沉沦|4=负面}}强度不低于6级，则使本技能造成的伤害+20%\n{{硬币|1}}{{颜色|命中时}}对目标施加5层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}消耗5层{{状态2|震颤|4=负面}}并在下回合对目标施加1层{{状态2|易损|4=负面}}\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}消耗5层{{状态2|震颤|4=负面}}并在下回合对目标施加2层{{状态2|易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "易损",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "易损",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 5,
+          "effect": "自身每带有5层{{状态2|震颤|4=负面}}，则使本技能的硬币威力+1（最多+2）\n若目标的{{状态2|沉沦|4=负面}}强度不低于6级，则使本技能造成的伤害+40%\n{{硬币|1}}{{颜色|命中时}}对目标施加5层{{状态2|沉沦|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}消耗5层{{状态2|震颤|4=负面}}并在下回合对目标施加1层{{状态2|易损|4=负面}}\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}消耗5层{{状态2|震颤|4=负面}}并在下回合对目标施加2层{{状态2|易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "易损",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "易损",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "疾行步法",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|破裂守护}}（每回合最多6层）",
+          "statuses": [
+            {
+              "name": "破裂守护",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|破裂守护}}（每回合最多6层）",
+          "statuses": [
+            {
+              "name": "破裂守护",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

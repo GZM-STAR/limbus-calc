@@ -1,0 +1,101 @@
+{
+  "id": "以实玛利蜘蛛巢中指子辈",
+  "name": "以实玛利蜘蛛巢中指子辈",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9%E8%9C%98%E8%9B%9B%E5%B7%A2%E4%B8%AD%E6%8C%87%E5%AD%90%E8%BE%88",
+  "fetched_at": "2026-11-28 16:04:34",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "暴揍",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身恢复5点理智值\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标额外造成5点打击伤害\n{{颜色|命中时}}若自身带有{{BuffPro|ReinforcedTattooIshmael}}，则对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "十字乱舞",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|战斗开始}}使本技能增加(最大共鸣数/2)级攻击等级(最多3级，向下取整)\n- 若该共鸣包括完全共鸣，则使以上效果增加的攻击等级变为2倍\n{{颜色|使用时}}下回合使本技能对应行动槽的{{BuffPro|Aggro}}+5\n{{颜色|使用时}}若自身带有{{BuffPro|HeatingWireIshmael}}，则令本技能第1、2枚硬币额外增加相当于基础{{BuffPro|Laceration}}强度增加量的{{BuffPro|Combustion}}强度，施加层数相当于基础{{BuffPro|Laceration}}层数施加量的{{BuffPro|Combustion}}\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|3}}{{颜色|命中时}}对目标额外造成5点打击伤害\n{{颜色|命中时}}若自身带有{{BuffPro|ReinforcedTattooIshmael}}，则下回合对目标施加1层{{BuffPro|Paralysis}}与1层{{BuffPro|Binding}}(每回合最多2次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "紫罗兰破坏猛击",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|战斗开始}}使本技能增加(最大共鸣数/2)级攻击等级(最多3级，向下取整)\n{{颜色|使用时}}若自身带有{{BuffPro|HeatingWireIshmael}}，则令本技能第1、2、4枚硬币额外增加相当于基础{{BuffPro|Laceration}}强度增加量的{{BuffPro|Combustion}}强度，施加层数相当于基础{{BuffPro|Laceration}}层数施加量的{{BuffPro|Combustion}}\n{{颜色|使用时}}若自身的{{BuffPro|ResentmentIshmael}}层数不低于5层，则使本技能的最终威力+1\n{{颜色|攻击后}}消耗自身所有{{BuffPro|ResentmentIshmael}}\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|4}}{{颜色|命中时}}对目标额外造成本硬币最终伤害量(嫉妒共鸣数×5)%的斩击伤害(最多30%)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|战斗开始}}使本技能增加(最大共鸣数/2)级攻击等级(最多3级，向下取整)\n- 若该共鸣包括完全共鸣，则使以上效果增加的攻击等级变为2倍\n{{颜色|使用时}}若自身带有{{BuffPro|HeatingWireIshmael}}，则令本技能第1、2、4枚硬币额外增加相当于基础{{BuffPro|Laceration}}强度增加量的{{BuffPro|Combustion}}强度，施加层数相当于基础{{BuffPro|Laceration}}层数施加量的{{BuffPro|Combustion}}\n{{颜色|使用时}}自身每带有5层{{BuffPro|ResentmentIshmael}}，使本技能的最终威力+1(最多+3)\n{{颜色|攻击后}}消耗自身所有{{BuffPro|ResentmentIshmael}}\n{{颜色|攻击后}}若本技能以反击技能被使用，则下回合使自身获得1层{{BuffPro|HitDamageUp}}(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|4}}{{颜色|命中时}}对目标额外造成本硬币最终伤害量(嫉妒共鸣数×5)%的斩击伤害(最多30%)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "给我等着",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{颜色|战斗开始}}使自身获得自身已失去体力25%的护盾(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使自身的混乱阈值后移6\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{颜色|战斗开始}}若嫉妒完全共鸣数总计不低于6，则反击时改为以“紫罗兰破坏猛击”进行反击\n(仪表盘上位于左侧的技能优先触发，每回合最多触发2次)\n{{颜色|战斗开始}}使自身获得自身已失去体力25%的护盾(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使自身的混乱阈值后移6\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

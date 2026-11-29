@@ -1,0 +1,193 @@
+{
+  "id": "罗佳N公司中锤",
+  "name": "罗佳N公司中锤",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3N%E5%85%AC%E5%8F%B8%E4%B8%AD%E9%94%A4",
+  "fetched_at": "2026-11-28 16:04:40",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "虔信钉击",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{颜色|命中时}}攻击带有{{状态2|尖钉（我方）|尖钉|4=负面}}的目标时，对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{颜色|命中时}}攻击带有{{状态2|尖钉（我方）|尖钉|4=负面}}的目标时，对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "狂热净化",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点胜利}}下回合使自身获得1层{{状态2|狂信（我方）|狂信}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "狂信（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点胜利}}下回合使自身获得1层{{状态2|狂信（我方）|狂信}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "狂信（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "钢铁裁决",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若自身带有{{状态2|狂信（我方）|狂信}}，则使本技能造成的伤害+15%\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|4}}{{颜色|正面命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若自身带有{{状态2|狂信（我方）|狂信}}，则使本技能造成的伤害+15%\n队伍中每有1名存活且隶属于N公司的友方单位，使本技能造成的伤害+5%\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|4}}{{颜色|正面命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 6,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "鸿璐LCB罪人",
+  "name": "鸿璐LCB罪人",
+  "sinner": "鸿璐",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%B8%BF%E7%92%90LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:03:57",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "纵斩",
+      "type": "打击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "二连击",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "若自身上回合未受到伤害，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|沉沦|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "若自身上回合未受到伤害，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "旋风",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "若自身上回合未受到伤害，则使本技能的硬币威力+2\n{{硬币|2}}{{颜色|正面命中时}}对目标施加2层{{状态2|虚弱|4=负面}}",
+          "statuses": [
+            {
+              "name": "虚弱",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "若自身上回合未受到伤害，则使本技能的硬币威力+2\n{{硬币|2}}{{颜色|正面命中时}}对目标施加2层{{状态2|虚弱|4=负面}}\n{{颜色|命中时}}使目标增加2级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "虚弱",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>霍恩海姆体检所</title>
+<link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="coin-shape">
+      <circle cx="16" cy="16" r="14" fill="#241d12" stroke="#d4a259" stroke-width="2.5"/>
+      <circle cx="16" cy="16" r="10.5" fill="none" stroke="#8a6a34" stroke-width="1.2"/>
+      <path d="M16 6.5 L17.6 12.2 L23.3 13.8 L17.6 15.4 L16 21.1 L14.4 15.4 L8.7 13.8 L14.4 12.2 Z"
+            fill="#d4a259" opacity="0.35"/>
+    </g>
+  </defs>
+</svg>
+
+
+<!-- 侧栏：固定 232px，与 style.css 的 --sidebar 对应 -->
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark"><img src="img/logo.png" alt="HP"></div>
+    <div class="brand-text">
+      <strong>霍恩海姆体检所</strong>
+      <span id="brand-version">v0.4.0</span>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <button class="nav-item active" data-view="calc">
+      <span class="nav-icon">▤</span>人格体检信息
+    </button>
+    <button class="nav-item" data-view="rank">
+      <span class="nav-icon">▲</span>全人格定位榜
+    </button>
+    <button class="nav-item" data-view="lab">
+      <span class="nav-icon">⇄</span>实战演练
+    </button>
+    <button class="nav-item" data-view="settings">
+      <span class="nav-icon">⚙</span>设置
+    </button>
+    <button class="nav-item" data-view="about">
+      <span class="nav-icon">ⓘ</span>关于
+    </button>
+  </nav>
+
+  <div class="sidebar-foot">
+    <div class="dot" id="bridge-dot"></div>
+    <span id="bridge-text">正在连接内核…</span>
+  </div>
+</aside>
+
+<!-- 主区 -->
+<main class="main">
+
+  <!-- 拉表 -->
+  <section class="view active" id="view-calc">
+    <header class="view-head">
+      <h1>人格体检信息</h1>
+      <p class="sub">选一个人格，看它的技能数值、被动效果和状态收支。</p>
+    </header>
+
+    <div class="card">
+      <div class="card-title">参数</div>
+      <div class="form-grid">
+        <label class="field">
+          <span>罪人</span>
+          <select id="in-sinner"><option value="">（载入中…）</option></select>
+        </label>
+        <label class="field">
+          <span>人格</span>
+          <select id="in-identity"><option value="">先选罪人</option></select>
+        </label>
+        <label class="field">
+          <span>同步阶段</span>
+          <select id="in-tier">
+            <option value="4" selected>4 阶（主口径）</option>
+            <option value="3">3 阶（对照）</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>静态修正</span>
+          <input type="number" id="in-static" step="0.05" value="0.15" title="抗性 + 暴击 + 攻击等级差，0.15 = +15%">
+        </label>
+        <label class="field">
+          <span>动态修正</span>
+          <input type="number" id="in-dynamic" step="0.05" value="0" title="脆弱/拼点加成等，两者是乘算">
+        </label>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="btn-calc">载入信息</button>
+        <button class="btn" id="btn-reset">重置</button>
+      </div>
+    </div>
+
+    <div class="card" id="status-card">
+      <div class="card-title">状态体系
+        <span class="card-note">七种状态的叠加与损失口径，数据来自灰机 wiki 的 Buff.tabx</span>
+      </div>
+      <div id="status-area" class="status-grid">
+        <span class="hint">载入中…</span>
+      </div>
+    </div>
+
+    <div class="card" id="passive-card" style="display:none">
+      <div class="card-title">人格被动 <span class="card-note">wiki 收录的战斗/支援被动原文</span></div>
+      <div id="passive-area"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">人格基础信息</div>
+      <div id="summary-bar" class="summary hidden"></div>
+      <div id="result-area" class="result empty">
+        <span class="hint">选好罪人与人格，点「载入信息」。</span>
+      </div>
+    </div>
+    <div class="card" id="battle-card" style="display:none">
+      <div class="card-title">6 回合战斗模拟
+        <span class="card-note">标准轴 ①→②→①→③→②→①，敌方拼点 10、每回合 1 枚硬币</span>
+      </div>
+      <div id="battle-summary" class="summary hidden"></div>
+      <div id="battle-body"></div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section class="view" id="view-rank">
+    <header class="view-head">
+      <h1>全人格定位榜</h1>
+      <p class="sub">全体人格按 6 回合总伤害排序，同时给出挂层速度、持续伤害占比和「输出手 / 叠层手」判定。</p>
+    </header>
+
+    <div class="card">
+      <div class="card-title">参数</div>
+      <div class="form-grid">
+        <label class="field">
+          <span>同步阶段</span>
+          <select id="rank-tier">
+            <option value="4" selected>4 阶（主口径）</option>
+            <option value="3">3 阶（对照）</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>静态修正</span>
+          <input type="number" id="rank-static" step="0.05" value="0.15">
+        </label>
+        <label class="field">
+          <span>过滤</span>
+          <input type="text" id="rank-filter" placeholder="罪人或人格名，留空看全部">
+        </label>
+      </div>
+      <div class="switch-row">
+        <label class="chk"><input type="checkbox" id="rank-cond" checked>
+          条件默认满足（硬币威力按「最多 +N」封顶加满）</label>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="btn-rank">刷新榜单</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">榜单
+        <span class="card-note">伤害取 6 回合标准轴；定位按全体分位判定，≥70% 分位才算输出手 / 叠层手</span>
+      </div>
+      <div id="rank-summary" class="summary hidden"></div>
+      <div id="rank-area" class="result empty"><span class="hint">点「刷新榜单」出表。</span></div>
+    </div>
+  </section>
+
+  <!-- 实战演练：排轴 -->
+  <section class="view" id="view-lab">
+    <header class="view-head">
+      <h1>实战演练</h1>
+      <p class="sub">把技能拖到回合轴上，按回合结算拼点与伤害，实时看总伤和击杀回合。</p>
+    </header>
+
+    <div class="lab-top">
+      <div class="card">
+        <div class="card-title">我方（沿用「人格体检信息」页选择的人格）</div>
+        <div class="form-grid">
+          <label class="field"><span>罪人</span>
+            <select id="lab-sinner"><option value="">（载入中…）</option></select>
+          </label>
+          <label class="field"><span>人格</span>
+            <select id="lab-identity"><option value="">先选罪人</option></select>
+          </label>
+          <label class="field"><span>同步阶段</span>
+            <select id="lab-tier">
+              <option value="4" selected>4 阶（主口径）</option>
+              <option value="3">3 阶（对照）</option>
+            </select>
+          </label>
+          <label class="field"><span>静态修正</span>
+            <input type="number" id="lab-static" step="0.05" value="0.15">
+          </label>
+        </div>
+        <div class="switch-row">
+          <label class="chk"><input type="checkbox" id="lab-cond" checked>
+            条件默认满足（硬币威力按「最多 +N」封顶加满）</label>
+          <label class="chk"><input type="checkbox" id="lab-decay" checked>
+            回合末状态层数 -1</label>
+        </div>
+        <div id="lab-self" class="lab-self">—</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">模拟敌人</div>
+        <div class="form-grid">
+          <label class="field"><span>拼点威力</span>
+            <input type="number" id="lab-enemy-clash" value="10" min="1" max="60"
+                   title="敌人这一手的点数。玩家拼点 ≥ 它才算胜。">
+          </label>
+          <label class="field"><span>生命值</span>
+            <input type="number" id="lab-enemy-hp" value="2000" min="1" step="50">
+          </label>
+          <label class="field"><span>敌方每回合硬币</span>
+            <input type="number" id="lab-enemy-coins" value="1" min="0" max="6"
+                   title="敌人每回合掷几枚硬币。流血只在敌人掷币时触发，所以这个数直接影响流血收益。">
+          </label>
+          <label class="field"><span>回合数</span>
+            <select id="lab-turns">
+              <option value="6" selected>6 回合</option>
+              <option value="8">8 回合</option>
+              <option value="10">10 回合</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint">拼点胜 = 本回合打满并挂上状态；拼点负 = 本回合空过、不挂层，但敌人照样行动（流血照触发）。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">技能池 <span class="card-note">拖到下面回合里，或点一下自动填入空位</span></div>
+      <div id="lab-pool" class="lab-pool"><span class="hint">先选人格。</span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">回合轴 <span class="card-note">点已放的技能可清空</span></div>
+      <div id="lab-timeline" class="lab-timeline"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">方案存档 <span class="card-note">人格 + 阶段 + 排轴 + 敌人设置，一起存</span></div>
+      <div class="save-row">
+        <input type="text" id="lab-name" placeholder="方案名，例如：余香-6回合">
+        <button id="lab-save" class="btn primary">保存</button>
+        <select id="lab-load"><option value="">载入已存方案…</option></select>
+        <button id="lab-del" class="btn">删除选中</button>
+      </div>
+      <p class="hint" id="lab-save-hint">存档位置：程序目录 labs\ 下，一份一个 json；同名会覆盖。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">推演结果</div>
+      <div id="lab-summary" class="summary hidden"></div>
+      <div id="lab-result" class="result empty"><span class="hint">把技能拖进回合槽，这里会实时出表。</span></div>
+    </div>
+  </section>
+
+  <!-- 设置：由 settings.json 的 schema 动态生成 -->
+  <section class="view" id="view-settings">
+    <header class="view-head">
+      <h1>设置</h1>
+      <p class="sub">下面每一项都来自 <code>config/settings.json</code>，改配置不用改代码。</p>
+    </header>
+    <div id="settings-area"></div>
+    <div class="actions">
+      <button class="btn primary" id="btn-save">保存设置</button>
+      <button class="btn" id="btn-default">恢复默认</button>
+      <button class="btn" id="btn-open-config">打开配置文件所在目录</button>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="view" id="view-about">
+    <header class="view-head">
+      <h1>关于</h1>
+      <p class="sub">技术栈：Python + pywebview（WebView2）+ 原生 HTML/CSS/JS。</p>
+    </header>
+    <div class="card">
+      <div class="card-title">运行环境</div>
+      <table class="kv" id="about-table"><tbody></tbody></table>
+    </div>
+    <div class="card">
+      <div class="card-title">快捷入口</div>
+      <div class="actions">
+        <button class="btn" data-open="data">打开数据目录</button>
+        <button class="btn" data-open="output">打开输出目录</button>
+        <button class="btn" data-open="logs">打开日志目录</button>
+      </div>
+      <p class="hint" style="margin-top:10px">
+        架构文档在 <code>docs/</code>：01 架构说明 · 02 伤害公式 · 03 数据格式 · 04 开发路线 · 05 状态体系。
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<div id="toast" class="toast"></div>
+<script src="js/app.js?v=10"></script>
+</body>
+</html>

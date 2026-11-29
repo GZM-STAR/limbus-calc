@@ -1,0 +1,156 @@
+{
+  "id": "罗佳LCB罪人",
+  "name": "罗佳LCB罪人",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:04:38",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "下劈",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "连斩",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{颜色|正面命中时}}对目标施加1层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "处斩",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 2,
+          "effect": "若自身的[[理智值]]不高于0点，则使本技能威力+1\n{{硬币|4}}{{颜色|命中时}}若目标的{{状态2|流血|4=负面}}强度不低于6级，则使本硬币造成的伤害+20%",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若自身的[[理智值]]不高于0点，则使本技能威力+1\n{{硬币|1}}{{颜色|正面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|4}}{{颜色|命中时}}若目标的{{状态2|流血|4=负面}}强度不低于6级，则使本硬币造成的伤害+20%",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

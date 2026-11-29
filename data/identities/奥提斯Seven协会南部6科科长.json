@@ -1,0 +1,204 @@
+{
+  "id": "奥提斯Seven协会南部6科科长",
+  "name": "奥提斯Seven协会南部6科科长",
+  "sinner": "奥提斯",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A5%A5%E6%8F%90%E6%96%AFSeven%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A86%E7%A7%91%E7%A7%91%E9%95%BF",
+  "fetched_at": "2026-11-28 16:05:12",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "预测分析",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "进行拼点时，使目标的拼点威力-2\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "进行拼点时，使目标的拼点威力-2\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态2|麻痹|4=负面}}\n{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "临场指挥",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "进行拼点时，使目标的拼点威力-2\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|破裂|4=负面}}\n{{颜色|命中时}}下回合对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{状态2|破裂|4=负面}}\n{{颜色|命中时}}下回合对目标施加2层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "进行拼点时，使目标的拼点威力-2\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|破裂|4=负面}}\n{{颜色|命中时}}下回合对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{状态2|破裂|4=负面}}\n{{颜色|命中时}}下回合对目标施加2层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "要害勘破",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "进行拼点时，使目标的拼点威力-2\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加2层{{状态2|攻击等级降低|4=负面}}\n{{硬币|3}}{{颜色|命中时}}对目标追加本硬币伤害量15%的斩击伤害\n{{颜色|命中时}}下回合对目标施加1层{{状态2|弱点分析|4=负面}}",
+          "statuses": [
+            {
+              "name": "攻击等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "弱点分析",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "进行拼点时，使目标的拼点威力-2\n若目标的{{状态2|破裂|4=负面}}强度不低于7级，则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加2层{{状态2|攻击等级降低|4=负面}}\n{{硬币|3}}{{颜色|命中时}}对目标追加本硬币伤害量15%的斩击伤害\n{{颜色|命中时}}下回合对目标施加1层{{状态2|弱点分析|4=负面}}",
+          "statuses": [
+            {
+              "name": "攻击等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "弱点分析",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "我打头阵",
+      "type": "守备",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 13,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}下回合使自身获得1层{{状态2|迅捷}}与1层{{状态2|忍耐}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "忍耐",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 13,
+          "coin_power": 7,
+          "effect": "{{颜色|使用时}}下回合使自身获得1层{{状态2|迅捷}}与1层{{状态2|忍耐}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "忍耐",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "奥提斯LCB罪人",
+  "name": "奥提斯LCB罪人",
+  "sinner": "奥提斯",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A5%A5%E6%8F%90%E6%96%AFLCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:05:11",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "拔剑",
+      "type": "突刺",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 2,
+          "effect": "{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 2,
+          "effect": "{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "绕后斩击",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}若自身的[[速度值]]高于目标，则使本硬币造成的伤害+20%\n{{硬币|2}}若自身的[[速度值]]高于目标，则使本硬币造成的伤害+20%",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}若自身的[[速度值]]高于目标，则使本硬币造成的伤害+20%\n{{硬币|2}}若自身的[[速度值]]高于目标，则使本硬币造成的伤害+20%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "贯穿",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 14,
+          "effect": "若目标的[[体力]]不低于50%，本技能造成的伤害+20%",
+          "statuses": []
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 14,
+          "effect": "若目标的[[体力]]不低于50%，本技能造成的伤害+20%\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

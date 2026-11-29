@@ -1,0 +1,142 @@
+{
+  "id": "以实玛利LCB罪人",
+  "name": "以实玛利LCB罪人",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:04:23",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "猛击",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "滑铲",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 8,
+          "effect": "{{颜色|拼点胜利}}对目标施加3层{{状态2|破绽|4=负面}}",
+          "statuses": [
+            {
+              "name": "破绽",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 9,
+          "effect": "{{颜色|拼点胜利}}对目标施加3层{{状态2|破绽|4=负面}}\n{{硬币|1}}{{颜色|命中时}}对目标施加3级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破绽",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "抵御",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 12,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}；对目标施加1层{{状态2|打击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "打击易损",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 12,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}；对目标施加1层{{状态2|打击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "打击易损",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

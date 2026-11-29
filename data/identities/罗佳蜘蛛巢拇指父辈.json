@@ -1,0 +1,124 @@
+{
+  "id": "罗佳蜘蛛巢拇指父辈",
+  "name": "罗佳蜘蛛巢拇指父辈",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3%E8%9C%98%E8%9B%9B%E5%B7%A2%E6%8B%87%E6%8C%87%E7%88%B6%E8%BE%88",
+  "fetched_at": "2026-11-28 16:04:50",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "切割攻击",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的最终威力+1\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|拼点胜利}}使自身的{{BuffPro|FutureEyeOnRodion}}层数减少(剩余硬币数)，每减少1层{{BuffPro|FutureEyeOnRodion}}，使本技能造成的伤害+5%(最多+10%)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Vibration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "我很乐意用这颗子弹将你洞穿",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "回合开始时，若自身未带有{{BuffPro|AccelBullet}}，则改为使用“解鹿”\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的最终威力+1\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|拼点胜利}}使自身的{{BuffPro|FutureEyeOnRodion}}层数减少(剩余硬币数)，每减少1层{{BuffPro|FutureEyeOnRodion}}，使本技能造成的伤害+5%(最多+15%)\n{{硬币|1}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|2}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度并对其施加1层{{BuffPro|Vibration}}\n{{硬币|3}}{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "解象",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的最终威力+1\n{{颜色|攻击前}}使自身的{{BuffPro|FutureEyeOnRodion}}层数减少最多10层(每回合最多1次)\n{{硬币|1}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|2}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|3}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{硬币|4}}{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的最终威力+1\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|攻击前}}使自身的{{BuffPro|FutureEyeOnRodion}}层数减少最多10层(每回合最多1次)\n{{硬币|1}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|2}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|3}}消耗1发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{硬币|4}}{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n- 本技能每消耗1发{{BuffPro|AccelBullet}}，使该效果额外触发1次(最多2次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "滚开！",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|使用时}}使自身的{{BuffPro|FutureEyeOnRodion}}层数减少3层\n{{颜色|回合结束时}}若自身的{{BuffPro|AccelBullet}}数低于5发，则使自身装填至5发{{BuffPro|AccelBullet}}(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}使自身的{{BuffPro|FutureEyeOnRodion}}层数减少4层\n{{颜色|回合结束时}}若自身的{{BuffPro|AccelBullet}}数低于5发，则使自身装填至5发{{BuffPro|AccelBullet}}(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "处置",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 5,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "若目标现存体力不高于50%，则使本技能造成的伤害+50%\n攻击带有{{BuffPro|TeachersPreyRodion}}的目标时，使本技能的硬币威力+1\n{{颜色|使用时}}若自身的{{BuffPro|AccelBullet}}数不低于1发，则使本技能的硬币威力+1\n{{颜色|击杀敌方时}}击杀带有{{BuffPro|TeachersPreyRodion}}的目标时，添加1个技能“处置”到下回合将要使用的技能池中\n(该效果添加的技能“处置”不会触发该效果)\n{{颜色|击杀敌方时}}使自身{{BuffPro|FullReload}}(每回合最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{硬币|5}}{{BuffPro|SuperCoin}}\n消耗最多5发{{BuffPro|AccelBullet}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n- 本硬币每消耗1发{{BuffPro|AccelBullet}}，使该效果额外触发1次(最多2次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "若目标现存体力不高于50%，则使本技能造成的伤害+50%\n攻击带有{{BuffPro|TeachersPreyRodion}}的目标时，使本技能的硬币威力+1\n{{颜色|使用时}}若自身的{{BuffPro|AccelBullet}}数不低于1发，则使本技能的硬币威力+1\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+5)\n{{颜色|击杀敌方时}}击杀带有{{BuffPro|TeachersPreyRodion}}的目标时，添加1个技能“处置”到下回合将要使用的技能池中\n(该效果添加的技能“处置”不会触发该效果)\n{{颜色|击杀敌方时}}使自身{{BuffPro|FullReload}}(每回合最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{硬币|5}}{{BuffPro|SuperCoin}}\n消耗最多5发{{BuffPro|AccelBullet}}\n本硬币每消耗1发{{BuffPro|AccelBullet}}，使本硬币造成的伤害+10%(最多+50%)\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n- 本硬币每消耗1发{{BuffPro|AccelBullet}}，使该效果额外触发1次(最多3次)",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

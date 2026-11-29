@@ -1,0 +1,141 @@
+{
+  "id": "格里高尔黎明事务所代表",
+  "name": "格里高尔黎明事务所代表",
+  "sinner": "格里高尔",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%A0%BC%E9%87%8C%E9%AB%98%E5%B0%94%E9%BB%8E%E6%98%8E%E4%BA%8B%E5%8A%A1%E6%89%80%E4%BB%A3%E8%A1%A8",
+  "fetched_at": "2026-11-28 16:05:37",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "黎明闪光",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，则额外使用本技能的第2枚硬币1次，且额外使用的硬币为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "霞光剑刃",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+4)\n{{颜色|使用时}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，则触发以下效果\n- 额外使用本技能的第3枚硬币1次，且额外使用的硬币为{{BuffPro|SuperCoin}}\n- 额外使用的硬币命中时，使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Vibration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "撕裂黎明之剑",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|战斗开始}}随机使除自身以外的2名友方单位获得2层{{BuffPro|Protection}}\n(优先使未带有{{BuffPro|Protection}}的人格中属于黎明事务所的友方单位获得。每回合最多1次)\n{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数为30层，则改为使用“黎明将至”(每回合最多1次)\n{{颜色|使用时}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，则触发以下效果\n- 使本技能的最终威力+1\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|攻击后}}下回合使全体友方单位获得1层{{BuffPro|DawnLight}}\n- 若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，则额外获得1层{{BuffPro|DawnLight}}\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|4}}{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "使本技能造成的伤害+(自身与目标的{{BuffPro|Combustion}}强度之和)%(最多+30%)\n{{颜色|战斗开始}}随机使除自身以外的2名友方单位获得2层{{BuffPro|Protection}}\n(优先使未带有{{BuffPro|Protection}}的人格中属于黎明事务所的友方单位获得。每回合最多1次)\n{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数为30层，则改为使用“黎明将至”(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，则触发以下效果\n- 使本技能的最终威力+1\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n- 本技能的最后一枚硬币命中时，触发目标的烧伤 ，并使其烧伤 层数减少1层\n{{颜色|攻击后}}下回合使全体友方单位获得1层{{BuffPro|DawnLight}}\n- 若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，则额外获得1层{{BuffPro|DawnLight}}\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|4}}{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "守护者",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多1次)\n{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数为30层，则改为使用“黎明将至”(每回合最多1次)\n{{颜色|使用时}}使自身获得5层{{BuffPro|StigmaWorkshopHandStep1}}(每回合最多1次)\n{{颜色|拼点胜利}}使自身的{{BuffPro|Combustion}}层数减少2层(每回合最多1次)\n{{颜色|技能结束时}}使自身的{{BuffPro|Combustion}}强度减少5级(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多1次)\n{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数为30层，则改为使用“黎明将至”(每回合最多1次)\n{{颜色|使用时}}使自身获得5层{{BuffPro|StigmaWorkshopHandStep1}}(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+2)\n{{颜色|拼点胜利}}使自身的{{BuffPro|Combustion}}层数减少2层(每回合最多1次)\n{{颜色|技能结束时}}使自身的{{BuffPro|Combustion}}强度减少5级(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "黎明将至",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": 3,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+50%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}下回合使除自身以外的2名友方单位获得2层{{BuffPro|Protection}}\n(优先使未带有{{BuffPro|Protection}}的人格中属于黎明事务所的友方单位获得。每回合最多1次)\n{{颜色|使用时}}若自身的{{BuffPro|Combustion}}强度不低于15级，则使本技能的硬币威力+1\n{{颜色|攻击后}}触发以下效果\n- 下回合使全体友方单位获得3层{{BuffPro|DawnLight}}\n- 消耗自身最多15级{{BuffPro|Combustion}}强度并使自身恢复体力上限(15+消耗的{{BuffPro|Combustion}}强度)%的体力\n- 消耗所有{{BuffPro|StigmaWorkshopHandStep1}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}触发目标的{{BuffPro|Combustion}}，并使其{{BuffPro|Combustion}}层数减少1层\n\n<span style=\"color:#815530\"><i><b>烟霾战争那些激战中的战场之一。于该处，将某位决战兵器所剩的最后一对翅膀与空间一同熔化的，宣告黎明终结的技术。\n“哈……差点就死了……”\n“喂。能不能……把那个怪物……解决掉？”</b></i></span>",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+75%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}下回合使除自身以外的2名友方单位获得2层{{BuffPro|Protection}}\n(优先使未带有{{BuffPro|Protection}}的人格中属于黎明事务所的友方单位获得。每回合最多1次)\n{{颜色|使用时}}若自身的{{BuffPro|Combustion}}强度不低于15级，则使本技能的硬币威力+1\n{{颜色|使用时}}主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|攻击后}}触发以下效果\n- 下回合使全体友方单位获得3层{{BuffPro|DawnLight}}\n- 消耗自身最多15级{{BuffPro|Combustion}}强度并使自身恢复体力上限(15+消耗的{{BuffPro|Combustion}}强度)%的体力\n- 消耗所有{{BuffPro|StigmaWorkshopHandStep1}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Combustion}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加5级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加5级{{BuffPro|Combustion}}强度\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}触发目标的{{BuffPro|Combustion}}，并使其{{BuffPro|Combustion}}层数减少1层\n\n<span style=\"color:#815530\"><i><b>烟霾战争那些激战中的战场之一。于该处，将某位决战兵器所剩的最后一对翅膀与空间一同熔化的，宣告黎明终结的技术。\n“哈……差点就死了……”\n“喂。能不能……把那个怪物……解决掉？”</b></i></span>",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "name": "热浪",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{BuffPro|SupportProtect}}专用技能\n{{颜色|使用时}}使自身获得5层{{BuffPro|StigmaWorkshopHandStep1}}(每回合最多1次)\n{{颜色|使用时}}使自身获得2层{{BuffPro|Protection}}(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|StigmaWorkshopHandStep1}}层数不低于20层，或本回合自身使用了技能“黎明将至”，则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

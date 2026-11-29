@@ -1,0 +1,204 @@
+{
+  "id": "鸿璐W公司2级清扫人员",
+  "name": "鸿璐W公司2级清扫人员",
+  "sinner": "鸿璐",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%B8%BF%E7%92%90W%E5%85%AC%E5%8F%B82%E7%BA%A7%E6%B8%85%E6%89%AB%E4%BA%BA%E5%91%98",
+  "fetched_at": "2026-11-28 16:04:00",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "能源循环",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得3层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得4层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "清扫支援",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得3层{{状态2|充能}}\n若自身带有护盾，则使本技能的拼点威力+2\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}若自身的{{状态2|充能}}层数不低于10层，则下回合使自身获得2层{{状态2|充能力场}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能力场",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得3层{{状态2|充能}}\n若自身带有护盾，则使本技能的拼点威力+2\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{状态2|充能}}\n{{硬币|2}}{{颜色|命中时}}若自身的{{状态2|充能}}层数不低于5层，则自身每带有5层{{状态2|充能}}，在下回合使自身获得1层{{状态2|充能力场}}（最多获得4层）",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "充能力场",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "充能力场展开",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{状态2|充能}}层数不低于10层，则消耗所有{{状态2|充能}}层数并使现存体力比例最低的2名友方单位获得（消耗{{状态2|充能}}层数/2）层{{状态2|充能力场}}（向下取整）\n{{硬币|3}}{{颜色|命中时}}使目标施加3级{{状态2|破裂|4=负面}}强度\n{{颜色|命中时}}下回合使自身获得2层{{状态2|充能力场}}",
+          "statuses": [
+            {
+              "name": "充能力场",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的{{状态2|充能}}层数不低于10层，则消耗所有{{状态2|充能}}层数并使现存体力比例最低的2名友方单位获得（消耗{{状态2|充能}}层数/2）层{{状态2|充能力场}}（向下取整）\n{{硬币|3}}{{颜色|命中时}}使目标施加5级{{状态2|破裂|4=负面}}强度\n{{颜色|命中时}}下回合使自身获得2层{{状态2|充能力场}}",
+          "statuses": [
+            {
+              "name": "充能力场",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|充能力场}}（每回合最多3次）",
+          "statuses": [
+            {
+              "name": "充能力场",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 12,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身获得3层{{状态2|充能力场}}（每回合最多3次）",
+          "statuses": [
+            {
+              "name": "充能力场",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "罗佳环指野兽派讲解员",
+  "name": "罗佳环指野兽派讲解员",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3%E7%8E%AF%E6%8C%87%E9%87%8E%E5%85%BD%E6%B4%BE%E8%AE%B2%E8%A7%A3%E5%91%98",
+  "fetched_at": "2026-11-28 16:04:47",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "浓烈叠涂",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 6,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 7,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+5%(最多+15%)\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+20%\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的拼点威力+1，最终威力+1(最多+2)\n{{硬币|1}}若目标带有的负面状态不少于4种，则重复使用本硬币(最多1次)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "原色表现",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+20%(最多+60%)\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+20%\n若目标带有的被撕裂的色彩不少于2种，则使本技能造成的伤害+20%\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}目标每带有2种负面状态，使本技能的硬币威力+1(最多+3)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Sinking}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|EagleClawWoundAlly}}\n{{颜色|命中时}}若目标带有的负面状态不少于5种，则对其施加1层{{BuffPro|BoldBrushstrokesRodion}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "野兽派-暴烈呈现",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+20%\n{{颜色|使用前}}若目标带有的负面状态不少于6种，\n则改为使用“令你皮肤下搏动着的那赤红颜料更加狂野”(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加3层{{BuffPro|EagleClawWoundAlly}}\n{{硬币|4}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|BoldBrushstrokesRodion}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+20%(最多+60%)\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+20%\n{{颜色|使用前}}若目标带有的负面状态不少于6种，\n则改为使用“令你皮肤下搏动着的那赤红颜料更加狂野”(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加3层{{BuffPro|EagleClawWoundAlly}}\n{{硬币|4}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}若目标带有的负面状态不少于5种，则下回合对其施加1层{{BuffPro|BoldBrushstrokesRodion}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|BoldBrushstrokesRodion}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "处理素材",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+20%\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|EagleClawWoundAlly}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+20%\n{{颜色|使用前}}若自身未带有{{BuffPro|TestWaitDocentRodion}}且目标带有的负面状态不少于3种，则改为使用“批评”\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的最终威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n- 若目标未带有{{BuffPro|BearClawWoundAlly}}，则对其额外施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|EagleClawWoundAlly}}\n- 若目标未带有{{BuffPro|EagleClawWoundAlly}}，则对其额外施加1层{{BuffPro|EagleClawWoundAlly}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "令你皮肤下搏动着的那赤红颜料更加狂野",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": 3,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{BuffPro|WideAreaRampage}}\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+40%\n{{颜色|使用时}}主要目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加4层{{BuffPro|EagleClawWoundAlly}}\n{{硬币|4}}{{BuffPro|SuperCoin}}\n本硬币会命中全体攻击目标\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|BoldBrushstrokesRodion}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{BuffPro|WideAreaRampage}}\n目标每带有1种负面状态，使本技能造成的伤害+15%(最多+90%)\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+40%\n{{颜色|使用时}}主要目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Sinking}}强度\n{{颜色|命中时}}对目标施加4层{{BuffPro|EagleClawWoundAlly}}\n{{硬币|4}}{{BuffPro|SuperCoin}}\n本硬币会命中全体攻击目标\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|BoldBrushstrokesRodion}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "name": "批评",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n目标每带有1种负面状态，使本技能造成的伤害+10%(最多+40%)\n若目标带有{{BuffPro|IntenseColorsRodion}}，则使本技能造成的伤害+30%\n{{颜色|使用时}}若目标带有{{BuffPro|IntenseColorsRodion}}，则使自身获得2层{{BuffPro|ParryingResultUp}}\n{{颜色|使用时}}若目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和不低于4级，则使本技能的最终威力+3\n{{颜色|使用时}}目标每带有2种负面状态，使本技能的拼点威力+2(最多+6)\n{{颜色|技能结束时}}使自身获得2层{{BuffPro|TestWaitDocentRodion}}\n{{硬币|1}}目标每带有3种负面状态，重复使用本硬币1次(最多2次)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度(每个技能最多1次)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度(每个技能最多1次)\n{{颜色|命中时}}随机对目标施加1层{{BuffPro|BearClawWoundAlly}}或{{BuffPro|EagleClawWoundAlly}}\n{{颜色|命中时}}若本硬币为第3次使用的硬币，则对目标施加1层{{BuffPro|BoldBrushstrokesRodion}}",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

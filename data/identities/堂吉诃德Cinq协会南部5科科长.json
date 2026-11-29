@@ -1,0 +1,145 @@
+{
+  "id": "堂吉诃德Cinq协会南部5科科长",
+  "name": "堂吉诃德Cinq协会南部5科科长",
+  "sinner": "堂吉诃德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A0%82%E5%90%89%E8%AF%83%E5%BE%B7Cinq%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A85%E7%A7%91%E7%A7%91%E9%95%BF",
+  "fetched_at": "2026-11-28 16:03:08",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "延续进攻",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "若自身的[[速度值]]不低于7，则使本技能的硬币威力+1\n{{颜色|拼点胜利}}下回合使自身获得1层{{状态2|迅捷}}\n{{硬币|2}}{{颜色|拼点胜利-正面命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "若自身的[[速度值]]不低于7，则使本技能的硬币威力+2\n{{颜色|拼点胜利}}下回合使自身获得1层{{状态2|迅捷}}\n{{硬币|2}}{{颜色|拼点胜利-命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "飞刺",
+      "type": "突刺",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}下回合使自身获得2层{{状态2|迅捷}}\n{{硬币|2}}{{颜色|正面命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}下回合使自身获得2层{{状态2|迅捷}}\n{{颜色|拼点胜利}}根据[[技能与拼点|拼点次数]]相应增加本技能所造成的伤害（每拼点1次+5%，最多50%）\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "向您致敬！",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 6,
+          "effect": "若自身的[[速度值]]不低于10，则使本技能的硬币威力+2\n{{颜色|拼点胜利}}根据[[技能与拼点|拼点次数]]相应增加本技能所造成的伤害（每拼点1次+5%，最多50%）\n{{硬币|1}}{{颜色|命中时}}对目标施加{{状态2|决斗宣告-堂吉诃德|4=负面}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 6,
+          "effect": "若自身的[[速度值]]不低于10，则使本技能的硬币威力+3\n{{颜色|拼点胜利}}根据[[技能与拼点|拼点次数]]相应增加本技能所造成的伤害（每拼点1次+10%，最多100%）\n{{硬币|1}}{{颜色|命中时}}对目标施加{{状态2|决斗宣告-堂吉诃德|4=负面}}\n{{硬币|2}}{{颜色|击杀敌方时}}使自身恢复15点[[理智值]]",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防守闪避",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|闪避成功时}}使目标失去3点[[理智值]]",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|闪避成功时}}使目标失去3点[[理智值]]",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "鸿璐蜘蛛巢环指父辈",
+  "name": "鸿璐蜘蛛巢环指父辈",
+  "sinner": "鸿璐",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%B8%BF%E7%92%90%E8%9C%98%E8%9B%9B%E5%B7%A2%E7%8E%AF%E6%8C%87%E7%88%B6%E8%BE%88",
+  "fetched_at": "2026-11-28 16:04:04",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "解剖",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+5%(最多+20%)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加2层{{BuffPro|DefenseDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得2层{{BuffPro|DefenseUp}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+10%(最多+30%)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+3)\n{{硬币|1}}{{颜色|命中时}}使目标增加4级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加2层{{BuffPro|DefenseDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得2层{{BuffPro|DefenseUp}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "材料获取-浴血之物",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+5%(最多+20%)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗5层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的拼点威力+1\n- 使本技能的最后一枚硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}使自身获得4层{{BuffPro|ChargeBodyArt}}\n{{颜色|命中时}}若目标带有的负面状态不少于5种，则对其使用装置艺术第3号 “简易肋骨”(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+10%(最多+30%)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+4)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗5层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的拼点威力+1\n- 使本技能的最后一枚硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}使自身获得4层{{BuffPro|ChargeBodyArt}}\n{{颜色|命中时}}若目标带有的负面状态不少于5种，则对其使用装置艺术第3号 “简易肋骨”(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "提比娅的旋律-以被解剖之物解剖未被解剖之物",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}主要目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+1%\n- 若自身的{{BuffPro|ChargeBodyArt}}强度不低于3级/5级，则使本技能的攻击容量+1/+2\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|SlashDamageUp}}(每回合最多1次)\n{{硬币|4}}目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}主要目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+1%\n- 若自身的{{BuffPro|ChargeBodyArt}}强度不低于3级/5级，则使本技能的攻击容量+1/+2\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加4级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|SlashDamageUp}}(每回合最多1次)\n{{硬币|4}}目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "展览的主办方",
+      "type": "守备",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多1次)\n{{颜色|闪避成功时}}下回合对攻击者施加1层{{BuffPro|Binding}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多1次)\n{{颜色|闪避成功时}}下回合对攻击者施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|闪避成功时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "闭馆-装置艺术第1号“各位四散的肉与骨将化为观众席”",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": 3,
+      "coin_count": 5,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n- 若本技能仅指定1名目标，则使本技能造成的伤害额外+100%\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+1%\n- 若自身的{{BuffPro|ChargeBodyArt}}强度不低于3级/5级，则使本技能的攻击容量+1/+2\n{{颜色|攻击后}}使所有属于环指的友方单位恢复10点理智值并获得{{BuffPro|MelodyBodyArt}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|SlashDamageUp}}(每回合最多1次)\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|5}}{{BuffPro|SuperCoin}}\n目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}使目标增加5级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}对目标施加{{BuffPro|LivingSpecimenPersonality}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n- 若本技能仅指定1名目标，则使本技能造成的伤害额外+100%\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+1%\n- 若自身的{{BuffPro|ChargeBodyArt}}强度不低于3级/5级，则使本技能的攻击容量+1/+2\n{{颜色|攻击后}}使所有属于环指的友方单位恢复10点理智值并获得{{BuffPro|MelodyBodyArt}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|SlashDamageUp}}(每回合最多1次)\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|5}}{{BuffPro|SuperCoin}}\n目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}使目标增加5级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}对目标施加{{BuffPro|LivingSpecimenPersonality}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "name": "请勿破坏展品",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{BuffPro|SupportProtect}}专用技能\n目标每带有1种负面状态，使本技能造成的伤害+10%(最多+30%)\n{{颜色|使用时}}目标每带有6级{{BuffPro|Laceration}}强度，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗5层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的拼点威力+1\n- 使本技能的最后一枚硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

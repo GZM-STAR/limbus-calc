@@ -1,0 +1,219 @@
+{
+  "id": "辛克莱脑叶公司E.G.O_朱符",
+  "name": "辛克莱脑叶公司E.G.O::朱符",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1%E8%84%91%E5%8F%B6%E5%85%AC%E5%8F%B8E.G.O%3A%3A%E6%9C%B1%E7%AC%A6",
+  "fetched_at": "2026-11-28 16:05:04",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "创伤扩大",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度\n{{颜色|正面命中时}}若目标的{{状态2|破裂|4=负面}}强度不低于5级，则使自身获得1层{{状态2|符咒|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度\n{{颜色|命中时}}若目标的{{状态2|破裂|4=负面}}强度不低于5级，则使自身获得1层{{状态2|符咒|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "符咒增殖",
+      "type": "打击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|符咒|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|符咒|4=负面}}\n{{硬币|3}}{{颜色|命中时}}使自身获得1层{{状态2|符咒|4=负面}}\n{{颜色|命中时}}若目标{{状态2|破裂|4=负面}}强度不低于3级，则使自身获得1层{{状态2|符咒|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|符咒|4=负面}}\n{{颜色|命中时}}若目标带有{{状态2|破裂|4=负面}}，则使自身获得1层{{状态2|符咒|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|符咒|4=负面}}\n{{颜色|命中时}}若目标带有{{状态2|破裂|4=负面}}，则使自身获得1层{{状态2|符咒|4=负面}}\n{{硬币|3}}{{颜色|命中时}}使自身获得1层{{状态2|符咒|4=负面}}\n{{颜色|命中时}}若目标带有{{状态2|破裂|4=负面}}，则使自身获得1层{{状态2|符咒|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "破裂符咒",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}自身消耗5层{{状态2|符咒|4=负面}}。对目标施加5层{{状态2|符咒|4=负面}}\n{{硬币|2}}{{颜色|命中时}}若目标拥有{{状态2|符咒|4=负面}}，则对目标施加1层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}自身消耗5层{{状态2|符咒|4=负面}}。对目标施加5层{{状态2|符咒|4=负面}}\n{{硬币|2}}{{颜色|命中时}}若目标拥有{{状态2|符咒|4=负面}}，则对目标施加3层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "符咒",
+              "layers": 5,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}使自身获得1层{{状态2|符咒|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "{{颜色|使用时}}使自身获得1层{{状态2|符咒|4=负面}}",
+          "statuses": [
+            {
+              "name": "符咒",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

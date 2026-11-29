@@ -1,0 +1,172 @@
+{
+  "id": "默尔索LCB罪人",
+  "name": "默尔索LCB罪人",
+  "sinner": "默尔索",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%BB%98%E5%B0%94%E7%B4%A2LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:03:41",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "一，二",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "直拳猛击",
+      "type": "打击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 8,
+          "effect": "{{颜色|使用时}}下回合使自身获得3层{{状态2|忍耐}}\n{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}",
+          "statuses": [
+            {
+              "name": "忍耐",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 9,
+          "effect": "{{颜色|使用时}}下回合使自身获得3层{{状态2|忍耐}}\n{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}",
+          "statuses": [
+            {
+              "name": "忍耐",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "连击",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 1,
+          "effect": "{{颜色|使用时}}下回合使自身获得3层{{状态2|守护}}\n{{硬币|4}}{{颜色|正面命中时}}对目标施加2层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}下回合使自身获得3层{{状态2|守护}}\n{{硬币|1}}{{颜色|正面命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|4}}{{颜色|命中时}}对目标施加2层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

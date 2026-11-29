@@ -1,0 +1,140 @@
+"""战斗模拟单测 —— 锁 `core/battle.py` 的结算顺序与定位口径。
+
+用**合成人格**（不读 data/）保证断言与游戏数据解耦：
+只要口径没变，换了 wiki 数据这些断言依然成立。
+"""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from limbus_calc.core import battle, formula, rotation  # noqa: E402
+
+
+def make_identity(effect: str, coin_power: int = 4, power: int = 8) -> dict:
+    """造一个只有 S1 的假人格，效果文本由参数给。"""
+    return {
+        "id": "TEST",
+        "name": "测试人格",
+        "sinner": "测试",
+        "source": "",
+        "fetched_at": "",
+        "skills": [{
+            "slot": 1,
+            "name": "试一",
+            "type": "斩击",
+            "sin": "怠惰",
+            "attack_weight": 1,
+            "coin_count": 2,
+            "clash_mod": 0,
+            "tiers": {"4": {
+                "power": power,
+                "coin_power": coin_power,
+                "effect": effect,
+                "statuses": [],
+            }},
+        }],
+    }
+
+
+BURN = "{{硬币|1}}施加 3 层 {{状态2|烧伤}}\n{{硬币|2}}增加 2 级 {{状态2|烧伤}}"
+SINK = "{{硬币|1}}施加 3 层 {{状态2|沉沦}}\n{{硬币|2}}增加 4 级 {{状态2|沉沦}}"
+PLAIN = "{{硬币|1}}造成的伤害+0%"
+
+
+def test_pick_tier_no_fallback():
+    ident = make_identity(PLAIN)
+    skill = ident["skills"][0]
+    assert formula.pick_tier(skill, "4") == "4"
+    # 缺的阶段如实返回 None，不再拿 4 阶顶替
+    assert formula.pick_tier(skill, "1") is None
+    assert formula.pick_tier(skill, "3") is None
+    info = formula.tier_info(skill, "3")
+    assert info["available"] is False and info["have"] == ["4"]
+
+
+def test_empty_sequence_is_empty():
+    # battle 层：空轴就是 0 回合，不偷偷跑标准轴
+    sim = battle.simulate(make_identity(PLAIN), sequence=[], tier="4")
+    assert sim["turns"] == 0 and sim["total_damage"] == 0
+    # rotation 层：空轴摆 6 个空槽给界面
+    out = rotation.simulate(make_identity(PLAIN), [], tier="4")
+    assert out["turns"] == 6 and out["filled"] == 0
+    assert all(r["note"] == "空槽未填" for r in out["rows"])
+
+
+def test_burn_is_dot():
+    sim = battle.simulate(make_identity(BURN), sequence=["1"] * 3, tier="4",
+                          enemy_clash=0)
+    assert sim["dot_damage"] > 0, sim
+    assert sim["dot_share"] > 0
+    assert sim["enemy_final"]["烧伤"]["layers"] > 0
+
+
+def test_sinking_is_dot():
+    # 用户口径：沉沦按 DOT 计入持续伤害
+    sim = battle.simulate(make_identity(SINK), sequence=["1"] * 3, tier="4",
+                          enemy_clash=0)
+    assert sim["dot_damage"] > 0, sim
+    assert sim["enemy_final"]["沉沦"]["intensity"] > 0
+
+
+def test_decay_switch():
+    on = battle.simulate(make_identity(BURN), sequence=["1"] * 4, tier="4",
+                         enemy_clash=0, decay=True)
+    off = battle.simulate(make_identity(BURN), sequence=["1"] * 4, tier="4",
+                          enemy_clash=0, decay=False)
+    assert off["enemy_final"]["烧伤"]["layers"] > on["enemy_final"]["烧伤"]["layers"]
+
+
+def test_clash_loss_skips_damage():
+    sim = battle.simulate(make_identity(PLAIN), sequence=["1"] * 3, tier="4",
+                          enemy_clash=999)
+    assert sim["clash_lost"] == 3
+    assert sim["direct_damage"] == 0
+    assert sim["total_damage"] == sim["dot_damage"]
+
+
+def test_totals_add_up():
+    sim = battle.simulate(make_identity(BURN), sequence=["1"] * 4, tier="4",
+                          enemy_clash=0, enemy_hp=5000)
+    assert sim["total_damage"] == sim["direct_damage"] + sim["dot_damage"]
+    assert abs(sim["avg_per_turn"] - sim["total_damage"] / sim["turns"]) < 1.0
+
+
+def test_classify_shape():
+    mine = {"damage": 300, "direct": 250, "layers_per_turn": 6.0,
+            "peak_layers": 9, "dot_share": 0.4}
+    pool = [{"damage": d, "direct": d, "layers_per_turn": s,
+             "peak_layers": 0, "dot_share": 0.2}
+            for d in (100, 200, 300, 400) for s in (2.0, 4.0, 6.0, 8.0)]
+    role = battle.classify(mine, pool)
+    assert role["kind"] in ("dps", "stacker", "hybrid", "steady")
+    assert role["label"] and role["reasons"]
+    assert 0.0 <= role["damage_rank"] <= 1.0
+    # 300 分位 = 8/16；6.0 层分位 = 8/16 → 双 0.5 都不到阈值，判平稳
+    assert role["kind"] == "steady", role
+
+
+def test_rotation_legacy_tier_and_fields():
+    # 老存档里的 1/2 阶按 3 阶兜住；3 阶缺失就如实标注
+    out = rotation.simulate(make_identity(PLAIN), ["1", "", "1"], tier="1")
+    assert out["tier"] == "3"
+    assert out["turns"] == 3 and out["filled"] == 2 and out["gaps"] == [2]
+    assert out["rows"][1]["note"] == "空槽未填"
+    assert "coins" in out["rows"][0] and "sin" in out["rows"][0]
+
+
+if __name__ == "__main__":
+    fails = 0
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            try:
+                fn()
+                print("ok   " + name)
+            except Exception as e:  # noqa: BLE001
+                fails += 1
+                print("FAIL " + name + ": " + repr(e))
+    print("---")
+    print("fails =", fails)

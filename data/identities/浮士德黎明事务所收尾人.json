@@ -1,0 +1,124 @@
+{
+  "id": "浮士德黎明事务所收尾人",
+  "name": "浮士德黎明事务所收尾人",
+  "sinner": "浮士德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%B5%AE%E5%A3%AB%E5%BE%B7%E9%BB%8E%E6%98%8E%E4%BA%8B%E5%8A%A1%E6%89%80%E6%94%B6%E5%B0%BE%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:03:05",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "黎明闪光",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}使自身获得4层{{BuffPro|StigmaWorkshopCelloCaseOne}}\n{{颜色|使用时}}自身每带有10层{{BuffPro|StigmaWorkshopCelloCaseOne}}，使本技能的拼点威力+1(最多+3)\n{{颜色|使用时}}若自身的{{BuffPro|StigmaWorkshopCelloCaseOne}}层数不低于20层，则重复使用本技能的最后一枚硬币\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度，并对其施加1层{{BuffPro|Combustion}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "蝶斩",
+      "type": "斩击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}使自身获得6层{{BuffPro|StigmaWorkshopCelloCaseOne}}\n{{颜色|使用时}}自身每带有10层{{BuffPro|StigmaWorkshopCelloCaseOne}}，\n- 使本技能的拼点威力+1(最多+3)\n- 重复使用本技能的最后一枚硬币1次(每个技能最多2次)\n{{硬币|1}}{{颜色|命中时}}自身每带有10层{{BuffPro|StigmaWorkshopCelloCaseOne}}，\n- 对目标施加1层{{BuffPro|Combustion}}(最多2层)\n- 对目标施加1层{{BuffPro|Vibration}}(最多2层)\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{颜色|重复使用 - 命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{颜色|重复使用 - 命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层(每个技能最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "迸射",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopCelloCaseOne}}层数为30层，则改为使用“迸射-正午”(每回合最多1次)\n{{颜色|使用时}}若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身获得5层{{BuffPro|StigmaWorkshopCelloCaseOne}}\n{{颜色|使用时}}自身每带有10层{{BuffPro|StigmaWorkshopCelloCaseOne}}，\n- 使本技能的拼点威力+1(最多+2)\n- 对目标施加1层{{BuffPro|Combustion}}(最多2层)\n- 对目标施加1层{{BuffPro|Vibration}}(最多2层)\n- 重复使用本技能的最后一枚硬币1次(每个技能最多2次)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{硬币|3}}{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层(每个技能最多2次)\n{{颜色|重复使用 - 命中时}}使目标增加1级{{BuffPro|Combustion}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopCelloCaseOne}}层数为30层，则改为使用“迸射-正午”(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，则使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}使自身获得8层{{BuffPro|StigmaWorkshopCelloCaseOne}}\n{{颜色|使用时}}自身每带有10层{{BuffPro|StigmaWorkshopCelloCaseOne}}，\n- 使本技能的拼点威力+1(最多+3)\n- 对目标施加1层{{BuffPro|Combustion}}(最多3层)\n- 对目标施加1层{{BuffPro|Vibration}}(最多3层)\n- 重复使用本技能的最后一枚硬币1次(每个技能最多2次)\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Vibration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}\n{{硬币|3}}{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层(每个技能最多3次)\n{{颜色|重复使用 - 命中时}}使目标增加1级{{BuffPro|Combustion}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "烙印",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopCelloCaseOne}}层数为30层，则改为使用“正午的解体”(每回合最多1次)\n-若自身带有{{BuffPro|CaseOverheating}}，则不激活以上效果\n{{颜色|使用时}}若自身的{{BuffPro|Combustion}}强度不低于5级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身的{{BuffPro|Combustion}}强度减少5级(每回合最多1次)\n{{颜色|拼点胜利}}使自身的{{BuffPro|Combustion}}强度减少3级(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度(每回合最多2次)\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度(每回合最多2次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|战斗开始}}使自身获得6层{{BuffPro|StigmaWorkshopCelloCaseOne}}(每场战斗最多1次)\n{{颜色|使用前}}若自身的{{BuffPro|StigmaWorkshopCelloCaseOne}}层数为30层，则改为使用“正午的解体”(每回合最多1次)\n-若自身带有{{BuffPro|CaseOverheating}}，则不激活以上效果\n{{颜色|使用时}}自身每带有5级{{BuffPro|Combustion}}强度，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}使自身的{{BuffPro|Combustion}}强度减少5级(每回合最多1次)\n{{颜色|拼点胜利}}使自身的{{BuffPro|Combustion}}强度减少3级(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度(每回合最多2次)\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度(每回合最多2次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "迸射-正午",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": 3,
+      "coin_count": 3,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{BuffPro|WideAreaRampage}}\n本技能每次命中时，对目标施加以下效果\n- 使目标增加1级{{BuffPro|Combustion}}强度或1级{{BuffPro|Vibration}}强度\n- 若目标未带有{{BuffPro|VibrationIgnition}}，使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}(每个目标最多1次)\n{{颜色|使用时}}\n- 使本技能的拼点威力+3\n- 若主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1，拼点威力+2\n- 对全体目标施加2层{{BuffPro|Combustion}}\n- 对全体目标施加2层{{BuffPro|Vibration}}\n{{颜色|攻击后}}\n- 下回合对全体被命中的目标施加1层{{BuffPro|ResultReduction}}(每回合最多1次)\n- 使自身获得1层{{BuffPro|Firstlight}}\n- 对自身施加1层{{BuffPro|CaseOverheating}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n重复使用本硬币(最多2次)\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层(每个技能最多2次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{BuffPro|WideAreaRampage}}\n使本技能造成的伤害+(自身的{{BuffPro|Combustion}}强度与目标的{{BuffPro|Combustion}}强度之和)%(最多20%，不同目标分别计算)\n本技能每次命中时，对目标施加以下效果\n- 使目标增加1级{{BuffPro|Combustion}}强度或1级{{BuffPro|Vibration}}强度\n- 若目标未带有{{BuffPro|VibrationIgnition}}，使目标{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationIgnition}}(每个目标最多1次)\n{{颜色|使用时}}\n- 使本技能的拼点威力+3\n- 主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1，拼点威力+2(分别最多+2，+4)\n- 对全体目标施加3层{{BuffPro|Combustion}}\n- 对全体目标施加3层{{BuffPro|Vibration}}\n{{颜色|攻击后}}\n- 下回合对全体被命中的目标施加1层{{BuffPro|ResultReduction}}(每回合最多1次)\n- 使自身获得1层{{BuffPro|Firstlight}}\n- 对自身施加1层{{BuffPro|CaseOverheating}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n重复使用本硬币(最多2次)\n若自身带有{{BuffPro|Firstlight}}，则使本硬币造成的伤害+(目标的{{BuffPro|Combustion}}强度/2)%(最多+20%)\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层(每个技能最多3次)",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

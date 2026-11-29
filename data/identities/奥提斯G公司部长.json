@@ -1,0 +1,162 @@
+{
+  "id": "奥提斯G公司部长",
+  "name": "奥提斯G公司部长",
+  "sinner": "奥提斯",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A5%A5%E6%8F%90%E6%96%AFG%E5%85%AC%E5%8F%B8%E9%83%A8%E9%95%BF",
+  "fetched_at": "2026-11-28 16:05:09",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "指挥",
+      "type": "突刺",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使[[速度|速度值]]最低的友方单位获得2层{{状态2|守护}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "若目标的{{状态2|沉沦|4=负面}}强度不低于5级，则使本技能威力+2\n{{硬币|1}}{{颜色|命中时}}使[[速度|速度值]]最低的友方单位获得2层{{状态2|守护}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "攻击命令",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 10,
+          "effect": "{{颜色|使用时}}使[[速度|速度值]]最低的友方单位获得1层{{状态2|强壮}}\n{{硬币|1}}{{颜色|正面命中时}}使[[速度|速度值]]最低的友方单位获得2层{{状态2|伤害强化}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "伤害强化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 10,
+          "effect": "{{颜色|使用时}}使[[速度|速度值]]最低的友方单位获得1层{{状态2|强壮}}\n{{硬币|1}}{{颜色|命中时}}使[[速度|速度值]]最低的友方单位获得2层{{状态2|伤害强化}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "伤害强化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "聚气",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 16,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加5级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}对目标施加2层{{状态2|虚弱|4=负面}}",
+          "statuses": [
+            {
+              "name": "虚弱",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 16,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加5级{{状态2|沉沦|4=负面}}强度\n{{颜色|命中时}}对目标施加2层{{状态2|虚弱|4=负面}}\n{{颜色|正面命中时}}使目标增加4级{{状态2|沉沦|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "虚弱",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 5
+            },
+            {
+              "name": "沉沦",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 9,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 9,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

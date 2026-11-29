@@ -1,0 +1,217 @@
+{
+  "id": "格里高尔六协会南部6科",
+  "name": "格里高尔六协会南部6科",
+  "sinner": "格里高尔",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%A0%BC%E9%87%8C%E9%AB%98%E5%B0%94%E5%85%AD%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A86%E7%A7%91",
+  "fetched_at": "2026-11-28 16:05:29",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "一点突刺",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "势不可挡",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 1,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{状态2|烧伤|4=负面}}强度\n{{颜色|命中时}}若目标的{{状态2|烧伤|4=负面}}强度不低于6级，下回合使自身获得1层{{状态2|强壮}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{状态2|烧伤|4=负面}}强度\n{{颜色|命中时}}若目标的{{状态2|烧伤|4=负面}}强度不低于6级，下回合使自身获得1层{{状态2|强壮}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "万锻连掌",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|4}}{{颜色|命中时}}使目标增加3级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则使本技能的造成的伤害+10%\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|4}}{{颜色|命中时}}使目标增加3级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "希斯克利夫N公司小锤",
+  "name": "希斯克利夫N公司小锤",
+  "sinner": "希斯克利夫",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%B8%8C%E6%96%AF%E5%85%8B%E5%88%A9%E5%A4%ABN%E5%85%AC%E5%8F%B8%E5%B0%8F%E9%94%A4",
+  "fetched_at": "2026-11-28 16:04:09",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "生疏的钉击",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}下回合对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{颜色|反面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}下回合对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{颜色|反面命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{颜色|命中时}}对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "净…化！",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 8,
+          "effect": "{{颜色|拼点胜利}}自身恢复5点[[理智值]]\n{{硬币|1}}{{颜色|正面命中时}}下回合对目标施加2层{{状态2|加算硬币弱化|4=负面}}",
+          "statuses": [
+            {
+              "name": "加算硬币弱化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 8,
+          "effect": "{{颜色|拼点胜利}}自身恢复5点[[理智值]]\n{{硬币|1}}{{颜色|正面命中时}}下回合对目标施加2层{{状态2|加算硬币弱化|4=负面}}",
+          "statuses": [
+            {
+              "name": "加算硬币弱化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "踌躇的裁决",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}对目标追加本硬币伤害量10%的伤害\n{{硬币|2}}{{颜色|正面命中时}}对目标追加本硬币伤害量10%的伤害\n{{硬币|3}}{{颜色|正面命中时}}对目标追加本硬币伤害量10%的伤害",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}对目标追加本硬币伤害量10%的伤害\n{{硬币|2}}{{颜色|正面命中时}}对目标追加本硬币伤害量10%的伤害\n{{硬币|3}}{{颜色|正面命中时}}对目标追加本硬币伤害量10%的伤害",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

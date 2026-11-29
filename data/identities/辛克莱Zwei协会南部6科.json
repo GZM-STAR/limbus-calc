@@ -1,0 +1,172 @@
+{
+  "id": "辛克莱Zwei协会南部6科",
+  "name": "辛克莱Zwei协会南部6科",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1Zwei%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A86%E7%A7%91",
+  "fetched_at": "2026-11-28 16:04:54",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "打击",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|拼点失败}}使自身获得2层{{状态2|守护}}\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "镇压",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 1,
+          "effect": "{{硬币|2}}{{颜色|命中时}}使目标增加6级{{状态2|震颤|4=负面}}强度\n{{颜色|命中时}}下回合对目标施加2层{{状态2|伤害弱化|4=负面}}",
+          "statuses": [
+            {
+              "name": "伤害弱化",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 6
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4\n{{颜色|拼点失败}}使目标增加6级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加6级{{状态2|震颤|4=负面}}强度\n{{颜色|命中时}}下回合对目标施加2层{{状态2|伤害弱化|4=负面}}",
+          "statuses": [
+            {
+              "name": "伤害弱化",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 6
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "猛击",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 13,
+          "effect": "{{颜色|使用时}}下回合使[[体力]]最低的友方单位获得1层{{状态2|守护}}\n{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}\n{{颜色|命中时}}对目标施加2层{{状态2|打击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "打击易损",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 13,
+          "effect": "{{颜色|使用时}}下回合使[[体力]]最低的友方单位获得1层{{状态2|守护}}\n{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+10\n{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}\n{{颜色|命中时}}{{状态2|震颤引爆|4=负面}}时，若目标的{{状态2|震颤|4=负面}}强度不低于5级，则下回合使自身获得2层{{状态2|守护}}\n{{颜色|命中时}}对目标施加2层{{状态2|打击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "守护",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "打击易损",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 12,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

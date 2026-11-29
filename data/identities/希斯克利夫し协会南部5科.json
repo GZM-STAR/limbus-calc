@@ -1,0 +1,113 @@
+{
+  "id": "希斯克利夫し协会南部5科",
+  "name": "希斯克利夫し协会南部5科",
+  "sinner": "希斯克利夫",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%B8%8C%E6%96%AF%E5%85%8B%E5%88%A9%E5%A4%AB%E3%81%97%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A85%E7%A7%91",
+  "fetched_at": "2026-11-28 16:04:13",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "极剑",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "若现存[[体力]]低于25%，则使本技能威力+2",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "若现存[[体力]]低于50%，则使本技能威力+2\n{{颜色|使用时}}使自身获得3层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "飞剑",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 10,
+          "effect": "若现存[[体力]]低于25%，则使本技能威力+2",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 10,
+          "effect": "若现存[[体力]]低于50%，则使本技能威力+2\n{{颜色|使用时}}使自身增加3级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "闪击",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若现存[[体力]]低于25%，则使本技能威力+2\n{{硬币|1}}{{颜色|攻击前}}使自身失去5点[[体力]]，并使本硬币造成的伤害+50%\n{{硬币|2}}{{颜色|攻击前}}使自身失去5点[[体力]]，并使本硬币造成的伤害+50%",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|呼吸法}}层数不低于10层，则使本技能威力+2\n若现存[[体力]]低于50%，则使本技能的[[攻击容量|攻击容量]]+1\n{{硬币|1}}{{颜色|攻击前}}使自身失去5点[[体力]]，并使本硬币造成的伤害+50%\n{{硬币|2}}{{颜色|攻击前}}使自身失去5点[[体力]]，并使本硬币造成的伤害+50%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}失去5点[[体力]]\n若自身的{{状态2|呼吸法}}层数不低于3层，则使本技能造成的伤害+50%",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

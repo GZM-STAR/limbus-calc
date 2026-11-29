@@ -1,0 +1,147 @@
+{
+  "id": "李箱剑契组杀手",
+  "name": "李箱剑契组杀手",
+  "sinner": "李箱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%9D%8E%E7%AE%B1%E5%89%91%E5%A5%91%E7%BB%84%E6%9D%80%E6%89%8B",
+  "fetched_at": "2026-11-28 16:02:40",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "击势",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合使自身增加3级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 7,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}下回合使自身增加3级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "扭转",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 1,
+          "effect": "{{颜色|拼点胜利}}下回合使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点胜利}}下回合使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "异面钻刺",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 1,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|3}}使本[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币}}]]暴击时造成的伤害+50%",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 2,
+          "effect": "{{颜色|使用时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|1}}{{颜色|正面命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|3}}使本[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币}}]]暴击时造成的伤害+70%",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 8,
+          "effect": "{{硬币|1}}使本[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币}}]]暴击时造成的伤害+70%",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

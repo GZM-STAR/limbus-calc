@@ -1,0 +1,101 @@
+{
+  "id": "鸿璐S公司推奴人",
+  "name": "鸿璐S公司推奴人",
+  "sinner": "鸿璐",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%B8%BF%E7%92%90S%E5%85%AC%E5%8F%B8%E6%8E%A8%E5%A5%B4%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:03:59",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "捆紧捕绳",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若目标带有{{BuffPro|TiedRopeHonglu}}，则使本技能的最终威力+1\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}使自身增加4级{{BuffPro|Breath}}强度\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}\n{{颜色|命中时}}若目标带有{{BuffPro|TiedRopeHonglu}}，则使其{{BuffPro|TiedRopeHonglu}}层数增加1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "斩裂",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若目标带有{{BuffPro|TiedRopeHonglu}}，则使本技能的最终威力+1\n{{颜色|使用时}}使自身获得2层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}使自身增加3级{{BuffPro|Breath}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}若目标的{{BuffPro|TiedRopeHonglu}}层数不低于2层，则消耗1层{{BuffPro|TiedRopeHonglu}}并重复使用本硬币(每个技能最多1次)\n{{颜色|暴击命中时}}对目标施加1层{{BuffPro|ScratchesHurtID}}\n{{颜色|重复使用 - 命中时}}下回合使自身获得2层{{BuffPro|Agility}}\n{{颜色|重复使用 - 命中时}}触发目标的{{BuffPro|Laceration}}，并使其{{BuffPro|Laceration}}层数减少1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "执行推刷",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}若目标带有{{BuffPro|TiedRopeHonglu}}，\n则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}，最终威力+1，并使最后一枚硬币命中时触发以下效果\n- 对目标施加2层{{BuffPro|Laceration}}\n- 下回合对目标施加1层{{BuffPro|Reduction}}\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}\n{{颜色|命中时}}若目标未带有{{BuffPro|TiedRopeHonglu}}，则对其施加{{BuffPro|TiedRopeHonglu}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|4}}{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|ScratchesHurtID}}\n{{颜色|暴击命中时}}对目标施加1层{{BuffPro|ScratchesHurtID}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若目标带有{{BuffPro|ScratchesHurtID}}，则使本技能造成的伤害+20%\n{{颜色|使用时}}若目标带有{{BuffPro|TiedRopeHonglu}}，\n则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}，最终威力+1，并使最后一枚硬币命中时触发以下效果\n- 对目标施加2层{{BuffPro|Laceration}}\n- 下回合对目标施加1层{{BuffPro|Reduction}}\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}\n{{颜色|命中时}}若目标未带有{{BuffPro|TiedRopeHonglu}}，则对其施加{{BuffPro|TiedRopeHonglu}}\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|4}}使本硬币暴击时造成的伤害+50%\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|ScratchesHurtID}}\n{{颜色|暴击命中时}}对目标施加1层{{BuffPro|ScratchesHurtID}}\n{{颜色|暴击命中时}}下回合对目标施加1层{{BuffPro|IndigoTakeDamageUp}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "套上捕绳",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 8,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的拼点威力+2\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加{{BuffPro|TiedRopeHonglu}}\n{{颜色|未摧毁 - 命中时}}使目标增加1级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 8,
+          "effect": "{{颜色|可拼点反击}}\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的拼点威力+2\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{颜色|拼点胜利}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加{{BuffPro|TiedRopeHonglu}}\n{{颜色|未摧毁 - 命中时}}使目标增加1级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

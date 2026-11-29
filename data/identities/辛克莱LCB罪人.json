@@ -1,0 +1,140 @@
+{
+  "id": "辛克莱LCB罪人",
+  "name": "辛克莱LCB罪人",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:04:53",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "纵斩",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "连斩",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点胜利}}使本技能造成的伤害+30%",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点胜利}}使本技能造成的伤害+30%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "翻斩",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "{{颜色|拼点胜利}}使自身获得1层{{状态2|强壮}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|拼点胜利}}使自身获得1层{{状态2|强壮}}\n{{硬币|1}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

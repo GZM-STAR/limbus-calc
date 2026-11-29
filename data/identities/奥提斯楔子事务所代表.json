@@ -1,0 +1,141 @@
+{
+  "id": "奥提斯楔子事务所代表",
+  "name": "奥提斯楔子事务所代表",
+  "sinner": "奥提斯",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A5%A5%E6%8F%90%E6%96%AF%E6%A5%94%E5%AD%90%E4%BA%8B%E5%8A%A1%E6%89%80%E4%BB%A3%E8%A1%A8",
+  "fetched_at": "2026-11-28 16:05:17",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "快速突刺",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}若自身的{{BuffPro|WedgeOffice}}层数为3层，则使本技能的最终威力+1\n{{颜色|使用时}}使自身获得2层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{硬币|3}}{{颜色|暴击命中时}}对目标施加1层{{BuffPro|Vibration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "闪光之枪",
+      "type": "突刺",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|战斗开始}}使包括自身在内的属于楔子事务所的全体友方人格获得1层{{BuffPro|PenetrateDamageUp}}(每回合最多1次)\n{{颜色|使用时}}若同一行动槽的另一个技能为“快速突刺”，则丢弃 该技能\n{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}自身每带有1层{{BuffPro|WedgeOffice}}，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|1}}{{颜色|命中时}}使自身增加3级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度并对其施加1层{{BuffPro|Vibration}}\n{{颜色|暴击命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "贯穿",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 10,
+          "effect": "{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{BuffPro|ComboSkill}}：黎明事务所 代表 格里高尔\n- {{颜色|使用时}}使自身获得1层{{BuffPro|ComboWedgeDawn}}(每个技能最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+50%\n{{颜色|命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}对目标造成本硬币最终伤害量100%的突刺伤害\n{{BuffPro|ComboSkill}}：黎明事务所 代表 格里高尔\n- 使本硬币造成的伤害+30%\n- {{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 12,
+          "effect": "{{颜色|使用时}}使本技能造成的伤害+(目标的{{BuffPro|Vibration}}强度与{{BuffPro|Vibration}}层数之积)%(最多+100%)\n{{颜色|使用时}}使本技能暴击时造成的伤害+(自身的{{BuffPro|Breath}}强度与{{BuffPro|Breath}}层数之积)%(最多+100%)\n{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+5)\n{{颜色|使用时}}若自身的{{BuffPro|WedgeOffice}}层数为3层，则使本技能的拼点威力+6\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{BuffPro|ComboSkill}}：黎明事务所 代表 格里高尔\n- {{颜色|使用时}}使自身获得1层{{BuffPro|ComboWedgeDawn}}(每个技能最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+50%\n{{颜色|命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|PenetrateTakeDamageUp}}(每回合最多1次)\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}对目标造成本硬币最终伤害量100%的突刺伤害\n{{BuffPro|ComboSkill}}：黎明事务所 代表 格里高尔\n- 使本硬币造成的伤害+30%\n- {{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "调整呼吸",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多2次)\n{{颜色|闪避成功时}}\n- 使自身增加2级{{BuffPro|Breath}}强度(每回合最多3次)\n- 下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多2次)\n{{颜色|使用时}}自身每带有3级{{BuffPro|Breath}}强度，使本技能的硬币威力+1(最多+2)\n{{颜色|闪避成功时}}\n- 使自身增加2级{{BuffPro|Breath}}强度(每回合最多3次)\n- 下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "展开楔形阵势",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": 1,
+      "coin_count": 3,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|无法拼点}}\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于8级，则使本技能的硬币威力+1\n{{颜色|使用时}}若目标的{{BuffPro|Vibration}}强度不低于8级，则使本技能的最终威力+1\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}\n- 消耗自身25层{{BuffPro|ComboWedge}}\n- 下回合使除自身以外属于楔子事务所的友方人格获得1层{{BuffPro|PenetrateResultUp}}\n- 使自身获得1层{{BuffPro|ComboWedgeDawn}}\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{BuffPro|ComboSkill}}：楔子事务所 收尾人 堂吉诃德\n- 使本硬币造成的伤害+30%\n- 本技能的最后一枚硬币命中时，使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{BuffPro|ComboSkill}}：楔子事务所 收尾人 辛克莱\n- 使本硬币造成的伤害+30%\n- 本技能的最后一枚硬币命中时，使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{硬币|3}}使本硬币暴击时造成的伤害+30%\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|无法拼点}}\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于8级，则使本技能的硬币威力+1\n{{颜色|使用时}}若目标的{{BuffPro|Vibration}}强度不低于8级，则使本技能的最终威力+1\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}\n- 消耗自身25层{{BuffPro|ComboWedge}}\n- 下回合使除自身以外属于楔子事务所的友方人格获得1层{{BuffPro|PenetrateResultUp}}\n- 使自身获得1层{{BuffPro|ComboWedgeDawn}}\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{BuffPro|ComboSkill}}：楔子事务所 收尾人 堂吉诃德\n- 使本硬币造成的伤害+30%\n- 本技能的最后一枚硬币命中时，使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{BuffPro|ComboSkill}}：楔子事务所 收尾人 辛克莱\n- 使本硬币造成的伤害+30%\n- 本技能的最后一枚硬币命中时，使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{硬币|3}}使本硬币暴击时造成的伤害+30%\n{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "name": "退下吧",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{BuffPro|SupportProtect}}专用技能\n{{颜色|使用时}}自身每失去20%的体力，使本技能的拼点威力+1(最多+4)\n{{颜色|使用时}}\n- 使{{BuffPro|SupportProtect}}的目标友方单位与自身恢复5点理智值\n- 使自身获得体力上限15%的护盾(每回合最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

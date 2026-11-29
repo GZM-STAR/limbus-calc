@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "limbus-calc"
+version = "0.4.0"
+description = "《边狱巴士》人格体检所：4 阶硬币伤害、七状态收支、6 回合战斗模拟与输出手/叠层手定位"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "梁文涛", email = "3134663228@qq.com" }]
+
+[project.urls]
+Homepage = "https://github.com/GZM-STAR/limbus-calc"
+Source = "https://github.com/GZM-STAR/limbus-calc"
+
+# 默认零依赖：core 只用标准库
+dependencies = []
+
+[project.optional-dependencies]
+# 数据抓取才需要（tools/ 下的脚本用）
+io = [
+    "requests>=2.31",
+]
+# 桌面壳（main.py 用 pywebview 开窗）
+ui = [
+    "pywebview>=5.0",
+]
+# 开发工具
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+all = [
+    "limbus-calc[io,ui,dev]",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

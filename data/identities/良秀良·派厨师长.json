@@ -1,0 +1,162 @@
+{
+  "id": "良秀良·派厨师长",
+  "name": "良秀良·派厨师长",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80%E8%89%AF%C2%B7%E6%B4%BE%E5%8E%A8%E5%B8%88%E9%95%BF",
+  "fetched_at": "2026-11-28 16:03:35",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "烹·备",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|饥渴}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "饥渴",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|流血|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使自身获得2层{{状态2|饥渴}}",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "饥渴",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "猎·材",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 5,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态|束缚}}\n{{硬币|2}}{{颜色|正面命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}若目标带有{{状态2|流血|4=负面}}或者{{状态2|麻痹|4=负面}}，则下回合对其施加3层{{状态2|体力恢复降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "体力恢复降低",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}使自身获得1层{{状态2|饥渴}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态|束缚}}\n{{硬币|2}}{{颜色|正面命中时}}使目标增加3级{{状态2|流血|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}若目标带有{{状态2|流血|4=负面}}或者{{状态2|麻痹|4=负面}}，则下回合对其施加4层{{状态2|体力恢复降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "饥渴",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "体力恢复降低",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "烹杀万物",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "本技能造成的伤害会附加目标已失去体力5%的数值（最多20点）\n{{硬币|1}}{{颜色|正面命中时}}最后一枚硬币造成的伤害+10%\n{{硬币|2}}{{颜色|正面命中时}}最后一枚硬币造成的伤害+5%\n{{硬币|3}}{{颜色|正面命中时}}最后一枚硬币造成的伤害+5%",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "本技能造成的伤害会附加目标已失去体力5%的数值（最多20点）\n{{硬币|1}}{{颜色|正面命中时}}最后一枚硬币造成的伤害+10%\n{{硬币|2}}{{颜色|正面命中时}}最后一枚硬币造成的伤害+5%\n{{硬币|3}}{{颜色|正面命中时}}最后一枚硬币造成的伤害+5%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "新·材发现",
+      "type": "守备",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|闪避成功时}}下回合使自身获得1层{{状态2|迅捷}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|闪避成功时}}下回合使自身获得1层{{状态2|迅捷}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

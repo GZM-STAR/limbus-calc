@@ -1,0 +1,217 @@
+{
+  "id": "希斯克利夫Seven协会南部4科",
+  "name": "希斯克利夫Seven协会南部4科",
+  "sinner": "希斯克利夫",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%B8%8C%E6%96%AF%E5%85%8B%E5%88%A9%E5%A4%ABSeven%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A84%E7%A7%91",
+  "fetched_at": "2026-11-28 16:04:10",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "直觉",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "若目标的{{状态2|破裂|4=负面}}强度不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "事后收尾",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 10,
+          "effect": "{{颜色|拼点胜利}}对目标施加1层{{状态2|破裂|4=负面}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加1层{{状态2|防御等级降低|4=负面}}\n{{颜色|命中时}}对目标施加2层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 10,
+          "effect": "{{颜色|拼点胜利}}对目标施加1层{{状态2|破裂|4=负面}}\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加3层{{状态2|防御等级降低|4=负面}}\n{{颜色|命中时}}对目标施加2层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "分析现场资料",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加3层{{状态2|破裂|4=负面}}\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|4}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{颜色|击杀敌方时}}对{{状态2|破裂|4=负面}}层数最低的1名敌方单位施加2层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 2,
+          "effect": "若目标的{{状态2|破裂|4=负面}}强度不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{状态2|破裂|4=负面}}\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|3}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|4}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{颜色|击杀敌方时}}对{{状态2|破裂|4=负面}}层数最低的1名敌方单位施加2层{{状态2|破裂|4=负面}}",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

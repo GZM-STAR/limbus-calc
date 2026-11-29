@@ -1,0 +1,147 @@
+{
+  "id": "浮士德LCB罪人",
+  "name": "浮士德LCB罪人",
+  "sinner": "浮士德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%B5%AE%E5%A3%AB%E5%BE%B7LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:02:50",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "纵斩",
+      "type": "打击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "上挑",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|2}}{{颜色|命中时}}下回合对目标施加3层{{状态2|攻击等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "攻击等级降低",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{硬币|2}}{{颜色|命中时}}下回合对目标施加3层{{状态2|攻击等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "攻击等级降低",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "剜刺",
+      "type": "突刺",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}下回合对目标施加1层{{状态2|虚弱|4=负面}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{状态2|虚弱|4=负面}}",
+          "statuses": [
+            {
+              "name": "虚弱",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "虚弱",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}下回合对目标施加1层{{状态2|虚弱|4=负面}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{状态2|虚弱|4=负面}}",
+          "statuses": [
+            {
+              "name": "虚弱",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "虚弱",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

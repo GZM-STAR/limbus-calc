@@ -1,0 +1,50 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# 打包产物
+build/*
+!build/LimbusCalc.spec
+dist/
+_internal/
+*.exe
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 运行期生成（可随时重算）
+output/*
+!output/.gitkeep
+labs/*.json
+logs/*.log
+
+# 界面自检生成物（tools/ui_check.py 每次重生成）
+html/app/_mock*.js
+html/app/_check_*.html
+
+# 抓取与迁移时的临时备份
+_参考/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 临时与备份
+*.bak
+*.tmp
+~$*
+
+# 早期浏览器预览草稿
+_preview/

@@ -1,0 +1,141 @@
+{
+  "id": "浮士德蜘蛛巢环指子辈",
+  "name": "浮士德蜘蛛巢环指子辈",
+  "sinner": "浮士德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%B5%AE%E5%A3%AB%E5%BE%B7%E8%9C%98%E8%9B%9B%E5%B7%A2%E7%8E%AF%E6%8C%87%E5%AD%90%E8%BE%88",
+  "fetched_at": "2026-11-28 16:03:03",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "屠宰-肋骨",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|使用时}}目标每带有1种负面状态，使本技能的拼点威力+1(最多+2)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加2层{{BuffPro|DefenseDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得2层{{BuffPro|DefenseUp}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|使用时}}目标每带有1种负面状态，使本技能的拼点威力+1(最多+2)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+3)\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加2层{{BuffPro|DefenseDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得2层{{BuffPro|DefenseUp}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "法西娅在挨饿呢",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|使用时}}目标每带有1种负面状态，使本技能的拼点威力+1(最多+2)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗5层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的拼点威力+1\n- 使本技能的最后一枚硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}使自身获得4层{{BuffPro|ChargeBodyArt}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|使用时}}目标每带有1种负面状态，使本技能的拼点威力+1(最多+2)\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+4)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗5层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的拼点威力+1\n- 使本技能的最后一枚硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}使自身获得4层{{BuffPro|ChargeBodyArt}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "受压肉体",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+3%\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{硬币|4}}目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|使用时}}目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+3%\n{{硬币|1}}{{颜色|命中时}}使目标增加4级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{硬币|4}}目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "展览准备",
+      "type": "守备",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "{{BuffPro|CanDuelGuard}}\n{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|拼点胜利}}对攻击者施加1层{{BuffPro|Laceration}}(每回合最多2次)\n{{颜色|拼点胜利}}对攻击者造成相当于其{{BuffPro|Laceration}}强度的突刺伤害(最多20点)\n{{硬币|1}}{{BuffPro|SuperCoin}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{BuffPro|CanDuelGuard}}\n{{BuffPro|IronMaidenPersonality}}专用技能\n{{颜色|拼点胜利}}对攻击者施加2层{{BuffPro|Laceration}}(每回合最多2次)\n{{颜色|拼点胜利}}对攻击者造成(其{{BuffPro|Laceration}}强度×2)点突刺伤害(最多30点)\n{{硬币|1}}{{BuffPro|SuperCoin}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "受压肉体的解放",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{BuffPro|SilverOpportunity}}专用技能\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}主要目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+1%\n- 若自身的{{BuffPro|ChargeBodyArt}}强度不低于3级/5级，则使本技能的攻击容量+1/+2\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|SlashDamageUp}}(每回合最多1次)\n{{硬币|4}}目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{BuffPro|SilverOpportunity}}专用技能\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}主要目标每带有4级{{BuffPro|Laceration}}强度，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗至多20层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的最终威力+2\n- 每消耗1层{{BuffPro|ChargeBodyArt}}，使本技能造成的伤害+1%\n- 若自身的{{BuffPro|ChargeBodyArt}}强度不低于3级/5级，则使本技能的攻击容量+1/+2\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加4级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}下回合对目标施加1层{{BuffPro|AttackDmgDown}}(每回合最多1次)\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|SlashDamageUp}}(每回合最多1次)\n{{硬币|4}}目标每带有1种负面状态，使本硬币造成的伤害+5%(最多+30%)\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 6,
+      "name": "禁止破坏展品",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n{{BuffPro|SilverOpportunity}}专用技能\n{{BuffPro|SupportProtect}}专用技能\n目标每带有1种负面状态，使本技能造成的伤害+10%(最多+30%)\n{{颜色|使用时}}目标每带有6级{{BuffPro|Laceration}}强度，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|ChargeBodyArt}}层数不低于10层，则消耗5层{{BuffPro|ChargeBodyArt}}并触发以下效果\n- 使本技能的拼点威力+1\n- 使本技能的最后一枚硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

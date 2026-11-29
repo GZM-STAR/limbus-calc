@@ -1,0 +1,124 @@
+{
+  "id": "希斯克利夫中指幼兄",
+  "name": "希斯克利夫中指幼兄",
+  "sinner": "希斯克利夫",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%B8%8C%E6%96%AF%E5%85%8B%E5%88%A9%E5%A4%AB%E4%B8%AD%E6%8C%87%E5%B9%BC%E5%85%84",
+  "fetched_at": "2026-11-28 16:04:14",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "脚踢",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}若目标带有{{BuffPro|RetaliationBook}}，则使本技能的最终威力+1\n{{颜色|使用时}}下回合使本技能对应行动槽的{{BuffPro|Aggro}}+3\n{{硬币|1}}{{颜色|命中时}}使自身的混乱阈值后移5\n- 若目标带有{{BuffPro|RetaliationBook}}，则使自身恢复3点理智值\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "注意背后！",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "若目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|战斗开始}}使仪表盘上位于自身两侧的友方单位获得2层{{BuffPro|AttackUp}}\n{{颜色|战斗开始}}使本技能增加(最大共鸣数/2)级攻击等级(最多3级，向下取整)\n{{颜色|使用时}}若目标带有{{BuffPro|RetaliationBook}}，则使本技能的最终威力+2\n{{颜色|使用时}}下回合使本技能对应行动槽的{{BuffPro|Aggro}}+5\n{{硬币|1}}{{颜色|命中时}}对目标施加3层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|Paralysis}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "我的理发啊啊啊券！！！！",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 10,
+          "effect": "主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|战斗开始}}使本技能增加(最大共鸣数)级攻击等级(最多6级)\n{{颜色|使用时}}若嫉妒完全共鸣数不低于6，则使本技能的攻击容量+1\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加5级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加5级{{BuffPro|Combustion}}强度\n",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 12,
+          "effect": "主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n每有2点嫉妒共鸣数，使本技能的最终威力+1(最多+3)\n{{颜色|战斗开始}}使本技能增加(最大共鸣数)级攻击等级(最多6级)\n{{颜色|使用时}}若主要目标带有{{BuffPro|RetaliationBook}}，则使本技能的最终威力+2\n{{颜色|使用时}}若嫉妒完全共鸣数不低于6，则使本技能的攻击容量+1\n{{颜色|使用时}}若自身的{{BuffPro|VengeanceBookHeathcliff}}层数不低于20层，则使本技能的攻击容量+1\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+60%(若是集中遭遇战，则改为以部位判定)\n{{颜色|击杀敌方时}}本技能每击杀1名敌方单位，使自身获得2层仇怨纹身 (每回合最多6层)\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加5级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加5级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}对目标额外造成本硬币最终伤害量(嫉妒共鸣数×5)%的打击伤害(最多30%)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "偿还",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|战斗开始}}使自身获得已失去体力25%的护盾(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|战斗开始}}若嫉妒完全共鸣数总计不低于6，则反击时改为使用“我的理发啊啊啊券！！！！”进行反击(仪表盘上位于左侧的技能优先触发，每回合最多触发2次)\n{{颜色|战斗开始}}使包括自身在内的属于中指的友方单位中理智值最低的3名友方单位恢复(嫉妒共鸣数+3)点理智值(每回合最多1次，最多10点，不包括理智值不高于-40点的友方单位)\n{{颜色|战斗开始}}使自身获得已失去体力25%的护盾(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "全员，处刑！！",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": 3,
+      "coin_count": 1,
+      "clash_mod": 6,
+      "tiers": {
+        "3": {
+          "power": null,
+          "coin_power": null,
+          "effect": "（四阶解锁）",
+          "statuses": []
+        },
+        "4": {
+          "power": 16,
+          "coin_power": 10,
+          "effect": "本技能不会因外部效果而重复使用\n自身每失去1%的体力，使本技能造成的伤害+1%\n主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+5)\n{{颜色|战斗开始}}使本技能增加(最大共鸣数)级攻击等级(最多+6)\n{{颜色|使用时}}若主要目标带有{{BuffPro|RetaliationBook}}，使本技能的最终威力+3\n{{颜色|使用时}}若自身的{{BuffPro|VengeanceBookHeathcliff}}层数不低于20层，则使本技能的攻击容量+1\n{{颜色|使用时}}本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+60%(若是集中遭遇战，则改为以部位判定)\n{{颜色|击杀敌方时}}本技能每击杀1名敌方单位，随机获得1个持有量最少的E.G.O资源(最多4个)\n{{颜色|攻击后}}消耗自身15层{{BuffPro|MiddleFingerTattooID}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n若目标陷入混乱，则使本技能造成的伤害+20%\n{{颜色|命中时}}使目标增加5级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加5级{{BuffPro|Combustion}}强度\n{{颜色|命中时}}使目标增加5级{{BuffPro|Vibration}}强度\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层\n{{颜色|命中时}}对目标额外造成本硬币最终伤害量(嫉妒共鸣数×7)%的打击伤害(最多42%)",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

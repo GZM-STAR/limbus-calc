@@ -1,0 +1,187 @@
+{
+  "id": "以实玛利脑叶公司E.G.O_荡漾",
+  "name": "以实玛利脑叶公司E.G.O::荡漾",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9%E8%84%91%E5%8F%B6%E5%85%AC%E5%8F%B8E.G.O%3A%3A%E8%8D%A1%E6%BC%BE",
+  "fetched_at": "2026-11-28 16:04:33",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "好重…!",
+      "type": "打击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}对目标施加1级{{状态2|震颤|4=负面}}强度\n{{颜色|命中时}}使目标增加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4\n{{颜色|拼点失败}}使目标增加2级{{状态2|震颤|4=负面}}强度和2级{{状态2|破裂|4=负面}}强度\n{{硬币|1}}{{颜色|正面命中时}}对目标施加1级{{状态2|震颤|4=负面}}强度\n{{颜色|命中时}}使目标增加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "好晕…!",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4\n{{颜色|拼点失败}}使目标增加3级{{状态2|震颤|4=负面}}强度和3级{{状态2|破裂|4=负面}}强度\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "腐蚀性黏液打击",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 16,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}。\n{{状态2|震颤引爆|4=负面}}时，使目标的{{状态2|震颤|4=负面}}层数减少4层，使目标增加5级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 16,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4\n{{颜色|拼点失败}}使目标增加5级{{状态2|震颤|4=负面}}强度和5级{{状态2|破裂|4=负面}}强度\n{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}\n{{状态2|震颤引爆|4=负面}}时，使目标的{{状态2|震颤|4=负面}}层数减少4层。使目标增加5级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 5
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 12,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 15,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}下回合使本技能对应行动槽的{{状态2|挑衅值|4=特殊}}+4",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

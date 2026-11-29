@@ -1,0 +1,124 @@
+{
+  "id": "奥提斯蜘蛛巢中指父辈",
+  "name": "奥提斯蜘蛛巢中指父辈",
+  "sinner": "奥提斯",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A5%A5%E6%8F%90%E6%96%AF%E8%9C%98%E8%9B%9B%E5%B7%A2%E4%B8%AD%E6%8C%87%E7%88%B6%E8%BE%88",
+  "fetched_at": "2026-11-28 16:05:22",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "踏碎",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用前}}若自身的剑处于{{BuffPro|MiddleFatherSwordFourOutis}}状态，则改为使用“剖开你的肚子”\n{{颜色|使用时}}使自身恢复5点理智值\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用前}}若自身的剑处于{{BuffPro|MiddleFatherSwordFourOutis}}状态，则改为使用“剖开你的肚子”\n{{颜色|使用时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则使本技能的第2枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身恢复5点理智值\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}使目标的混乱阈值前移5\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "别这样就被玩坏了！",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用前}}若自身的剑处于{{BuffPro|MiddleFatherSwordFourOutis}}状态，则改为使用“穿腹”\n{{颜色|使用时}}使本技能增加(最大共鸣数/2)级攻击等级(最多3级，向下取整)\n{{颜色|使用时}}若自身的剑处于{{BuffPro|MiddleFatherSwordTwoOutis}}或{{BuffPro|MiddleFatherSwordThreeOutis}}状态，则令本技能的硬币命中时额外施加相当于本技能基础{{BuffPro|Laceration}}施加量的{{BuffPro|Combustion}}\n{{颜色|使用时}}下回合使本技能对应行动槽的{{BuffPro|Aggro}}+5\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和)%的打击伤害(最多20%)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用前}}若自身的剑处于{{BuffPro|MiddleFatherSwordFourOutis}}状态，则改为使用“穿腹”\n{{颜色|使用时}}使本技能增加(最大共鸣数/2)级攻击等级(最多3级，向下取整)\n{{颜色|使用时}}从本技能的第3枚硬币起，使(自身的{{BuffPro|ReinforcedTattooSpiderOutis}}层数)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}若自身的剑处于{{BuffPro|MiddleFatherSwordTwoOutis}}或{{BuffPro|MiddleFatherSwordThreeOutis}}状态，则令本技能的硬币命中时额外施加相当于本技能基础{{BuffPro|Laceration}}施加量的{{BuffPro|Combustion}}\n{{颜色|使用时}}下回合使本技能对应行动槽的{{BuffPro|Aggro}}+5\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Binding}}(每回合最多1次)\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}下回合对目标施加1层{{BuffPro|Paralysis}}(每回合最多1次)\n{{硬币|3}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和)%的打击伤害(最多20%)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "仇怨重踏",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|使用前}}若自身的剑处于{{BuffPro|MiddleFatherSwordFourOutis}}状态，则改为使用“即刻处刑”\n{{颜色|使用时}}使本技能增加(最大共鸣数)级攻击等级(最多6级)\n{{颜色|使用时}}自身每带有1层{{BuffPro|ReinforcedTattooSpiderOutis}}，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}若自身的剑处于{{BuffPro|MiddleFatherSwordTwoOutis}}或{{BuffPro|MiddleFatherSwordThreeOutis}}状态，则令本技能的硬币命中时额外施加相当于本技能基础{{BuffPro|Laceration}}施加量的{{BuffPro|Combustion}}\n{{颜色|攻击后}}消耗自身所有{{BuffPro|ResentmentSpiderOutis}}\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n若嫉妒完全共鸣数不低于6，则使本技能的硬币威力+1\n{{颜色|使用前}}若自身的剑处于{{BuffPro|MiddleFatherSwordFourOutis}}状态，则改为使用“即刻处刑”\n{{颜色|使用时}}使本技能增加(最大共鸣数)级攻击等级(最多6级)\n{{颜色|使用时}}自身每带有1层{{BuffPro|ReinforcedTattooSpiderOutis}}，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}从本技能的第3枚硬币起，使(自身的{{BuffPro|ReinforcedTattooSpiderOutis}}层数)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}若自身的剑处于{{BuffPro|MiddleFatherSwordTwoOutis}}或{{BuffPro|MiddleFatherSwordThreeOutis}}状态，则令本技能的硬币命中时额外施加相当于本技能基础{{BuffPro|Laceration}}施加量的{{BuffPro|Combustion}}\n{{颜色|攻击后}}消耗自身所有{{BuffPro|ResentmentSpiderOutis}}\n{{颜色|攻击后}}若本技能以反击技能被使用，则下回合使自身获得1层{{BuffPro|HitDamageUp}}(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "犯规",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|战斗开始}}使自身获得已失去体力15%的护盾(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使自身的混乱阈值后移5",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|战斗开始}}若嫉妒完全共鸣数总计不低于6，则反击时改为使用“仇怨重踏”或“即刻处刑”进行反击(仪表盘上位于左侧的技能优先触发，每回合最多触发2次)\n{{颜色|战斗开始}}使自身获得已失去体力30%的护盾(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使自身的混乱阈值后移10",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "即刻处刑[莱瓦汀]",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": 1,
+      "coin_count": 5,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{BuffPro|MiddleFatherSwordFourOutis}}专用技能\n目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有1级，使本技能造成的伤害+1%(最多+20%)\n{{颜色|使用时}}使本技能增加(最大共鸣数)级攻击等级(最多+6)\n{{颜色|使用时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则使本技能的硬币威力+1\n{{颜色|攻击前}}使自身增加相当于本技能硬币数的{{BuffPro|Combustion}}强度\n{{颜色|攻击后}}使自身失去5点理智值\n{{颜色|攻击后}}消耗自身所有{{BuffPro|ResentmentSpiderOutis}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Combustion}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|5}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和)%的突刺伤害(最多25%)\n{{颜色|命中时}}对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和)%的打击伤害(最多25%)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{BuffPro|MiddleFatherSwordFourOutis}}专用技能\n目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有1级，使本技能造成的伤害+1%(最多+40%)\n{{颜色|使用时}}使本技能增加(最大共鸣数)级攻击等级(最多+6)\n{{颜色|使用时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则使本技能的硬币威力+1\n{{颜色|使用时}}若自身带有{{BuffPro|ReinforcedTattooSpiderOutis}}，则令本技能的硬币命中时额外使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|攻击前}}使自身增加相当于本技能硬币数的{{BuffPro|Combustion}}强度\n{{颜色|攻击后}}使自身失去5点理智值\n{{颜色|攻击后}}消耗自身所有{{BuffPro|ResentmentSpiderOutis}}\n{{颜色|攻击后}}若本技能以反击技能被使用，则下回合使自身获得1层{{BuffPro|HitDamageUp}}(每回合最多1次) \n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加4级{{BuffPro|Combustion}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Combustion}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使目标增加4级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和×2)%的斩击伤害(最多50%)\n{{硬币|4}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和×2)%的斩击伤害(最多50%)\n{{硬币|5}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和)%的突刺伤害(最多25%)\n{{颜色|命中时}}对目标造成本硬币最终伤害量(目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和)%的打击伤害(最多25%)",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

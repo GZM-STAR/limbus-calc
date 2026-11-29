@@ -1,0 +1,101 @@
+{
+  "id": "默尔索脑叶公司E.G.O_黄蜂【变调】",
+  "name": "默尔索脑叶公司E.G.O::黄蜂【变调】",
+  "sinner": "默尔索",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%BB%98%E5%B0%94%E7%B4%A2%E8%84%91%E5%8F%B6%E5%85%AC%E5%8F%B8E.G.O%3A%3A%E9%BB%84%E8%9C%82%E3%80%90%E5%8F%98%E8%B0%83%E3%80%91",
+  "fetched_at": "2026-11-28 16:03:52",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "威慑射击",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "目标每带有5层{{BuffPro|MeursaultBeeSpore}}，使本技能造成的伤害+10%(最多+30%)\n{{颜色|使用前}}若自身{{BuffPro|MeursaultSporeBulletLong}}数为最大值，则令本技能命中时对目标施加1层{{BuffPro|PenetrateTakeDamageUp}}(每回合最多1次)\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{硬币|2}}消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "E.G.O变调-霰弹",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": 2,
+      "coin_count": 3,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "使本技能对次要目标造成的伤害-50%\n目标每带有5层{{BuffPro|MeursaultBeeSpore}}，使本技能造成的伤害+15%(最多+45%)\n{{颜色|使用时}}若主要目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}若自身带有{{BuffPro|MeursaultWorkerBee}}，则使本技能的拼点威力+1\n{{颜色|使用时}}从本技能的最后一枚硬币起，使(自身的{{BuffPro|MeursaultWorkerBee}}层数)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|攻击后}}若自身的{{BuffPro|MeursaultSporeBulletLong}}数不高于1发，则使自身{{BuffPro|MeursaultSporeBulletReloading}}\n{{硬币|1}}消耗1发{{BuffPro|MeursaultSporeBulletShort}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}\n{{硬币|2}}消耗1发{{BuffPro|MeursaultSporeBulletShort}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{硬币|3}}消耗1发{{BuffPro|MeursaultSporeBulletShort}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "临床试验-粉尘灼热",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": 2,
+      "coin_count": 4,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "目标每带有5层{{BuffPro|MeursaultBeeSpore}}，使本技能造成的伤害+5%(最多+15%)\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|攻击后}}使自身{{BuffPro|MeursaultSporeBulletReloading}}\n{{硬币|1}}本硬币仅命中1名目标(优先命中主要目标)\n消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Combustion}}强度\n{{硬币|2}}本硬币仅命中1名目标(优先命中主要目标)\n消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|3}}本硬币仅命中1名目标(优先命中主要目标)\n消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|4}}消耗1发{{BuffPro|MeursaultSporeBulletShort}}\n使本技能对次要目标造成的伤害-50%\n{{颜色|未摧毁 - 命中时}}若目标的{{BuffPro|MeursaultBeeSpore}}层数为最大值，则触发以下效果\n- 对其造成(其{{BuffPro|Combustion}}强度×{{BuffPro|MeursaultBeeSpore}}层数/10)点暴怒伤害(向下取整)\n该效果造成的暴怒伤害视作触发{{BuffPro|Combustion}}\n- 使其{{BuffPro|Combustion}}层数减少1层\n- 解除其{{BuffPro|MeursaultBeeSpore}}\n造成暴怒伤害，{{BuffPro|Combustion}}层数减少1层，解除{{BuffPro|MeursaultBeeSpore}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}与1层{{BuffPro|Laceration}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+50%(若是集中遭遇战，则以部位判定)\n目标每带有5层{{BuffPro|MeursaultBeeSpore}}，使本技能造成的伤害+10%(最多+30%)\n{{颜色|使用前}}若自身的{{BuffPro|MeursaultSporeBulletLong}}数不高于2发，则消耗6点理智值并使自身获得3发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|使用时}}目标的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+3)\n{{颜色|使用时}}若自身带有{{BuffPro|MeursaultWorkerBee}}，则使本技能的拼点威力+1\n{{颜色|使用时}}从本技能的第3枚硬币起，使(自身的{{BuffPro|MeursaultWorkerBee}}层数)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}若自身的{{BuffPro|MeursaultWorkerBee}}层数为3层，则使本技能的攻击容量+1\n{{颜色|攻击后}}使自身{{BuffPro|MeursaultSporeBulletReloading}}\n{{硬币|1}}本硬币仅命中1名目标(优先命中主要目标)\n消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加3级{{BuffPro|Combustion}}强度\n{{硬币|2}}本硬币仅命中1名目标(优先命中主要目标)\n消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|3}}本硬币仅命中1名目标(优先命中主要目标)\n消耗1发{{BuffPro|MeursaultSporeBulletLong}}\n{{硬币|4}}消耗1发{{BuffPro|MeursaultSporeBulletShort}}\n使本技能对次要目标造成的伤害-50%\n自身每带有1层{{BuffPro|MeursaultWorkerBee}}，使本硬币造成的伤害+5%(最多+15%)\n{{颜色|未摧毁 - 命中时}}若目标的{{BuffPro|MeursaultBeeSpore}}层数为最大值，则触发以下效果\n- 对其造成(其{{BuffPro|Combustion}}强度×{{BuffPro|MeursaultBeeSpore}}层数/10)点暴怒伤害(向下取整)\n该效果造成的暴怒伤害视作触发{{BuffPro|Combustion}}\n- 使其{{BuffPro|Combustion}}层数减少1层\n- 解除其{{BuffPro|MeursaultBeeSpore}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Combustion}}与2层{{BuffPro|Laceration}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "孢子补充",
+      "type": "守备",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身{{BuffPro|MeursaultSporeBulletReloading}}(每回合最多1次)\n{{颜色|闪避成功时}}使自身恢复10点体力(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身{{BuffPro|MeursaultSporeBulletReloading}}(每回合最多1次)\n{{颜色|闪避使用时}}攻击者的{{BuffPro|Combustion}}强度与{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+3)\n{{颜色|闪避成功时}}使自身恢复10点体力(每回合最多1次)\n- 若自身带有{{BuffPro|MeursaultWorkerBee}}，则自身每带有1层{{BuffPro|MeursaultWorkerBee}}，使自身额外恢复5点体力",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

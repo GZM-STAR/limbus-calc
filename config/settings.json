@@ -1,0 +1,88 @@
+{
+    "game_path": {
+        "name": "游戏路径",
+        "type": "path",
+        "default": "",
+        "value": "",
+        "description": "LimbusCompany.exe 所在的那一层目录。拉表本身不需要它，接游戏数据（M3 解包）时才用。",
+        "page": "通用"
+    },
+    "data_dir": {
+        "name": "数据目录",
+        "type": "path",
+        "default": "data",
+        "value": "data",
+        "description": "人格 / 敌人 / 状态 JSON 的位置。留空表示用程序自带的 data 目录。",
+        "page": "通用"
+    },
+    "output_dir": {
+        "name": "输出目录",
+        "type": "path",
+        "default": "output",
+        "value": "output",
+        "description": "导出的 xlsx / csv 存放位置。",
+        "page": "通用"
+    },
+    "confirm_on_exit": {
+        "name": "退出前确认",
+        "type": "boolean",
+        "default": false,
+        "value": false,
+        "description": "勾选后点击关闭按钮会先弹确认框，防止误关。",
+        "page": "通用"
+    },
+    "default_turns": {
+        "name": "默认回合数",
+        "type": "number",
+        "default": 6,
+        "value": 6,
+        "description": "拉表默认算几个回合。社区常用 6 回合。",
+        "page": "拉表"
+    },
+    "default_mode": {
+        "name": "默认计算模式",
+        "type": "combobox",
+        "options": [
+            "全正面（上限）",
+            "期望值（推荐）",
+            "蒙特卡洛（P10-P90）"
+        ],
+        "default": 1,
+        "value": 1,
+        "description": "全正面给上限，期望值给平均表现，蒙特卡洛给波动区间。",
+        "page": "拉表"
+    },
+    "clash_assumption": {
+        "name": "拼点假设",
+        "type": "combobox",
+        "options": [
+            "全部拼赢",
+            "不参与拼点",
+            "全部拼输"
+        ],
+        "default": 0,
+        "value": 0,
+        "description": "拉表时假定拼点结果。拼点影响硬币加成，三种假设结果差距很大。",
+        "page": "拉表"
+    },
+    "theme": {
+        "name": "界面主题",
+        "type": "combobox",
+        "options": [
+            "深色",
+            "浅色"
+        ],
+        "default": 0,
+        "value": 0,
+        "description": "深色更适合长时间看表。",
+        "page": "外观"
+    },
+    "font_size": {
+        "name": "正文字号",
+        "type": "number",
+        "default": 14,
+        "value": 14,
+        "description": "13~18 px。表格字号会按比例微调。",
+        "page": "外观"
+    }
+}

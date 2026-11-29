@@ -1,0 +1,153 @@
+{
+  "id": "良秀Seven协会南部6科",
+  "name": "良秀Seven协会南部6科",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80Seven%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A86%E7%A7%91",
+  "fetched_at": "2026-11-28 16:03:28",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "横斩",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 8,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "上斩",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 12,
+          "effect": "若目标带有{{状态2|斩击易损|4=负面}}，则使本技能威力+2\n{{颜色|拼点胜利}}下回合使自身获得1层{{状态2|强壮}}\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 14,
+          "effect": "若目标带有{{状态2|斩击易损|4=负面}}，则使本技能威力+2\n{{颜色|拼点胜利}}下回合使自身获得1层{{状态2|强壮}}\n{{硬币|1}}{{颜色|命中时}}对目标施加2层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "强壮",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "花斩",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{颜色|拼点胜利}}本技能对目标施加的{{状态2|斩击易损|4=负面}}层数额外+2层\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加3层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "斩击易损",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{颜色|拼点胜利}}本技能对目标施加的{{状态2|斩击易损|4=负面}}层数额外+2层\n{{硬币|1}}{{颜色|命中时}}下回合对目标施加3层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "斩击易损",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "斩击易损",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

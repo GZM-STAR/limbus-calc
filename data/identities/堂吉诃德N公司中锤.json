@@ -1,0 +1,195 @@
+{
+  "id": "堂吉诃德N公司中锤",
+  "name": "堂吉诃德N公司中锤",
+  "sinner": "堂吉诃德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A0%82%E5%90%89%E8%AF%83%E5%BE%B7N%E5%85%AC%E5%8F%B8%E4%B8%AD%E9%94%A4",
+  "fetched_at": "2026-11-28 16:03:10",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "正当的净化",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}对目标施加2层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "执行！",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 12,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}\n若目标{{状态2|尖钉（我方）|尖钉|4=负面}}层数不低于5层，则本硬币造成的伤害+20%",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 12,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}\n若目标{{状态2|尖钉（我方）|尖钉|4=负面}}层数不低于5层，则本硬币造成的伤害+30%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "狂热审判",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{硬币|2}}{{颜色|正面命中时}}对目标施加1层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}\n{{硬币|3}}{{颜色|正面命中时}}若目标{{状态2|尖钉（我方）|尖钉|4=负面}}层数不低于5层，则下回合对其施加1层{{状态2|虚弱|4=负面}}\n{{颜色|正面命中时}}若目标{{状态2|尖钉（我方）|尖钉|4=负面}}层数不低于5层，则下回合对其施加2层{{状态2|麻痹|4=负面}}\n{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "尖钉（我方）",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "虚弱",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|命中时}}对目标施加2层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{硬币|2}}{{颜色|正面命中时}}对目标施加2层{{状态2|尖钉（我方）|尖钉|4=负面}}\n{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}\n{{硬币|3}}{{颜色|正面命中时}}若目标{{状态2|尖钉（我方）|尖钉|4=负面}}层数不低于5层，则下回合对其施加1层{{状态2|虚弱|4=负面}}\n{{颜色|正面命中时}}若目标{{状态2|尖钉（我方）|尖钉|4=负面}}层数不低于5层，则下回合对其施加2层{{状态2|麻痹|4=负面}}\n{{颜色|命中时}}对目标施加1层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "尖钉（我方）",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "尖钉（我方）",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "虚弱",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "以实玛利し协会南部5科",
+  "name": "以实玛利し协会南部5科",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9%E3%81%97%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A85%E7%A7%91",
+  "fetched_at": "2026-11-28 16:04:27",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "飞剑",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "若现存[[体力]]低于50%，本技能使自身获得的{{状态2|呼吸法}}强度额外+1\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "若现存[[体力]]低于50%，本技能使自身获得的{{状态2|呼吸法}}强度额外+3\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "闪击",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若现存[[体力]]低于50%，则使本技能的前两个硬币额外使用1次\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若现存[[体力]]低于50%，则使本技能的前两个硬币额外使用1次\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "调整呼吸",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|暴击命中时}}若现存[[体力]]低于25%，则使自身恢复本硬币伤害量100%的[[体力]]",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|呼吸法}}层数不低于5层，则使本技能暴击时造成的伤害+50%\n{{硬币|1}}{{颜色|正面命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|暴击命中时}}若现存[[体力]]低于25%，则使自身恢复本硬币伤害量100%的[[体力]]",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "若自身的{{状态2|呼吸法}}层数不低于5层，则使本技能暴击时造成的伤害+50%\n{{硬币|1}}{{颜色|命中时}}使自身获得1层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "以实玛利LCD现场推理小队",
+  "name": "以实玛利LCD现场推理小队",
+  "sinner": "以实玛利",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9LCD%E7%8E%B0%E5%9C%BA%E6%8E%A8%E7%90%86%E5%B0%8F%E9%98%9F",
+  "fetched_at": "2026-11-28 16:04:25",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "洗法",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于5级，则使本技能的硬币威力+1\n{{颜色|使用时}}目标每带有5级{{BuffPro|Laceration}}强度，使本技能的拼点威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|Agility}}层数不低于3层，则使本技能的拼点威力+1\n{{颜色|使用时}}使自身获得2层{{BuffPro|Breath}}\n{{颜色|攻击后}}若自身带有{{BuffPro|Agility}}，则使自身获得1层{{BuffPro|WindBladeIshmael}}(每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加1级{{BuffPro|Breath}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}若自身带有{{BuffPro|AengduNewArmIshmael}}且自身的{{BuffPro|Agility}}层数不低于3层，则重复使用本硬币(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "刺法",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于5级，则使本技能的硬币威力+1\n{{颜色|使用时}}目标每带有5级{{BuffPro|Laceration}}强度，使本技能的拼点威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|Agility}}层数不低于3层，则使本技能的拼点威力+2\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}自身每带有1层{{BuffPro|Agility}}，使自身获得1层{{BuffPro|WindBladeIshmael}}(最多2层，每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{颜色|命中时}}若自身带有{{BuffPro|AengduNewArmIshmael}}且自身的{{BuffPro|Agility}}层数不低于3层，则重复使用本硬币(每回合最多1次)\n{{颜色|暴击命中时}}下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "清潾火",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "自身每带有1级{{BuffPro|Breath}}强度，使本技能暴击时造成的伤害+1.5%(最多+30%)\n{{颜色|使用时}}自身每带有2层{{BuffPro|Agility}}，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|WindBladeIshmael}}层数不低于10层，则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身增加3级{{BuffPro|Breath}}强度\n{{颜色|使用时}}下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)\n{{颜色|攻击后}}自身每带有1层{{BuffPro|Agility}}，使自身获得1层{{BuffPro|WindBladeIshmael}}(最多3层，每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|3}}自身每带有1层{{BuffPro|WindBladeIshmael}}，使本硬币暴击时造成的伤害+2%(最多20%)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|SlashTakeDamageUp}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "自身每带有1级{{BuffPro|Breath}}强度，使本技能暴击时造成的伤害+1.5%(最多+30%)\n{{颜色|使用时}}自身每带有2层{{BuffPro|Agility}}，使本技能的最终威力+1(最多+2)\n{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Laceration}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}若自身的{{BuffPro|WindBladeIshmael}}层数不低于10层，则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身增加3级{{BuffPro|Breath}}强度\n{{颜色|使用时}}下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)\n{{颜色|攻击后}}自身每带有1层{{BuffPro|Agility}}，使自身获得1层{{BuffPro|WindBladeIshmael}}(最多3层，每回合最多1次)\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|WindBladeIshmael}}\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|WindBladeIshmael}}\n{{硬币|3}}自身每带有1层{{BuffPro|WindBladeIshmael}}，使本硬币暴击时造成的伤害+2%(最多20%)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}对目标施加1层{{BuffPro|SlashTakeDamageUp}}(每回合最多1次)\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|WindBladeIshmael}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "照亮前路",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 8,
+          "effect": "{{BuffPro|CanDuelGuard}}\n{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多1次)\n{{颜色|使用时}}下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)\n{{颜色|使用时}}使自身获得2层{{BuffPro|Breath}}(每回合最多1次)\n{{颜色|拼点胜利}}使自身增加3级{{BuffPro|Breath}}强度\n{{硬币|1}}{{BuffPro|SuperCoin}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 8,
+          "effect": "{{BuffPro|CanDuelGuard}}\n{{颜色|战斗开始}}使自身获得1层{{BuffPro|SupportProtect}}(每回合最多1次)\n{{颜色|使用时}}下回合使自身获得2层{{BuffPro|Agility}}(每回合最多1次)\n{{颜色|使用时}}使自身获得2层{{BuffPro|Breath}}(每回合最多1次)\n{{颜色|拼点胜利}}使自身增加3级{{BuffPro|Breath}}强度\n{{颜色|技能结束时}}若自身带有{{BuffPro|Agility}}，则使自身获得2层{{BuffPro|WindBladeIshmael}}(每回合最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "相战清潾火",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|无法拼点}}\n本技能不会触发守备技能\n自身每带有1级{{BuffPro|Breath}}强度，使本技能暴击时造成的伤害+1.5%(最多+30%)\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}消耗自身所有{{BuffPro|WindBladeIshmael}}\n{{硬币|1}}{{颜色|命中时}}使自身增加3级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|4}}若自身的{{BuffPro|WindBladeIshmael}}层数高于15层，则每超过1层，使本硬币暴击时造成的伤害+5%(最多+25%)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|暴击命中时}}若自身的{{BuffPro|Agility}}层数不低于5层，则重复使用本硬币(每个技能最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|无法拼点}}\n本技能不会触发守备技能\n自身每带有1级{{BuffPro|Breath}}强度，使本技能暴击时造成的伤害+1.5%(最多+30%)\n自身每带有1层{{BuffPro|Agility}}，使本技能暴击时造成的伤害+5%(最多+25%)\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}消耗自身所有{{BuffPro|WindBladeIshmael}}\n{{硬币|1}}{{颜色|命中时}}使自身增加3级{{BuffPro|Breath}}强度\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|WindBladeIshmael}}\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|WindBladeIshmael}}\n{{硬币|3}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|WindBladeIshmael}}\n{{硬币|4}}若自身的{{BuffPro|WindBladeIshmael}}层数高于15层，则每超过1层，使本硬币暴击时造成的伤害+5%(最多+25%)\n{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|暴击命中时}}若自身的{{BuffPro|Agility}}层数不低于5层，则重复使用本硬币(每个技能最多1次)",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

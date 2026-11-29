@@ -1,0 +1,187 @@
+{
+  "id": "默尔索六协会南部6科",
+  "name": "默尔索六协会南部6科",
+  "sinner": "默尔索",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%BB%98%E5%B0%94%E7%B4%A2%E5%85%AD%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A86%E7%A7%91",
+  "fetched_at": "2026-11-28 16:03:45",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "突破",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "震脚",
+      "type": "打击",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|烧伤|4=负面}}强度\n{{颜色|命中时}}若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则使2名随机敌人增加2级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|烧伤|4=负面}}强度\n{{颜色|命中时}}若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则使2名随机敌人增加3级{{状态2|烧伤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "百炼崩拳",
+      "type": "突刺",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使目标增加3级{{状态2|烧伤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加3层{{状态2|烧伤|4=负面}}\n{{颜色|命中时}}若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则随机使2名敌方单位增加3级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "若目标的{{状态2|烧伤|4=负面}}强度不低于5级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|正面命中时}}使目标增加3级{{状态2|烧伤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加3层{{状态2|烧伤|4=负面}}\n{{颜色|命中时}}若目标的{{状态2|烧伤|4=负面}}强度不低于6级，则随机使2名敌方单位增加3级{{状态2|烧伤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "烧伤",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "烧伤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

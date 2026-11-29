@@ -1,0 +1,207 @@
+{
+  "id": "李箱裴廓德号大副",
+  "name": "李箱裴廓德号大副",
+  "sinner": "李箱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%9D%8E%E7%AE%B1%E8%A3%B4%E5%BB%93%E5%BE%B7%E5%8F%B7%E5%A4%A7%E5%89%AF",
+  "fetched_at": "2026-11-28 16:02:48",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "穿刺",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|正面命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}\n{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}下回合对目标施加1层{{状态2|束缚|4=负面}}\n{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "束缚",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "反复穿刺",
+      "type": "突刺",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n若自身的{{状态2|呼吸法}}强度不低于5级，则使本[[技能与拼点#技能|{{罪孽颜色|疯狂|技能}}]]的[[技能与拼点#技能|{{罪孽颜色|疯狂|拼点威力}}]]+2\n{{硬币|1}}{{颜色|正面命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{颜色|暴击命中时}}重复使用本[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币}}]]（最多1次）",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n若自身的{{状态2|呼吸法}}强度不低于5级，则使本[[技能与拼点#技能|{{罪孽颜色|疯狂|技能}}]]的[[技能与拼点#技能|{{罪孽颜色|疯狂|拼点威力}}]]+3\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|流血|4=负面}}强度\n{{颜色|暴击命中时}}重复使用本[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币}}]]（最多3次）",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "突击",
+      "type": "突刺",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身增加5级{{状态2|呼吸法}}强度\n{{硬币|1}}{{颜色|正面命中时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使目标增加4级{{状态2|流血|4=负面}}强度\n{{颜色|暴击命中时}}对目标施加4层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 5
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身增加5级{{状态2|呼吸法}}强度\n若自身的{{状态2|呼吸法}}强度不低于7级，则使本[[技能与拼点#技能|{{罪孽颜色|疯狂|技能}}]]的[[技能与拼点#技能|{{罪孽颜色|疯狂|硬币威力}}]]+1\n{{硬币|1}}{{颜色|命中时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|命中时}}使目标增加4级{{状态2|流血|4=负面}}强度\n{{颜色|暴击命中时}}对目标施加6层{{状态2|流血|4=负面}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "流血",
+              "layers": 6,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 5
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -3,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

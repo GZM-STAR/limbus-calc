@@ -1,0 +1,124 @@
+{
+  "id": "辛克莱楔子事务所收尾人",
+  "name": "辛克莱楔子事务所收尾人",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1%E6%A5%94%E5%AD%90%E4%BA%8B%E5%8A%A1%E6%89%80%E6%94%B6%E5%B0%BE%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:05:00",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "交锋",
+      "type": "突刺",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和每有4级，使本技能的最终威力+1(最多+3)\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{BuffPro|ComboSkill}}：与楔子事务所 收尾人 堂吉诃德的技能共鸣时，触发以下效果(每回合最多1次)\n- {{颜色|使用时}}使本技能的拼点威力+2\n- {{颜色|使用时}}使自身获得1层{{BuffPro|BattleFieldKnow}}\n- {{颜色|使用时}}重复使用本技能的最后一枚硬币1次\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Vibration}}强度\n{{颜色|重复使用 - 命中时}}对目标施加1层{{BuffPro|WedgeMarkYellow}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "乘势",
+      "type": "突刺",
+      "sin": "怠惰",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身增加3级{{BuffPro|Breath}}强度\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{BuffPro|Vibration}}\n{{硬币|3}}自身每带有1层{{BuffPro|BattleFieldKnow}}，使本硬币造成的伤害+5%(最多+20%)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "长枪横扫",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{BuffPro|ComboSkill}}：与楔子事务所 收尾人 堂吉诃德的技能共鸣时，触发以下效果(每回合最多1次)\n- {{颜色|使用时}}使本技能的拼点威力+1\n- {{颜色|使用时}}使自身获得1层{{BuffPro|BattleFieldKnow}}\n- {{颜色|使用时}}使本技能造成的伤害+20%\n{{硬币|2}}{{颜色|命中时}}使自身增加4级{{BuffPro|Breath}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|4}}自身每带有1层{{BuffPro|BattleFieldKnow}}，使本硬币造成的伤害+10%(最多+40%)\n若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+20%\n{{颜色|命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{BuffPro|ComboSkill}}：与楔子事务所 收尾人 堂吉诃德的技能共鸣时，触发以下效果(每回合最多1次)\n- {{颜色|使用时}}使本技能的拼点威力+3\n- {{颜色|使用时}}使自身获得1层{{BuffPro|BattleFieldKnow}}\n- {{颜色|使用时}}使本技能造成的伤害+30%\n{{硬币|2}}{{颜色|命中时}}使自身增加4级{{BuffPro|Breath}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|4}}自身每带有1层{{BuffPro|BattleFieldKnow}}，使本硬币造成的伤害+10%(最多+40%)\n若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+30%\n{{颜色|命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}\n{{颜色|命中时}}使目标{{BuffPro|VibrationExplosion}}，并使其{{BuffPro|Vibration}}层数减少1层",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "调整呼吸",
+      "type": "守备",
+      "sin": "",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}若目标的{{BuffPro|WedgeMarkYellow}}层数不低于4层，则改为使用“迅速行动，切实贯穿吧”(每回合最多1次，该效果在单方面攻击时也会触发)\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的硬币威力+1\n{{颜色|闪避成功时}}使自身增加2级{{BuffPro|Breath}}强度(每回合最多3次)\n{{颜色|战斗结束}}若本回合自身未通过技能效果获得{{BuffPro|BattleFieldKnow}}，则使自身获得1层{{BuffPro|BattleFieldKnow}}(每回合最多1次)",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}若目标的{{BuffPro|WedgeMarkYellow}}层数不低于4层，则改为使用“迅速行动，切实贯穿吧”(每回合最多1次，该效果在单方面攻击时也会触发)\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度不低于6级，则使本技能的硬币威力+1\n{{颜色|闪避成功时}}使自身增加2级{{BuffPro|Breath}}强度(每回合最多3次)\n{{颜色|闪避成功时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{颜色|战斗结束}}若本回合自身未通过技能效果获得{{BuffPro|BattleFieldKnow}}，则使自身获得1层{{BuffPro|BattleFieldKnow}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "迅速行动，切实贯穿吧",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": 1,
+      "coin_count": 3,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "守备技能改为使用本技能时，本技能视作攻击技能，不受改变守备威力的效果影响，而改为适用于改变攻击威力的效果\n目标每带有2层{{BuffPro|WedgeMarkYellow}}，使本技能的拼点威力+1(最多+4)\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{BuffPro|ComboSkill}}：与楔子事务所 收尾人 堂吉诃德的技能共鸣时，触发以下效果(每回合最多1次)\n- {{颜色|使用时}}使本技能的拼点威力+1\n- {{颜色|使用时}}使自身获得1层{{BuffPro|BattleFieldKnow}}\n- {{颜色|使用时}}使本技能造成的伤害+20%\n{{颜色|攻击后}}解除目标所有{{BuffPro|WedgeMarkYellow}}\n{{颜色|攻击后}}使友方楔子事务所 代表 奥提斯人格获得3层{{BuffPro|ComboWedge}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使自身增加4级{{BuffPro|Breath}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n自身每带有1层{{BuffPro|BattleFieldKnow}}，使本硬币造成的伤害+10%(最多+40%)\n若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+30%\n{{颜色|命中时}}重复使用本硬币(每个技能最多1次)\n{{颜色|重复使用 - 命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}\n{{颜色|重复使用 - 命中时}}对目标造成本硬币最终伤害量(其{{BuffPro|WedgeMarkYellow}}层数×6)%的突刺伤害(最多48%)\n{{颜色|重复使用 - 命中时}}使目标{{BuffPro|VibrationExplosion}}2次，并使其{{BuffPro|Vibration}}层数减少2层",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "守备技能改为使用本技能时，本技能视作攻击技能，不受改变守备威力的效果影响，而改为适用于改变攻击威力的效果\n目标每带有2层{{BuffPro|WedgeMarkYellow}}，使本技能的拼点威力+1(最多+4)\n{{颜色|使用时}}若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Vibration}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}使自身增加2级{{BuffPro|Breath}}强度\n{{BuffPro|ComboSkill}}：与楔子事务所 收尾人 堂吉诃德的技能共鸣时，触发以下效果(每回合最多1次)\n- {{颜色|使用时}}使本技能的拼点威力+3\n- {{颜色|使用时}}使自身获得1层{{BuffPro|BattleFieldKnow}}\n- {{颜色|使用时}}使本技能造成的伤害+30%\n{{颜色|攻击后}}解除目标所有{{BuffPro|WedgeMarkYellow}}\n{{颜色|攻击后}}使友方楔子事务所 代表 奥提斯人格获得3层{{BuffPro|ComboWedge}}\n{{硬币|1}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}使自身增加4级{{BuffPro|Breath}}强度\n{{硬币|2}}{{BuffPro|SuperCoin}}\n{{颜色|命中时}}对目标施加3层{{BuffPro|Vibration}}\n{{硬币|3}}{{BuffPro|SuperCoin}}\n自身每带有1层{{BuffPro|BattleFieldKnow}}，使本硬币造成的伤害+10%(最多+40%)\n若目标处于{{BuffPro|Switch_Vibration}}或{{BuffPro|FusionVibration}}状态，则使本硬币造成的伤害+30%\n{{颜色|命中时}}重复使用本硬币(每个技能最多1次)\n{{颜色|重复使用 - 命中时}}若目标未处于{{BuffPro|Switch_Vibration}}状态，则使其{{BuffPro|Switch_Vibration}}为{{BuffPro|VibrationCollapse}}\n{{颜色|重复使用 - 命中时}}对目标造成本硬币最终伤害量(其{{BuffPro|WedgeMarkYellow}}层数×6)%的突刺伤害(最多48%)\n{{颜色|重复使用 - 命中时}}使目标{{BuffPro|VibrationExplosion}}2次，并使其{{BuffPro|Vibration}}层数减少2层",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

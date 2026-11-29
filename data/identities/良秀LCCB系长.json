@@ -1,0 +1,217 @@
+{
+  "id": "良秀LCCB系长",
+  "name": "良秀LCCB系长",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80LCCB%E7%B3%BB%E9%95%BF",
+  "fetched_at": "2026-11-28 16:03:25",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "强力推击",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|暴击命中时}}使目标失去6点理智值",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 5,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n若自身的{{状态2|呼吸法}}强度不低于7级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|暴击命中时}}使目标失去8点理智值",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "目·无",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{颜色|暴击命中时}}对目标施加1层{{状态|攻击等级降低}}\n{{硬币|2}}{{颜色|命中时}}使自身增加1级{{状态2|呼吸法}}强度\n{{颜色|暴击命中时}}对目标施加1层{{状态2|攻击等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "攻击等级降低",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "若自身的{{状态2|呼吸法}}强度不低于7级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{颜色|暴击命中时}}对目标施加2层{{状态2|攻击等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}使自身增加1级{{状态2|呼吸法}}强度\n{{颜色|暴击命中时}}对目标施加1层{{状态2|攻击等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "攻击等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "攻击等级降低",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "头·裂",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}使自身增加4级{{状态2|呼吸法}}强度\n若自身的{{状态2|呼吸法}}强度不低于10级，则使本技能的硬币威力+1\n{{硬币|3}}消耗1发{{状态2|弹药|4=特殊}}\n{{颜色|暴击命中时}}使本硬币对目标施加的{{状态2|震颤|4=负面}}与{{状态2|破裂|4=负面}}的强度和层数变为2倍\n{{颜色|命中时}}使目标增加3级{{状态2|震颤|4=负面}}强度并对目标施加1层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}使目标增加3级{{状态2|破裂|4=负面}}强度并对目标施加1层{{状态2|破裂|4=负面}}\n{{颜色|正面命中时}}使目标{{状态2|震颤引爆|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 4
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}使自身增加4级{{状态2|呼吸法}}强度\n自身每带有7级{{状态2|呼吸法}}强度，使本技能的硬币威力+1（最多+2）\n{{硬币|1}}{{颜色|暴击命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|暴击命中时}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|3}}消耗1发{{状态2|弹药|4=特殊}}\n{{颜色|暴击命中时}}使本硬币对目标施加的{{状态2|震颤|4=负面}}与{{状态2|破裂|4=负面}}的强度和层数变为2倍\n{{颜色|命中时}}使目标增加4级{{状态2|震颤|4=负面}}强度并对目标施加2层{{状态2|震颤|4=负面}}\n{{颜色|命中时}}使目标增加4级{{状态2|破裂|4=负面}}强度并对目标施加2层{{状态2|破裂|4=负面}}\n{{颜色|命中时}}使目标{{状态2|震颤引爆|4=负面}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 4
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 7
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 4
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

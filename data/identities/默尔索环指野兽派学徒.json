@@ -1,0 +1,101 @@
+{
+  "id": "默尔索环指野兽派学徒",
+  "name": "默尔索环指野兽派学徒",
+  "sinner": "默尔索",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%BB%98%E5%B0%94%E7%B4%A2%E7%8E%AF%E6%8C%87%E9%87%8E%E5%85%BD%E6%B4%BE%E5%AD%A6%E5%BE%92",
+  "fetched_at": "2026-11-28 16:03:51",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "粗乱描绘",
+      "type": "打击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+5%(最多+15%)\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}对目标施加1层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|Sinking}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "本能挥涂",
+      "type": "打击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+5%(最多+20%)\n{{颜色|使用时}}若目标未带有{{BuffPro|BearClawWoundAlly}}，则使本技能的拼点威力+1\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "野兽派-展品呈现",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+10%(最多+60%)\n{{颜色|使用时}}若现存体力低于50%或目标的被撕裂的色彩层数不低于5层，则额外使用本技能的第3枚硬币并使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Sinking}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Sinking}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "目标每带有1种负面状态，使本技能造成的伤害+10%(最多+60%)\n{{颜色|使用时}}目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和每有4级，使本技能的最终威力+1(最多+4)\n{{颜色|使用时}}若现存体力低于50%或目标的被撕裂的色彩层数不低于5层，则额外使用本技能的第3枚硬币1次并使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n- 获得的硬币命中时，随机使目标增加(其被撕裂的色彩层数/3)级{{BuffPro|Laceration}}强度或{{BuffPro|Sinking}}强度(各最多3级，向下取整)\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|命中时}}使目标增加2级{{BuffPro|Sinking}}强度\n{{硬币|3}}{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}对目标施加2层{{BuffPro|Sinking}}\n{{颜色|命中时}}对目标施加1层{{BuffPro|BearClawWoundAlly}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "着色准备",
+      "type": "打击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n若自身带有{{BuffPro|FaubismMaskMeursault}}，则使本技能的基础威力+2\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{颜色|可拼点反击}}\n若自身带有{{BuffPro|FaubismMaskMeursault}}，则使本技能的基础威力+2\n{{颜色|使用时}}若目标的{{BuffPro|Laceration}}强度与{{BuffPro|Sinking}}强度之和不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{BuffPro|Laceration}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{BuffPro|Sinking}}强度",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

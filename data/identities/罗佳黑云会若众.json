@@ -1,0 +1,194 @@
+{
+  "id": "罗佳黑云会若众",
+  "name": "罗佳黑云会若众",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3%E9%BB%91%E4%BA%91%E4%BC%9A%E8%8B%A5%E4%BC%97",
+  "fetched_at": "2026-11-28 16:04:50",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "锋锐剑刃",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使自身增加4级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|呼吸法}}强度不低于4级，则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|命中时}}使自身增加4级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "纷乱剑击",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}使自身增加1层{{状态2|呼吸法}}\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加3级{{状态2|呼吸法}}强度\n{{颜色|命中时}}使目标增加3级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 3,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}\n若自身的{{状态2|呼吸法}}强度不低于5级，则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{状态2|呼吸法}}强度\n{{颜色|命中时}}使目标增加2级{{状态2|流血|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加3级{{状态2|呼吸法}}强度\n{{颜色|命中时}}使目标增加3级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 3
+            },
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "晴空斩",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 16,
+          "effect": "若目标的{{状态2|流血|4=负面}}强度不低于6级，则使自身的暴击率翻倍\n{{硬币|1}}{{颜色|暴击命中时}}使目标增加10级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 10
+            }
+          ]
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 18,
+          "effect": "若目标的{{状态2|流血|4=负面}}强度不低于6级，则使自身的暴击率翻倍\n若自身的{{状态2|呼吸法}}强度不低于10级，则使本技能暴击时造成的伤害+100%\n{{硬币|1}}{{颜色|暴击命中时}}使目标增加10级{{状态2|流血|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "流血",
+              "layers": null,
+              "intensity": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "反击",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 9,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身获得1层{{状态2|守护}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 9,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身获得1层{{状态2|守护}}\n{{颜色|使用时}}使自身获得2层{{状态2|呼吸法}}",
+          "statuses": [
+            {
+              "name": "守护",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

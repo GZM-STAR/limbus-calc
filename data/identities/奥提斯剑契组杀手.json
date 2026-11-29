@@ -1,0 +1,135 @@
+{
+  "id": "奥提斯剑契组杀手",
+  "name": "奥提斯剑契组杀手",
+  "sinner": "奥提斯",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A5%A5%E6%8F%90%E6%96%AF%E5%89%91%E5%A5%91%E7%BB%84%E6%9D%80%E6%89%8B",
+  "fetched_at": "2026-11-28 16:05:15",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "拔剑",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使自身增加4级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "若自身的{{状态2|呼吸法}}强度不低于5级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使自身增加4级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "刺法",
+      "type": "突刺",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|拼点胜利}}使自身获得1层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|正面命中时}}下回合使自身获得2层{{状态2|斩击伤害强化}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "斩击伤害强化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "{{颜色|拼点胜利}}使自身获得2层{{状态2|呼吸法}}\n{{硬币|2}}{{颜色|正面命中时}}下回合使自身获得2层{{状态2|斩击伤害强化}}",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "斩击伤害强化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "腰击势",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "若目标现存[[体力]]不高于25%，则使本技能的最终威力+2\n{{硬币|2}}{{颜色|暴击命中时}}使目标的[[体力|第一混乱阈值]]前移本硬币伤害量的20%",
+          "statuses": []
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 4,
+          "effect": "若目标现存[[体力]]不高于50%，则使本技能的最终威力+2\n{{硬币|2}}{{颜色|暴击命中时}}使目标的[[体力|第一混乱阈值]]前移本硬币伤害量的20%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "若自身的{{状态2|呼吸法}}强度不低于6级，则使本技能的硬币威力+3",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

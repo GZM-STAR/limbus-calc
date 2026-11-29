@@ -1,0 +1,130 @@
+{
+  "id": "良秀LCB罪人",
+  "name": "良秀LCB罪人",
+  "sinner": "良秀",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%89%AF%E7%A7%80LCB%E7%BD%AA%E4%BA%BA",
+  "fetched_at": "2026-11-28 16:03:24",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "涂抹",
+      "type": "斩击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "泼洒",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "{{硬币|1}}若目标本回合已受到伤害，则使本硬币造成的伤害+30%\n{{硬币|2}}若目标本回合已受到伤害，则使本硬币造成的伤害+30%",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 5,
+          "effect": "{{硬币|1}}若目标本回合已受到伤害，则使本硬币造成的伤害+30%\n{{硬币|2}}若目标本回合已受到伤害，则使本硬币造成的伤害+30%",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "描绘",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "{{颜色|战斗开始}}使自身获得2层{{状态2|斩击伤害强化}}",
+          "statuses": [
+            {
+              "name": "斩击伤害强化",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 3,
+          "effect": "{{颜色|战斗开始}}使自身获得2层{{状态2|斩击伤害强化}}\n{{硬币|2}}{{颜色|命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "斩击伤害强化",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 2,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

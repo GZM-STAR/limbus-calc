@@ -1,0 +1,101 @@
+{
+  "id": "辛克莱蜘蛛巢小指子辈",
+  "name": "辛克莱蜘蛛巢小指子辈",
+  "sinner": "辛克莱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E8%BE%9B%E5%85%8B%E8%8E%B1%E8%9C%98%E8%9B%9B%E5%B7%A2%E5%B0%8F%E6%8C%87%E5%AD%90%E8%BE%88",
+  "fetched_at": "2026-11-28 16:05:06",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "连击",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 1,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{颜色|使用时}}自身每带有6级{{BuffPro|Breath}}强度，使本技能的硬币威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|命中时}}对目标施加2层{{BuffPro|Laceration}}\n{{颜色|命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)\n{{颜色|暴击正面命中时}}下回合使自身获得1层{{BuffPro|Agility}}(每回合最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "无名斩",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": 3,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 5,
+          "effect": "{{BuffPro|WideAreaRampage}}\n{{颜色|使用时}}自身每带有6级{{BuffPro|Breath}}强度，使本技能的基础威力+1(最多+2)\n{{硬币|1}}{{颜色|命中时}}使自身增加3级{{BuffPro|Breath}}强度\n{{颜色|命中时}}使自身获得1层{{BuffPro|Breath}}\n{{硬币|2}}使本硬币暴击时造成的伤害+10%\n{{颜色|命中时}}使自身获得1层{{BuffPro|Breath}}\n{{颜色|命中时}}使目标增加2级{{BuffPro|Laceration}}强度\n{{颜色|暴击正面命中时}}重复使用本硬币(每个技能最多1次)\n{{颜色|重复使用 - 正面命中时}}若自身的{{BuffPro|LittleFingerID}}层数不低于10层，则重复使用本硬币(每个技能最多1次)",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "落星一杀",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 12,
+          "effect": "本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}若自身的{{BuffPro|LittleFingerID}}层数为20层，则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}自身每带有4级{{BuffPro|Breath}}强度，使本技能的硬币威力+1(最多+3)\n{{颜色|使用时}}自身每带有4层{{BuffPro|LittleFingerID}}，使本技能的基础威力+1(最多+3)\n{{颜色|使用时}}使自身增加5级{{BuffPro|Breath}}强度\n{{颜色|攻击前}}自身每带有10层{{BuffPro|LittleFingerID}}，使本技能的攻击容量+1(最多+2)\n{{颜色|攻击后}}通过本技能效果每增加1点攻击容量，使自身消耗7层{{BuffPro|LittleFingerID}}\n{{硬币|1}}使本硬币暴击时造成的伤害+50%\n{{颜色|命中时}}使目标增加3级{{BuffPro|Laceration}}强度\n{{颜色|暴击正面命中时}}对目标造成本硬币最终伤害量25%的斩击伤害",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 14,
+          "effect": "本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+50%(若是集中遭遇战，则改为以部位判定)\n{{颜色|使用时}}若自身的{{BuffPro|LittleFingerID}}层数为20层，则使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}自身每带有4级{{BuffPro|Breath}}强度，使本技能的硬币威力+1(最多+5)\n{{颜色|使用时}}自身每带有4层{{BuffPro|LittleFingerID}}，使本技能的基础威力+1(最多+5)\n{{颜色|使用时}}使自身增加7级{{BuffPro|Breath}}强度\n{{颜色|攻击前}}自身每带有10层{{BuffPro|LittleFingerID}}，使本技能的攻击容量+1(最多+2)\n{{颜色|攻击后}}通过本技能效果每增加1点攻击容量，使自身消耗5层{{BuffPro|LittleFingerID}}\n{{硬币|1}}使本硬币暴击时造成的伤害+70%\n{{颜色|命中时}}使目标增加5级{{BuffPro|Laceration}}强度\n{{颜色|暴击正面命中时}}对目标造成本硬币最终伤害量25%的斩击伤害",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "守",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 8,
+          "effect": "{{BuffPro|CanDuelGuard}}\n回合开始时，若自身的{{BuffPro|Breath}}强度不低于25级，则使本技能转化为“回”\n{{颜色|战斗开始}}使自身增加6级{{BuffPro|Breath}}强度(每回合最多1次)\n{{颜色|战斗开始}}使自身获得1层{{BuffPro|Breath}}(每回合最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "{{BuffPro|CanDuelGuard}}\n回合开始时，若自身的{{BuffPro|Breath}}强度不低于25级，则使本技能转化为“回”\n{{颜色|战斗开始}}使自身增加8级{{BuffPro|Breath}}强度(每回合最多1次)\n{{颜色|战斗开始}}使自身获得2层{{BuffPro|Breath}}(每回合最多1次)\n{{硬币|1}}{{BuffPro|SuperCoin}}",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

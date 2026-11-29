@@ -1,0 +1,184 @@
+{
+  "id": "希斯克利夫Öufi协会南部3科",
+  "name": "希斯克利夫Öufi协会南部3科",
+  "sinner": "希斯克利夫",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%B8%8C%E6%96%AF%E5%85%8B%E5%88%A9%E5%A4%AB%C3%96ufi%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A83%E7%A7%91",
+  "fetched_at": "2026-11-28 16:04:12",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "规劝履行",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "若目标的{{状态2|震颤|4=负面}}强度不低于3级，则使本技能的硬币威力+1\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "目标每带有3级{{状态2|震颤|4=负面}}强度，使本技能的硬币威力+1（最多+2）\n{{硬币|2}}{{颜色|命中时}}对目标施加2层{{状态2|震颤|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "最后通牒",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "若目标的{{状态2|震颤|4=负面}}强度不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "目标每带有6级{{状态2|震颤|4=负面}}强度，使本技能的硬币威力+1（最多+2）\n{{硬币|1}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加2级{{状态2|震颤|4=负面}}强度",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 6
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "宣告执行",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "若目标的{{状态2|震颤|4=负面}}强度不低于6级，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}若目标的{{状态2|震颤|4=负面}}强度与层数之和不低于20，则使目标{{状态2|振幅转换|4=特殊}}为{{状态2|震颤-崩坏|4=负面}}\n",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 4,
+          "effect": "目标每带有6级{{状态2|震颤|4=负面}}强度，使本技能的硬币威力+1（最多+2）\n{{硬币|1}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加1级{{状态2|震颤|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}若目标的{{状态2|震颤|4=负面}}强度与层数之和不低于20，则使目标{{状态2|振幅转换|4=特殊}}为{{状态2|震颤-崩坏|4=负面}}",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 6
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "震颤",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "不可妨碍",
+      "type": "守备",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 10,
+          "coin_power": 4,
+          "effect": "若自身带有[[体力|{{罪孽颜色|疯狂|护盾}}]]时受到攻击，则对攻击者施加1层{{状态2|震颤|4=负面}}（多次使用本技能时此效果不会叠加）",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 10,
+          "coin_power": 4,
+          "effect": "若自身带有[[体力|{{罪孽颜色|疯狂|护盾}}]]时受到攻击，则对攻击者施加1层{{状态2|震颤|4=负面}}（多次使用本技能时此效果不会叠加）",
+          "statuses": [
+            {
+              "name": "震颤",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "李箱蜘蛛巢食指父辈",
+  "name": "李箱蜘蛛巢食指父辈",
+  "sinner": "李箱",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E6%9D%8E%E7%AE%B1%E8%9C%98%E8%9B%9B%E5%B7%A2%E9%A3%9F%E6%8C%87%E7%88%B6%E8%BE%88",
+  "fetched_at": "2026-11-28 16:02:47",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "将冻结之血缠绕三百三十次",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 4,
+          "effect": "以(75-(自身的{{BuffPro|KarmaOfIndexAlly}}层数/2))%的概率提供打击武器\n- 使使用打击武器的硬币造成的伤害+15%\n若本技能被{{BuffPro|IndexPrescriptTargetMarkToEnemy}}标记，则使本技能的拼点威力+1，造成的伤害+20%\n自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}从本技能的最后一枚硬币起，使(自身的{{BuffPro|UnlockBuff_Base}}阶段-1)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身获得2层{{BuffPro|Breath}}\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{颜色|未摧毁 - 命中时}}使目标增加2级{{BuffPro|Sinking}}强度",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "于无声之掌声中沉醉，无言而悲怆地贯穿",
+      "type": "突刺",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 4,
+          "effect": "以(75-(自身的{{BuffPro|KarmaOfIndexAlly}}层数/2))%的概率提供突刺武器\n- 使使用突刺武器的硬币造成的伤害+15%\n若本技能被{{BuffPro|IndexPrescriptTargetMarkToEnemy}}标记，则使本技能的最终威力+1\n自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}从本技能的最后一枚硬币起，使(自身的{{BuffPro|UnlockBuff_Base}}阶段)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身增加3级{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使目标增加3级{{BuffPro|Sinking}}强度\n{{硬币|3}}{{颜色|命中时}}使自身获得2层{{BuffPro|Breath}}\n{{颜色|未摧毁 - 命中时}}对目标施加1层{{BuffPro|Sinking}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "举刃对笑，如落叶之香气般对瀑布哭泣",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 4,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "回合开始时，若自身的{{BuffPro|StackYisangSpecialSkill}}为9层，则使本技能转化为“Furioso-Replica”(每回合最多1次)\n- 仪表盘上位于最左侧行动槽下方一行的技能优先触发\n- {{颜色|使用前}}若自身的{{BuffPro|StackYisangSpecialSkill}}层数低于9层，则使用3技能\n以(75-(自身的{{BuffPro|KarmaOfIndexAlly}}层数/2))%的概率提供斩击武器\n- 使使用斩击武器的硬币造成的伤害+12.5%\n若本技能被{{BuffPro|IndexPrescriptTargetMarkToEnemy}}标记，则使本技能造成的伤害+10%\n若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Sinking}}强度之和不低于6级，则使本技能的硬币威力+1\n{{颜色|使用时}}从本技能的最后一枚硬币起，使(自身的{{BuffPro|UnlockBuff_Base}}阶段)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n{{硬币|2}}{{颜色|命中时}}使自身增加2级{{BuffPro|Breath}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加2级{{BuffPro|Sinking}}强度\n{{硬币|4}}自身的{{BuffPro|UnlockBuff_Base}}每有1阶段，使本硬币造成的伤害+10%(最多+30%)\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|Breath}}\n{{颜色|未摧毁 - 命中时}}对目标施加2层{{BuffPro|Sinking}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 3,
+          "effect": "回合开始时，若自身的{{BuffPro|StackYisangSpecialSkill}}为9层，则使本技能转化为“Furioso-Replica”(每回合最多1次)\n- 仪表盘上位于最左侧行动槽下方一行的技能优先触发\n- {{颜色|使用前}}若自身的{{BuffPro|StackYisangSpecialSkill}}层数低于9层，则使用3技能\n以(75-(自身的{{BuffPro|KarmaOfIndexAlly}}层数/2))%的概率提供斩击武器\n- 使使用斩击武器的硬币造成的伤害+25%\n若本技能被{{BuffPro|IndexPrescriptTargetMarkToEnemy}}标记，则使本技能造成的伤害+20%\n自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Sinking}}强度之和每有6级，使本技能的硬币威力+1(最多+2)\n{{颜色|使用时}}从本技能的最后一枚硬币起，使(自身的{{BuffPro|UnlockBuff_Base}}阶段+1)枚硬币转化为{{BuffPro|SuperCoin}}\n{{颜色|使用时}}使自身获得3层{{BuffPro|Breath}}\n- 额外使自身增加相当于自身{{BuffPro|UnlockBuff_Base}}阶段的{{BuffPro|Breath}}强度\n{{硬币|2}}{{颜色|命中时}}使自身增加3级{{BuffPro|Breath}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{BuffPro|Sinking}}强度\n{{硬币|4}}自身的{{BuffPro|UnlockBuff_Base}}每有1阶段，使本硬币造成的伤害+20%(最多+60%)\n{{颜色|暴击命中时}}使自身获得1层{{BuffPro|Breath}}\n{{颜色|未摧毁 - 命中时}}对目标施加3层{{BuffPro|Sinking}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "不可预测的变化无常",
+      "type": "守备",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 2,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "{{颜色|战斗开始}}使自身获得2层{{BuffPro|Breath}}(每回合最多1次)\n{{颜色|闪避成功时}}使自身增加1级{{BuffPro|Breath}}强度(每回合最多2次)\n{{颜色|回合结束时}}若自身的{{BuffPro|UnlockBuff_Base}}低于2阶段，则触发以下效果(每场战斗最多1次)\n- 使自身获得{{BuffPro|UnlockBuffAlly_2}}\n- 若自身的{{BuffPro|BlessingOfIndexPrescriptAlly}}层数低于6层，则使自身的{{BuffPro|BlessingOfIndexPrescriptAlly}}层数变为6层\n- 每获得1层{{BuffPro|BlessingOfIndexPrescriptAlly}}，下回合对自身施加5层{{BuffPro|KarmaOfIndexAlly}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 10,
+          "effect": "若自身带有{{BuffPro|UnlockBuffAlly_3}}，则使本技能的硬币威力+2\n{{颜色|战斗开始}}使自身获得2层{{BuffPro|Breath}}(每回合最多1次)\n{{颜色|闪避成功时}}使自身增加2级{{BuffPro|Breath}}强度(每回合最多2次)\n{{颜色|回合结束时}}若自身的{{BuffPro|UnlockBuff_Base}}低于2阶段，则触发以下效果(每场战斗最多1次)\n- 使自身获得{{BuffPro|UnlockBuffAlly_2}}\n- 若自身的{{BuffPro|BlessingOfIndexPrescriptAlly}}层数低于6层，则使自身的{{BuffPro|BlessingOfIndexPrescriptAlly}}层数变为6层\n- 每获得1层{{BuffPro|BlessingOfIndexPrescriptAlly}}，下回合对自身施加5层{{BuffPro|KarmaOfIndexAlly}}",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "name": "Furioso-Replica",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": 7,
+      "coin_count": 9,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 2,
+          "coin_power": 3,
+          "effect": "{{BuffPro|WideAreaRampage}}\n仪表盘上仅可存在1个本技能\n若本技能被{{BuffPro|IndexPrescriptTargetMarkToEnemy}}标记，则使本技能造成的伤害+10%\n本技能的硬币威力不会改变；本技能的最终硬币威力每增加1，使本技能的最终威力+5(本技能不会受到{{BuffPro|Paralysis}}影响)\n若自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Sinking}}强度之和不低于6级，则使本技能的最终威力+1\n{{颜色|战斗开始}}\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n- 令本技能命中时使目标增加1级{{BuffPro|Sinking}}强度或使自身增加1级{{BuffPro|Breath}}强度\n- 本回合自身不会获得{{BuffPro|StackYisangSpecialSkill}}\n{{颜色|使用时}}\n- 使本技能的拼点威力+3\n- 使自身增加3级{{BuffPro|Breath}}强度并使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}\n- 下回合使本技能命中的全体目标增加5级{{BuffPro|Combustion}}强度并对其施加3层{{BuffPro|Binding}}与3层{{BuffPro|Vulnerable}}\n- 消耗所有{{BuffPro|StackYisangSpecialSkill}}\n{{硬币|9}}分配给本硬币的武器固定为镰刀\n{{颜色|未摧毁 - 命中时}}对目标施加3层{{BuffPro|Sinking}}",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 3,
+          "effect": "{{BuffPro|WideAreaRampage}}\n仪表盘上仅可存在1个本技能\n若本技能被{{BuffPro|IndexPrescriptTargetMarkToEnemy}}标记，则使本技能造成的伤害+10%\n本技能的硬币威力不会改变；本技能的最终硬币威力每增加1，使本技能的最终威力+5，造成的伤害+25%(本技能不会受到{{BuffPro|Paralysis}}影响)\n自身的{{BuffPro|Breath}}强度与目标的{{BuffPro|Sinking}}强度之和每有6级，使本技能的最终威力+1(最多+2)\n{{颜色|战斗开始}}\n- 使本技能的所有硬币转化为{{BuffPro|SuperCoin}}\n- 令本技能命中时使目标增加1级{{BuffPro|Sinking}}强度或使自身增加1级{{BuffPro|Breath}}强度\n- 本回合自身不会获得{{BuffPro|StackYisangSpecialSkill}}\n{{颜色|使用时}}\n- 使本技能的拼点威力+3\n- 使自身增加3级{{BuffPro|Breath}}强度并使自身获得3层{{BuffPro|Breath}}\n{{颜色|攻击后}}\n- 下回合使本技能命中的全体目标增加5级{{BuffPro|Combustion}}强度并对其施加3层{{BuffPro|Binding}}与3层{{BuffPro|Vulnerable}}\n- 消耗所有{{BuffPro|StackYisangSpecialSkill}}\n{{硬币|9}}分配给本硬币的武器固定为镰刀\n使本硬币暴击时造成的伤害+90%\n{{颜色|未摧毁 - 命中时}}对目标施加3层{{BuffPro|Sinking}}",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

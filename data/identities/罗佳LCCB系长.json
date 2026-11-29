@@ -1,0 +1,157 @@
+{
+  "id": "罗佳LCCB系长",
+  "name": "罗佳LCCB系长",
+  "sinner": "罗佳",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E7%BD%97%E4%BD%B3LCCB%E7%B3%BB%E9%95%BF",
+  "fetched_at": "2026-11-28 16:04:39",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "打击",
+      "type": "打击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}对目标施加3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "若仪表盘上的下一个技能是打击技能, 则使本技能的硬币威力+2\n{{硬币|1}}{{颜色|正面命中时}}对目标施加3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "突刺",
+      "type": "打击",
+      "sin": "暴食",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 6,
+          "coin_power": 1,
+          "effect": "{{硬币|2}}{{颜色|命中时}}对目标施加4层{{状态2|破绽|4=负面}}",
+          "statuses": [
+            {
+              "name": "破绽",
+              "layers": 4,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 6,
+          "coin_power": 1,
+          "effect": "若仪表盘上的下一个技能是打击技能, 则使本技能的硬币威力+2\n{{硬币|2}}{{颜色|命中时}}对目标施加4层{{状态2|破绽|4=负面}}",
+          "statuses": [
+            {
+              "name": "破绽",
+              "layers": 4,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "镇压",
+      "type": "打击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 7,
+          "coin_power": 2,
+          "effect": "若目标本回合内未受到攻击，则使本技能的硬币威力+2<ref>此处的\"若目标本回合内未受到攻击\"仅指目标未受到自身的攻击，即其他单位攻击了目标仍会触发硬币威力加成效果</ref>\n{{硬币|1}}{{颜色|正面命中时}}对目标施加4层{{状态2|破绽|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加4层{{状态2|防御等级降低|4=负面}}\n{{颜色|正面命中时}}对目标施加3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "破绽",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 7,
+          "coin_power": 2,
+          "effect": "若目标本回合内未受到攻击，则使本技能的硬币威力+3<ref>此处的\"若目标本回合内未受到攻击\"仅指目标未受到自身的攻击，即其他单位攻击了目标仍会触发硬币威力加成效果</ref>\n{{硬币|1}}{{颜色|正面命中时}}对目标施加4层{{状态2|破绽|4=负面}}\n{{硬币|2}}{{颜色|命中时}}对目标施加4层{{状态2|防御等级降低|4=负面}}\n{{颜色|正面命中时}}对目标施加3层{{状态2|麻痹|4=负面}}",
+          "statuses": [
+            {
+              "name": "破绽",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "麻痹",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": -2,
+      "tiers": {
+        "3": {
+          "power": 8,
+          "coin_power": 5,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 8,
+          "coin_power": 8,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

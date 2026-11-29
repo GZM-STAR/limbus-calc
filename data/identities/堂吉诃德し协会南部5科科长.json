@@ -1,0 +1,150 @@
+{
+  "id": "堂吉诃德し协会南部5科科长",
+  "name": "堂吉诃德し协会南部5科科长",
+  "sinner": "堂吉诃德",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E5%A0%82%E5%90%89%E8%AF%83%E5%BE%B7%E3%81%97%E5%8D%8F%E4%BC%9A%E5%8D%97%E9%83%A85%E7%A7%91%E7%A7%91%E9%95%BF",
+  "fetched_at": "2026-11-28 16:03:12",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "调整呼吸",
+      "type": "斩击",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{硬币|1}}{{颜色|命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 7,
+          "effect": "{{颜色|使用时}}下回合使自身获得2层{{状态2|迅捷}}\n{{硬币|1}}{{颜色|命中时}}下回合使自身增加3级{{状态2|呼吸法}}强度",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "双击",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 2,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}若现存[[体力]]低于50%，则在下回合使自身获得2层{{状态2|迅捷}}\n{{硬币|1}}{{颜色|命中时}}下回合使自身增加1级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}下回合使自身获得2层{{状态2|迅捷}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "迅捷",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 1
+            }
+          ]
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}若现存[[体力]]低于50%，则在下回合使自身获得4层{{状态2|迅捷}}\n{{硬币|1}}{{颜色|命中时}}下回合使自身增加2级{{状态2|呼吸法}}强度\n{{硬币|2}}{{颜色|命中时}}下回合使自身获得3层{{状态2|迅捷}}",
+          "statuses": [
+            {
+              "name": "迅捷",
+              "layers": 4,
+              "intensity": null
+            },
+            {
+              "name": "迅捷",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "呼吸法",
+              "layers": null,
+              "intensity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "过度呼吸",
+      "type": "斩击",
+      "sin": "色欲",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 3,
+      "tiers": {
+        "3": {
+          "power": 4,
+          "coin_power": 21,
+          "effect": "若自身的[[速度值]]不低于10，则使本技能威力+3",
+          "statuses": []
+        },
+        "4": {
+          "power": 4,
+          "coin_power": 21,
+          "effect": "若自身的[[速度值]]不低于10，则使本技能威力+5",
+          "statuses": []
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "闪避",
+      "type": "守备",
+      "sin": "暴怒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 3,
+          "coin_power": 10,
+          "effect": "",
+          "statuses": []
+        }
+      }
+    }
+  ]
+}

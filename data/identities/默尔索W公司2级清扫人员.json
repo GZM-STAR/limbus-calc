@@ -1,0 +1,268 @@
+{
+  "id": "默尔索W公司2级清扫人员",
+  "name": "默尔索W公司2级清扫人员",
+  "sinner": "默尔索",
+  "source": "https://limbuscompany.huijiwiki.com/wiki/%E9%BB%98%E5%B0%94%E7%B4%A2W%E5%85%AC%E5%8F%B82%E7%BA%A7%E6%B8%85%E6%89%AB%E4%BA%BA%E5%91%98",
+  "fetched_at": "2026-11-28 16:03:44",
+  "skills": [
+    {
+      "slot": 1,
+      "name": "撕裂",
+      "type": "斩击",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|斩击守护}}\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "斩击守护",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 6,
+          "effect": "{{颜色|使用时}}使自身获得2层{{状态2|斩击守护}}\n使自身获得3层{{状态2|充能}}\n{{硬币|1}}{{颜色|命中时}}使自身获得3层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "斩击守护",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "name": "能源循环",
+      "type": "斩击",
+      "sin": "忧郁",
+      "attack_weight": null,
+      "coin_count": 3,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "{{硬币|1}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加1级{{状态2|破裂|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{状态2|破裂|4=负面}}强度\n{{颜色|命中时}}消耗3层{{状态2|充能}}并对目标施加2层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "斩击易损",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 1
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "若自身的{{状态2|充能}}层数不低于5层，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|正面命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度\n{{硬币|2}}{{颜色|正面命中时}}使目标增加2级{{状态2|破裂|4=负面}}强度\n{{硬币|3}}{{颜色|命中时}}使目标增加3级{{状态2|破裂|4=负面}}强度\n{{颜色|命中时}}消耗3层{{状态2|充能}}并对目标施加2层{{状态2|斩击易损|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 3,
+              "intensity": null
+            },
+            {
+              "name": "斩击易损",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 2
+            },
+            {
+              "name": "破裂",
+              "layers": null,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "name": "能源汇流",
+      "type": "斩击",
+      "sin": "傲慢",
+      "attack_weight": null,
+      "coin_count": 4,
+      "clash_mod": 0,
+      "tiers": {
+        "3": {
+          "power": 5,
+          "coin_power": 1,
+          "effect": "{{硬币|1}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|防御等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|防御等级降低|4=负面}}\n{{硬币|3}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|防御等级降低|4=负面}}\n{{硬币|4}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加1层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 1,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 1,
+              "intensity": null
+            }
+          ]
+        },
+        "4": {
+          "power": 5,
+          "coin_power": 2,
+          "effect": "若自身的{{状态2|充能}}层数不低于5层，则使本技能的硬币威力+1\n{{硬币|1}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|2}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|3}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加2层{{状态2|防御等级降低|4=负面}}\n{{硬币|4}}{{颜色|命中时}}消耗2层{{状态2|充能}}并对目标施加2层{{状态2|防御等级降低|4=负面}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            },
+            {
+              "name": "防御等级降低",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "name": "防御",
+      "type": "守备",
+      "sin": "嫉妒",
+      "attack_weight": null,
+      "coin_count": 1,
+      "clash_mod": 5,
+      "tiers": {
+        "3": {
+          "power": 12,
+          "coin_power": 3,
+          "effect": "",
+          "statuses": []
+        },
+        "4": {
+          "power": 12,
+          "coin_power": 5,
+          "effect": "{{颜色|战斗开始}}使自身获得2层{{状态2|充能}}",
+          "statuses": [
+            {
+              "name": "充能",
+              "layers": 2,
+              "intensity": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

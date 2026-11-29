@@ -27,6 +27,31 @@ def _ensure_src_on_path() -> None:
         sys.path.insert(0, str(src))
 
 
+def _say(text: str) -> None:
+    """命令行模式的输出：有控制台就打印，没有（打包成无控制台 exe）就写日志文件。"""
+
+    stream = sys.stdout
+    if stream is not None:
+        try:
+            stream.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
+        except Exception:  # noqa: BLE001 - 旧解释器 / 重定向流没有这个接口
+            pass
+        try:
+            print(text)
+            return
+        except Exception:  # noqa: BLE001 - 无控制台时 write 会抛 OSError
+            pass
+    try:
+        from limbus_calc.app import paths
+
+        log = paths.writable_dir("logs") / "cli.log"
+        log.parent.mkdir(parents=True, exist_ok=True)
+        with open(log, "a", encoding="utf-8") as fh:
+            fh.write(text + "\n")
+    except Exception:  # noqa: BLE001 - 连日志都写不了就算了
+        pass
+
+
 def main(argv: list[str] | None = None) -> int:
     _ensure_src_on_path()
 
@@ -44,20 +69,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.export_sheet:
         from limbus_calc.app.api import JsApi
 
-        try:  # 控制台默认 GBK，中文路径打印成乱码就看不见了
-            sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
-        except Exception:  # noqa: BLE001 - 老版本 Python 没有这个接口
-            pass
         result = JsApi().export_sheet({
             "identity": args.export_sheet,
             "tier": args.tier,
             "out_dir": args.out or "",
         })
-        if not result.get("ok"):
-            print("导出失败：" + str(result.get("error")))
-            return 1
-        print(result["data"]["file"])
-        return 0
+        ok = bool(result.get("ok"))
+        text = str(result["data"]["file"]) if ok else "导出失败：" + str(result.get("error"))
+        _say(text)
+        return 0 if ok else 1
 
     return run(window=args.window, debug=args.debug)
 
